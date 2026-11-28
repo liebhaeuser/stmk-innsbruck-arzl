@@ -14,6 +14,7 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+<a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <nav class="navbar navbar-expand-lg navbar-smk fixed-top" id="hauptnavigation">
   <div class="container">
@@ -36,27 +37,29 @@
   </div>
 </nav>
 
-<header class="hero text-center" style="background-image: url('https://image.jimcdn.com/app/cms/image/transf/dimension=2684x10000:format=jpg/path/s545b2d66fe2f8272/image/i734230b0d9ecc053/version/1795795674/image.jpg');">
-  <div class="container">
+<header class="hero">
+  <img class="hero-bild" src="https://image.jimcdn.com/app/cms/image/transf/dimension=2684x10000:format=jpg/path/s545b2d66fe2f8272/image/i734230b0d9ecc053/version/1795795674/image.jpg" alt="Die Stadtmusikkapelle Innsbruck-Arzl in Tracht vor dem Kirchlein auf dem Hügel" fetchpriority="high" width="2684" height="1587">
+  <div class="container hero-inhalt">
     <div class="hero-panel">
-    <h1 class="mb-4">Stadtmusik&shy;kapelle<br>Innsbruck-Arzl</h1>
-    <p class="lead mb-4">Seit 1803 begleiten wir das Arzler Jahr mit Blasmusik – von der Prozession bis zum Konzert. Schön, dass Sie vorbeischauen!</p>
-    <div class="d-flex flex-wrap gap-3 justify-content-center">
-      <a href="#kontakt" class="btn btn-smk">Kontakt aufnehmen</a>
-      <a href="#termine" class="btn btn-outline-dark" style="border-radius:2px;padding:.7rem 1.4rem">Nächste Termine</a>
+      <a class="hero-termin" href="#termine">Nächster Auftritt: <strong>Adventsingen</strong> · So, 13. Dezember, 17:00 Uhr · Kirche</a>
+      <h1 class="mt-3 mb-3">Stadtmusik&shy;kapelle Innsbruck-Arzl</h1>
+      <p class="lead mb-4">Seit 1803 begleiten wir das Arzler Jahr mit Blasmusik – von der Prozession bis zum Konzert. Schön, dass Sie vorbeischauen!</p>
+      <div class="d-flex flex-wrap gap-3">
+        <a href="#termine" class="btn btn-smk">Nächste Auftritte</a>
+        <a href="#mach-mit" class="btn btn-smk-outline">Mitspielen</a>
+      </div>
     </div>
   </div>
-  </div>
-  <a href="#wer-wir-sind" class="hero-scroll" aria-label="Weiter nach unten"><i class="bi bi-chevron-down"></i></a>
 </header>
 
-<main>
+<main id="inhalt" tabindex="-1">
 
   <section id="wer-wir-sind">
     <div class="container">
       <div class="row g-5 align-items-center">
         <div class="col-lg-7">
           <p class="eyebrow mb-2">Wer wir sind</p>
+          <h2 class="display-6 mb-4">Seit 1803 mitten in Arzl</h2>
           <p>Seit 1803 gehört die Stadtmusikkapelle Innsbruck-Arzl zum Leben in unserem Stadtteil. Ob Konzert, Fest oder Ausrückung – wo in Arzl gefeiert wird, sind wir mit unseren Marketenderinnen in Tracht dabei.</p>
           <p>Wir begleiten die Prozessionen zu Sebastiani, Fronleichnam und Herz-Jesu und wagen gern auch Neues – heuer etwa mit unserer Movie Night im Zentrum Arzl. Besonders am Herzen liegt uns der Nachwuchs: Beim Instrumentenkarussell können Kinder ihr Lieblingsinstrument entdecken.</p>
           <p class="mb-0">Und wer es kleiner und gemütlicher mag, hört einige Musikanten aus unseren Reihen bei den <a href="marthadoerfler.html">„Marthadörflern“</a>, unserer Inntaler-Partie.</p>
@@ -78,30 +81,19 @@
       <div class="row g-5">
         <div class="col-lg-5">
           <p class="eyebrow mb-2">Termine</p>
-          <h2 class="display-6 mb-3">Nächste Termine</h2>
-          <p>Alle Termine pflegen wir in Konzertmeister. Ein Klick auf einen Termin zeigt die Details.</p>
-          <p class="small text-body-secondary mb-0">Hell hinterlegt: Proben und vereinsinterne Termine.</p>
+          <h2 class="display-6 mb-3">Nächste Auftritte</h2>
+          <p>Hier finden Sie unsere nächsten öffentlichen Auftritte. Wir freuen uns auf ein Wiedersehen!</p>
+          <a href="https://www.musik-innsbruck-arzl.at/termine/" class="btn btn-smk-outline mt-2" target="_blank" rel="noopener">Alle Termine<span class="visually-hidden"> (öffnet die Terminseite)</span></a>
+          <p class="small mt-4 mb-0">Für Mitglieder: <a href="https://web.konzertmeister.app/appointments" target="_blank" rel="noopener">Probenplan in Konzertmeister<span class="visually-hidden"> (öffnet Konzertmeister)</span></a></p>
         </div>
         <div class="col-lg-7">
-          <a class="termin termin-intern" href="https://web.konzertmeister.app/appointment/4191634" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">1</span><span class="monat">Dez</span></div>
-            <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 · Vereinsheim Arzl</div></div>
-          </a>
-          <a class="termin termin-intern" href="https://web.konzertmeister.app/appointment/4191635" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">8</span><span class="monat">Dez</span></div>
-            <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 · Vereinsheim Arzl</div></div>
-          </a>
           <a class="termin" href="https://web.konzertmeister.app/appointment/4484704" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">13</span><span class="monat">Dez</span></div>
-            <div><div class="termin-titel">Adventsingen</div><div class="small">Sonntag, 17:00–19:00 · Kirche</div></div>
-          </a>
-          <a class="termin termin-intern" href="https://web.konzertmeister.app/appointment/4191719" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">15</span><span class="monat">Dez</span></div>
-            <div><div class="termin-titel">Weihnachtsfeier</div><div class="small">Dienstag, 20:00–22:00</div></div>
+            <div class="termin-datum"><span class="tag">13</span><span class="monat">Dez 2026</span></div>
+            <div><div class="termin-titel">Adventsingen<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Sonntag, 17:00–19:00 Uhr · Kirche</div></div>
           </a>
           <a class="termin" href="https://web.konzertmeister.app/appointment/4069978" target="_blank" rel="noopener">
             <div class="termin-datum"><span class="tag">12</span><span class="monat">Jun 2027</span></div>
-            <div><div class="termin-titel">Firmung</div><div class="small">Samstag, 10:00–12:00 · Kirchenausrückung</div></div>
+            <div><div class="termin-titel">Firmung<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Samstag, 10:00–12:00 Uhr · Kirchenausrückung</div></div>
           </a>
         </div>
       </div>
@@ -134,7 +126,7 @@
             <div class="card-icon"><i class="bi bi-calendar-event"></i></div>
             <h3 class="h4">Zuhören</h3>
             <p>Ob Frühjahrskonzert, Kirchenkonzert oder Frühschoppen nach der Prozession – kommen Sie vorbei, wir freuen uns auf ein Wiedersehen!</p>
-            <a href="#termine" class="small">Zu den nächsten Terminen</a>
+            <a href="#termine" class="small">Zu den nächsten Auftritten</a>
           </div></div>
         </div>
       </div>
@@ -177,7 +169,7 @@
       <div class="row g-5">
         <div class="col-lg-5">
           <p class="eyebrow mb-2">Kontakt</p>
-          <h2 class="display-6 mb-4">Schreib uns</h2>
+          <h2 class="display-6 mb-4">Schreiben Sie uns</h2>
           <p><strong>Probelokal</strong><br>Schusterbergweg 15<br>6020 Innsbruck</p>
           <p><strong>Ansprechpersonen</strong></p>
           <ul class="list-unstyled">
@@ -185,7 +177,8 @@
             <li class="mb-2">Organisation: Christian Löffler</li>
             <li class="mb-2">Jugendreferentin: Marianne Gassner</li>
           </ul>
-          <a href="mailto:obmann@musik-innsbruck-arzl.at" class="btn btn-smk mt-2"><i class="bi bi-envelope me-2"></i>E-Mail schreiben</a>
+          <p class="mb-2"><strong>E-Mail an den Verein</strong><br><a href="mailto:obmann@musik-innsbruck-arzl.at">obmann@musik-innsbruck-arzl.at</a></p>
+          <a href="mailto:obmann@musik-innsbruck-arzl.at" class="btn btn-smk mt-2"><i class="bi bi-envelope me-2" aria-hidden="true"></i>E-Mail schreiben</a>
         </div>
         <div class="col-lg-7">
           <div class="map-placeholder" id="karte">
@@ -216,9 +209,9 @@
       </div>
       <div class="col-md-4 small">
         <ul class="list-unstyled mb-0">
-          <li class="mb-1"><a href="impressum.html">Impressum</a></li>
-          <li class="mb-1"><a href="datenschutz.html">Datenschutz</a></li>
-          <li class="mb-1"><a href="https://www.musik-innsbruck-arzl.at/notenblattl/" target="_blank" rel="noopener">Notenblattl</a></li>
+          <li><a class="d-inline-block py-1" href="impressum.html">Impressum</a></li>
+          <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
+          <li><a class="d-inline-block py-1" href="https://www.musik-innsbruck-arzl.at/notenblattl/" target="_blank" rel="noopener">Notenblattl</a></li>
         </ul>
       </div>
     </div>

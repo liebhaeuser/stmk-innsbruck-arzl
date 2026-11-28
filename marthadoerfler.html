@@ -14,6 +14,7 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+<a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
 
 <nav class="navbar navbar-expand-lg navbar-smk fixed-top" id="hauptnavigation">
   <div class="container">
@@ -36,16 +37,17 @@
   </div>
 </nav>
 
-<header class="hero hero-klein text-center" style="background-image: url('https://image.jimcdn.com/app/cms/image/transf/dimension=1860x10000:format=jpg/path/s545b2d66fe2f8272/image/i357e80973a3359a5/version/1732549294/image.jpg');">
-  <div class="container">
+<header class="hero hero-klein">
+  <img class="hero-bild" src="https://image.jimcdn.com/app/cms/image/transf/dimension=1860x10000:format=jpg/path/s545b2d66fe2f8272/image/i357e80973a3359a5/version/1732549294/image.jpg" alt="Die acht Marthadörfler mit ihren Instrumenten vor dem Kirchlein am Hügel" fetchpriority="high" width="1860" height="1240">
+  <div class="container hero-inhalt">
     <div class="hero-panel">
-    <p class="eyebrow mb-2">Unsere Inntaler-Partie</p>
-    <h1 class="mb-0">Die Marthadörfler<br>stellen sich vor</h1>
+      <p class="eyebrow mb-2">Unsere Inntaler-Partie</p>
+      <h1 class="mb-0">Die Marthadörfler stellen sich vor</h1>
     </div>
   </div>
 </header>
 
-<main>
+<main id="inhalt" tabindex="-1">
   <section>
     <div class="container" style="max-width: 860px">
       <p class="lead">Dass eine Musikkapelle nicht immer nur in voller Besetzung spielen muss, um ansprechende Blasmusik zu machen, stellt unsere Inntaler-Partie, die Original Marthadörfler, immer wieder unter Beweis.</p>
@@ -92,9 +94,9 @@
       </div>
       <div class="col-md-4 small">
         <ul class="list-unstyled mb-0">
-          <li class="mb-1"><a href="impressum.html">Impressum</a></li>
-          <li class="mb-1"><a href="datenschutz.html">Datenschutz</a></li>
-          <li class="mb-1"><a href="https://www.musik-innsbruck-arzl.at/notenblattl/" target="_blank" rel="noopener">Notenblattl</a></li>
+          <li><a class="d-inline-block py-1" href="impressum.html">Impressum</a></li>
+          <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
+          <li><a class="d-inline-block py-1" href="https://www.musik-innsbruck-arzl.at/notenblattl/" target="_blank" rel="noopener">Notenblattl</a></li>
         </ul>
       </div>
     </div>

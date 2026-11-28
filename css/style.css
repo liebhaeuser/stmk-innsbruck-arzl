@@ -19,6 +19,24 @@ h1, h2, h3, .serif {
   color: var(--smk-blau);
 }
 
+/* Barrierefreiheit */
+:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
+[id] { scroll-margin-top: 90px; }
+.skip-link { position: absolute; top: .5rem; left: .5rem; z-index: 2000; background: var(--smk-blau); color: #fff; padding: .5rem 1rem; border-radius: 4px; }
+main:focus { outline: none; }
+
+.btn-smk-outline {
+  --bs-btn-color: var(--smk-blau);
+  --bs-btn-border-color: var(--smk-blau);
+  --bs-btn-hover-bg: var(--smk-blau);
+  --bs-btn-hover-border-color: var(--smk-blau);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-active-bg: var(--smk-blau);
+  --bs-btn-active-color: #fff;
+  border-radius: 2px;
+  padding: .7rem 1.4rem;
+}
+
 .btn-smk {
   --bs-btn-bg: var(--smk-rot);
   --bs-btn-border-color: var(--smk-rot);
@@ -34,6 +52,9 @@ h1, h2, h3, .serif {
 
 /* Navigation: transparent über dem Bild, beim Scrollen hell */
 .navbar-smk {
+  background: rgba(247, 244, 238, .85);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
   transition: background-color .25s ease, box-shadow .25s ease, padding .25s ease;
   padding-top: .9rem;
   padding-bottom: .9rem;
@@ -43,12 +64,13 @@ h1, h2, h3, .serif {
 .navbar-smk .nav-link:hover, .navbar-smk .nav-link.active { color: var(--smk-blau); text-decoration: underline; text-underline-offset: 6px; }
 .navbar-smk .navbar-toggler { border: 0; }
 .navbar-smk .navbar-toggler:focus { box-shadow: none; }
+.navbar-smk .navbar-toggler:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
 .navbar-smk .navbar-brand { line-height: 0; }
 
 .navbar-smk.scrolled,
 .navbar-smk.menu-open,
 .navbar-smk.solid {
-  background: var(--smk-creme);
+  background: rgba(247, 244, 238, .97);
   box-shadow: 0 1px 0 rgba(31, 47, 79, .12);
   padding-top: .35rem;
   padding-bottom: .35rem;
@@ -57,44 +79,42 @@ h1, h2, h3, .serif {
 .navbar-smk.menu-open .navbar-brand img,
 .navbar-smk.solid .navbar-brand img { height: 42px; }
 
-/* Hero mit Gruppenbild als Hintergrund */
-.hero {
-  position: relative;
-  min-height: 100svh;
-  display: flex;
-  align-items: center;
-  color: var(--smk-text);
-  background: var(--smk-creme) center 35% / cover no-repeat;
+/* Titelbild: Foto als Bild-Element, Textbox unten links (Desktop) bzw. unter dem Foto (Handy) */
+.hero { position: relative; background: var(--smk-creme); }
+.hero-bild { display: block; width: 100%; object-fit: cover; object-position: center 35%; }
+.hero-inhalt { position: relative; }
+.hero h1 { color: var(--smk-blau); font-size: clamp(2.2rem, 5vw, 3.5rem); line-height: 1.08; hyphens: manual; }
+.hero .lead { font-size: 1.15rem; font-weight: 500; color: var(--smk-text); }
+.hero-termin {
+  display: inline-block;
+  background: var(--smk-blau);
+  color: #fff;
+  font-size: .9rem;
+  padding: .4rem .8rem;
+  border-radius: 4px;
+  text-decoration: none;
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(247, 244, 238, .2);
+.hero-termin:hover, .hero-termin:focus-visible { background: var(--smk-rot); color: #fff; }
+.hero-panel { padding: 1.75rem 0 2.5rem; }
+
+@media (max-width: 991.98px) {
+  .hero { padding-top: 96px; }
+  .hero-bild { aspect-ratio: 4 / 3; height: auto; }
+  .hero-klein .hero-bild { aspect-ratio: 3 / 2; }
 }
-.hero > .container { position: relative; }
-.hero-klein { min-height: 70svh; padding-top: 5rem; }
-.hero h1 {
-  color: var(--smk-blau);
-  font-size: clamp(2.6rem, 8vw, 5rem);
-  line-height: 1.05;
-  hyphens: manual;
+@media (min-width: 992px) {
+  .hero { min-height: 88svh; display: flex; align-items: flex-end; }
+  .hero-klein { min-height: 70svh; }
+  .hero-bild { position: absolute; inset: 0; height: 100%; }
+  .hero-inhalt { padding-bottom: 3rem; }
+  .hero-panel {
+    max-width: 560px;
+    padding: 2rem 2.25rem;
+    background: rgba(247, 244, 238, .94);
+    border-radius: 6px;
+    box-shadow: 0 10px 40px rgba(15, 24, 42, .18);
+  }
 }
-.hero .lead { max-width: 38rem; margin-inline: auto; font-size: 1.2rem; }
-.hero-panel {
-  background: rgba(247, 244, 238, .9);
-  border-radius: 6px;
-  padding: 2.5rem 2rem;
-  max-width: 760px;
-  margin-inline: auto;
-  box-shadow: 0 10px 40px rgba(15, 24, 42, .18);
-}
-.hero-panel .lead { color: var(--smk-text); font-weight: 500; }
-@media (max-width: 575.98px) {
-  .hero-panel { padding: 1.75rem 1.25rem; }
-  .hero .lead { font-size: 1.05rem; }
-}
-.hero-scroll { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); color: var(--smk-blau); font-size: 1.6rem; }
 
 .page-header {
   padding: 8rem 0 3rem;
