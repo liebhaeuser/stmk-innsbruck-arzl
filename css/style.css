@@ -243,3 +243,12 @@ section { padding: 5rem 0; }
 .nb-platzhalter span { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; line-height: 1.1; }
 .nb-platzhalter strong { font-size: 1.1rem; }
 .nb-titel { font-weight: 700; color: var(--smk-blau); }
+
+/* Instrumentenkarussell */
+.karussell-hinweis { background: var(--smk-blau-hell); border-left: 4px solid var(--smk-blau); padding: 1rem 1.2rem; border-radius: 4px; }
+.karussell-formular fieldset { background: var(--smk-creme); border-radius: 6px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; }
+.karussell-formular legend { float: none; width: auto; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; font-weight: 600; color: var(--smk-blau); margin-bottom: .75rem; }
+.karussell-formular .form-control:focus, .karussell-formular .form-check-input:focus { border-color: var(--smk-blau); box-shadow: 0 0 0 .2rem rgba(31, 47, 79, .2); }
+.karussell-formular .form-check-input:checked { background-color: var(--smk-blau); border-color: var(--smk-blau); }
+.karussell-fehler { color: var(--smk-rot-dunkel); font-weight: 600; }
+.karussell-zahlung { border: 2px solid var(--smk-blau-hell); border-radius: 6px; padding: 1.25rem 1.5rem; }
