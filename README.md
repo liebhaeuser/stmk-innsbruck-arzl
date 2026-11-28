@@ -17,12 +17,12 @@ Statische Website auf Basis von [Bootstrap 5.3.9](https://getbootstrap.com/), oh
 
 ## Bilder
 
-Die Bilder werden vorerst direkt von der bisherigen Vereinsseite (image.jimcdn.com) geladen. Sobald sie lokal im Ordner `img/` liegen, die Adressen in den HTML-Dateien durch die Dateinamen unten ersetzen.
+Das Logo liegt lokal in `img/`. Die Fotos werden vorerst direkt von der bisherigen Vereinsseite (image.jimcdn.com) geladen. Sobald sie lokal im Ordner `img/` liegen, die Adressen in den HTML-Dateien durch die Dateinamen unten ersetzen.
 
 | Datei | Herkunft |
 | --- | --- |
 | `gruppenbild.jpg` | Gruppenfoto von der bisherigen Startseite |
-| `logo.png` | Vereinslogo (idealerweise freigestellt, mit transparentem Hintergrund) |
+| `logo.webp` | Vereinslogo, freigestellt mit transparentem Hintergrund (lokal vorhanden) |
 | `marthadoerfler-weste.jpg`, `marthadoerfler-janker.jpg` | Fotos von der bisherigen Marthadörfler-Seite |
 
 ## Texte

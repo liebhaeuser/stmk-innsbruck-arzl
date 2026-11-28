@@ -38,7 +38,7 @@ h1, h2, h3, .serif {
   padding-top: .9rem;
   padding-bottom: .9rem;
 }
-.navbar-smk .navbar-brand img { height: 64px; width: auto; mix-blend-mode: multiply; filter: brightness(1.12) contrast(1.2); transition: height .25s ease; }
+.navbar-smk .navbar-brand img { height: 64px; width: auto; transition: height .25s ease; }
 .navbar-smk .nav-link { color: var(--smk-blau); font-weight: 500; }
 .navbar-smk .nav-link:hover, .navbar-smk .nav-link.active { color: var(--smk-blau); text-decoration: underline; text-underline-offset: 6px; }
 .navbar-smk .navbar-toggler { border: 0; }
@@ -118,7 +118,7 @@ section { padding: 5rem 0; }
 .footer-smk { background: var(--smk-blau); color: rgba(255, 255, 255, .85); padding: 3rem 0 2rem; }
 .footer-smk a { color: #fff; }
 .footer-smk h2 { color: #fff; font-size: 1.4rem; }
-.footer-logo { height: 70px; background: #fff; border-radius: 50%; padding: 6px; }
+.footer-logo { height: 80px; background: #fff; border-radius: 6px; padding: 8px; }
 
 .foto-rahmen img { border-radius: 4px; }
 
