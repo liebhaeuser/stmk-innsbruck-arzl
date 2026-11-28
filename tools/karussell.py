@@ -39,12 +39,12 @@ body=f'''<header class="page-header">
       <p class="eyebrow mb-2">Auf einen Blick</p>
       <h2 class="display-6 mb-4">Die wichtigsten Kursdaten</h2>
       <div class="row g-4">
-        <div class="col-6 col-lg-2"><div class="fakt"><strong>22. Feb.</strong>Kursbeginn, Montag, 2027</div></div>
+        <div class="col-6 col-lg-2"><div class="fakt"><strong><time datetime="2027-02-22T15:00">22. Feb.</time></strong>Kursbeginn, Montag, 2027</div></div>
         <div class="col-6 col-lg-2"><div class="fakt"><strong>15:00</strong>Uhrzeit</div></div>
         <div class="col-6 col-lg-2"><div class="fakt"><strong>10 × 50</strong>wöchentliche Einheiten à 50 Minuten</div></div>
         <div class="col-6 col-lg-2"><div class="fakt"><strong>40 €</strong>Kursbeitrag pro Kind</div></div>
         <div class="col-6 col-lg-2"><div class="fakt"><strong>Arzl</strong>Vereinsheim, Schusterbergweg 15</div></div>
-        <div class="col-6 col-lg-2"><div class="fakt"><strong>23. Dez.</strong>Anmeldeschluss 2026</div></div>
+        <div class="col-6 col-lg-2"><div class="fakt"><strong><time datetime="2026-12-23">23. Dez.</time></strong>Anmeldeschluss 2026</div></div>
       </div>
       <p class="mt-4 mb-0">Der Kurs findet ab 10 Kindern statt, es können höchstens 20 Kinder teilnehmen. Die Plätze werden in der Reihenfolge der Anmeldungen vergeben.</p>
     </div>
@@ -84,7 +84,7 @@ body=f'''<header class="page-header">
     <div class="container" style="max-width: 860px">
       <p class="eyebrow mb-2">Anmeldung</p>
       <h2 class="display-6 mb-3">Jetzt anmelden</h2>
-      <p class="mb-4">Bitte melde dein Kind bis spätestens <strong>23. Dezember 2026</strong> an. Wenn du auf „Anmeldung senden“ klickst, öffnet sich dein E-Mail-Programm mit einer fertigen Nachricht an <a href="mailto:{MAIL}">{MAIL}</a> – du musst sie nur noch abschicken. Lieber auf Papier? Das <a href="downloads/instrumentenkarussell.pdf">Anmeldeformular mit allen Informationen (PDF)</a> kannst du ausdrucken und ausgefüllt einscannen.</p>
+      <p class="mb-4">Bitte melde dein Kind bis spätestens <strong><time datetime="2026-12-23">23. Dezember 2026</time></strong> an. Wenn du auf „Anmeldung senden“ klickst, öffnet sich dein E-Mail-Programm mit einer fertigen Nachricht an <a href="mailto:{MAIL}">{MAIL}</a> – du musst sie nur noch abschicken. Lieber auf Papier? Das <a href="downloads/instrumentenkarussell.pdf">Anmeldeformular mit allen Informationen (PDF)</a> kannst du ausdrucken und ausgefüllt einscannen.</p>
 
       <form id="karussell-formular" class="karussell-formular" novalidate>
         <fieldset>
@@ -143,7 +143,7 @@ body=f'''<header class="page-header">
         <div class="row g-4 align-items-center">
           <div class="col-md-8">
             <h3 class="h4 mb-2">Kursbeitrag und Zahlung</h3>
-            <p class="mb-2">Bitte überweise den Kursbeitrag von 40&nbsp;€ bis spätestens <strong>15. Jänner 2027</strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888, BIC RZTIAT22310. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
+            <p class="mb-2">Bitte überweise den Kursbeitrag von 40&nbsp;€ bis spätestens <strong><time datetime="2027-01-15">15. Jänner 2027</time></strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888, BIC RZTIAT22310. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
             <p class="small text-body-secondary mb-0">Bitte im Verwendungszweck den Namen deines Kindes ergänzen.</p>
             <button type="button" class="btn btn-smk-outline btn-sm mt-3 d-md-none" data-kopieren="AT593631000000225888"><i class="bi bi-copy" aria-hidden="true"></i> IBAN kopieren</button>
           </div>

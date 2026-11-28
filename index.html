@@ -10,6 +10,139 @@
   <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
   <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MusicGroup",
+      "@id": "https://www.musik-innsbruck-arzl.at/#verein",
+      "name": "Stadtmusikkapelle Innsbruck-Arzl",
+      "alternateName": "Stmk Innsbruck-Arzl",
+      "url": "https://www.musik-innsbruck-arzl.at/",
+      "logo": "https://www.musik-innsbruck-arzl.at/img/logo.webp",
+      "image": "https://www.musik-innsbruck-arzl.at/img/gruppenbild.jpg",
+      "foundingDate": "1803",
+      "genre": "Blasmusik",
+      "email": "obmann@musik-innsbruck-arzl.at",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Schusterbergweg 15",
+        "postalCode": "6020",
+        "addressLocality": "Innsbruck",
+        "addressCountry": "AT"
+      },
+      "sameAs": [
+        "https://www.facebook.com/stadtmusikkapelleinnsbruckarzl",
+        "https://www.instagram.com/musikkapelle_arzl/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.musik-innsbruck-arzl.at/#website",
+      "url": "https://www.musik-innsbruck-arzl.at/",
+      "name": "Stadtmusikkapelle Innsbruck-Arzl",
+      "inLanguage": "de-AT",
+      "publisher": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Adventsingen",
+      "startDate": "2026-12-13T17:00:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Kirche Arzl",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Innsbruck",
+          "postalCode": "6020",
+          "addressCountry": "AT"
+        }
+      },
+      "organizer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      },
+      "performer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      },
+      "endDate": "2026-12-13T19:00:00+01:00",
+      "url": "https://web.konzertmeister.app/appointment/4484704"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Frühjahrskonzert der Stadtmusikkapelle Innsbruck-Arzl",
+      "startDate": "2027-04-16",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Innsbruck-Arzl",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Innsbruck",
+          "postalCode": "6020",
+          "addressCountry": "AT"
+        }
+      },
+      "organizer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      },
+      "performer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Movie Night Arzl",
+      "startDate": "2027-06-18",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Innsbruck-Arzl",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Innsbruck",
+          "postalCode": "6020",
+          "addressCountry": "AT"
+        }
+      },
+      "organizer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      },
+      "performer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Movie Night Rum",
+      "startDate": "2027-08-19",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Rum",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rum",
+          "addressCountry": "AT"
+        }
+      },
+      "organizer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      },
+      "performer": {
+        "@id": "https://www.musik-innsbruck-arzl.at/#verein"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -107,36 +240,36 @@
         </div>
         <div class="col-lg-7">
           <a class="termin" href="https://web.konzertmeister.app/appointment/4484704" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">13</span><span class="monat">Dez 2026</span></div>
+            <time class="termin-datum" datetime="2026-12-13"><span class="tag">13</span><span class="monat">Dez 2026</span></time>
             <div><div class="termin-titel">Adventsingen<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Sonntag, 17:00–19:00 Uhr · Kirche</div></div>
           </a>
           <div class="termin">
-            <div class="termin-datum"><span class="tag">16</span><span class="monat">Apr 2027</span></div>
+            <time class="termin-datum" datetime="2027-04-16"><span class="tag">16</span><span class="monat">Apr 2027</span></time>
             <div><div class="termin-titel">Frühjahrskonzert</div><div class="small">Freitag</div></div>
           </div>
           <a class="termin" href="https://web.konzertmeister.app/appointment/4069978" target="_blank" rel="noopener">
-            <div class="termin-datum"><span class="tag">12</span><span class="monat">Jun 2027</span></div>
+            <time class="termin-datum" datetime="2027-06-12"><span class="tag">12</span><span class="monat">Jun 2027</span></time>
             <div><div class="termin-titel">Firmung<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Samstag, 10:00–12:00 Uhr · Kirchenausrückung</div></div>
           </a>
           <div class="termin">
-            <div class="termin-datum"><span class="tag">18</span><span class="monat">Jun 2027</span></div>
+            <time class="termin-datum" datetime="2027-06-18"><span class="tag">18</span><span class="monat">Jun 2027</span></time>
             <div><div class="termin-titel">Movie Night Arzl</div><div class="small">Freitag</div></div>
           </div>
           <div class="termin">
-            <div class="termin-datum"><span class="tag">19</span><span class="monat">Aug 2027</span></div>
+            <time class="termin-datum" datetime="2027-08-19"><span class="tag">19</span><span class="monat">Aug 2027</span></time>
             <div><div class="termin-titel">Movie Night Rum</div><div class="small">Donnerstag</div></div>
           </div>
           <h3 class="h4 mt-5 mb-3" id="proben">Proben</h3>
           <div class="termin termin-intern">
-            <div class="termin-datum"><span class="tag">1</span><span class="monat">Dez 2026</span></div>
+            <time class="termin-datum" datetime="2026-12-01"><span class="tag">1</span><span class="monat">Dez 2026</span></time>
             <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
           </div>
           <div class="termin termin-intern">
-            <div class="termin-datum"><span class="tag">8</span><span class="monat">Dez 2026</span></div>
+            <time class="termin-datum" datetime="2026-12-08"><span class="tag">8</span><span class="monat">Dez 2026</span></time>
             <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
           </div>
           <div class="termin termin-intern">
-            <div class="termin-datum"><span class="tag">15</span><span class="monat">Dez 2026</span></div>
+            <time class="termin-datum" datetime="2026-12-15"><span class="tag">15</span><span class="monat">Dez 2026</span></time>
             <div><div class="termin-titel">Weihnachtsfeier</div><div class="small">Dienstag, 20:00–22:00 Uhr</div></div>
           </div>
           <p class="small mt-3 mb-0">Geprobt wird jeden Dienstag von 20 bis 22 Uhr im Probelokal am Schusterbergweg 15. <a href="https://calendar.google.com/calendar/embed?src=fqpj3g4192u1doj07umm8apc0g%40group.calendar.google.com&amp;ctz=Europe%2FVienna&amp;mode=AGENDA&amp;hl=de" target="_blank" rel="noopener">Alle Probentermine im Kalender<span class="visually-hidden"> (öffnet Google Kalender)</span></a></p>
