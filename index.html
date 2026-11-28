@@ -74,7 +74,7 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Frühjahrskonzert der Stadtmusikkapelle Innsbruck-Arzl",
+      "name": "Frühjahrskonzert",
       "startDate": "2027-04-16",
       "eventStatus": "https://schema.org/EventScheduled",
       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -239,39 +239,45 @@
           <a href="https://www.musik-innsbruck-arzl.at/termine/" class="btn btn-smk-outline mt-2" target="_blank" rel="noopener">Alle Termine<span class="visually-hidden"> (öffnet die Terminseite)</span></a>
         </div>
         <div class="col-lg-7">
-          <a class="termin" href="https://web.konzertmeister.app/appointment/4484704" target="_blank" rel="noopener">
-            <time class="termin-datum" datetime="2026-12-13"><span class="tag">13</span><span class="monat">Dez 2026</span></time>
-            <div><div class="termin-titel">Adventsingen<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Sonntag, 17:00–19:00 Uhr · Kirche</div></div>
-          </a>
-          <div class="termin">
-            <time class="termin-datum" datetime="2027-04-16"><span class="tag">16</span><span class="monat">Apr 2027</span></time>
-            <div><div class="termin-titel">Frühjahrskonzert</div><div class="small">Freitag</div></div>
-          </div>
-          <a class="termin" href="https://web.konzertmeister.app/appointment/4069978" target="_blank" rel="noopener">
-            <time class="termin-datum" datetime="2027-06-12"><span class="tag">12</span><span class="monat">Jun 2027</span></time>
-            <div><div class="termin-titel">Firmung<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Samstag, 10:00–12:00 Uhr · Kirchenausrückung</div></div>
-          </a>
-          <div class="termin">
-            <time class="termin-datum" datetime="2027-06-18"><span class="tag">18</span><span class="monat">Jun 2027</span></time>
-            <div><div class="termin-titel">Movie Night Arzl</div><div class="small">Freitag</div></div>
-          </div>
-          <div class="termin">
-            <time class="termin-datum" datetime="2027-08-19"><span class="tag">19</span><span class="monat">Aug 2027</span></time>
-            <div><div class="termin-titel">Movie Night Rum</div><div class="small">Donnerstag</div></div>
-          </div>
+          <div class="termine-liste" data-termine="auftritte" data-max="3">
+            <a class="termin" href="https://web.konzertmeister.app/appointment/4484704" target="_blank" rel="noopener" data-ende="2026-12-13T19:00">
+              <time class="termin-datum" datetime="2026-12-13"><span class="tag">13</span><span class="monat">Dez 2026</span></time>
+              <div><div class="termin-titel">Adventsingen<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Sonntag, 17:00–19:00 Uhr · Kirche Arzl</div></div>
+            </a>
+            <div class="termin" data-ende="2027-04-16T23:59">
+              <time class="termin-datum" datetime="2027-04-16"><span class="tag">16</span><span class="monat">Apr 2027</span></time>
+              <div><div class="termin-titel">Frühjahrskonzert</div><div class="small">Freitag</div></div>
+            </div>
+            <a class="termin" href="https://web.konzertmeister.app/appointment/4069978" target="_blank" rel="noopener" data-ende="2027-06-12T12:00">
+              <time class="termin-datum" datetime="2027-06-12"><span class="tag">12</span><span class="monat">Jun 2027</span></time>
+              <div><div class="termin-titel">Firmung<i class="bi bi-box-arrow-up-right ms-1" aria-hidden="true"></i><span class="visually-hidden"> (öffnet Konzertmeister)</span></div><div class="small">Samstag, 10:00–12:00 Uhr · Kirchenausrückung</div></div>
+            </a>
+            <div class="termin" data-ende="2027-06-18T23:59">
+              <time class="termin-datum" datetime="2027-06-18"><span class="tag">18</span><span class="monat">Jun 2027</span></time>
+              <div><div class="termin-titel">Movie Night Arzl</div><div class="small">Freitag</div></div>
+            </div>
+            <div class="termin" data-ende="2027-08-19T23:59">
+              <time class="termin-datum" datetime="2027-08-19"><span class="tag">19</span><span class="monat">Aug 2027</span></time>
+              <div><div class="termin-titel">Movie Night Rum</div><div class="small">Donnerstag</div></div>
+            </div>
+            <p class="termine-leer small mb-0" hidden>Derzeit sind keine Auftritte eingetragen.</p>
+          </div><!-- /termine:auftritte -->
           <h3 class="h4 mt-5 mb-3" id="proben">Proben</h3>
-          <div class="termin termin-intern">
-            <time class="termin-datum" datetime="2026-12-01"><span class="tag">1</span><span class="monat">Dez 2026</span></time>
-            <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
-          </div>
-          <div class="termin termin-intern">
-            <time class="termin-datum" datetime="2026-12-08"><span class="tag">8</span><span class="monat">Dez 2026</span></time>
-            <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
-          </div>
-          <div class="termin termin-intern">
-            <time class="termin-datum" datetime="2026-12-15"><span class="tag">15</span><span class="monat">Dez 2026</span></time>
-            <div><div class="termin-titel">Weihnachtsfeier</div><div class="small">Dienstag, 20:00–22:00 Uhr</div></div>
-          </div>
+          <div class="termine-liste" data-termine="proben" data-max="3">
+            <div class="termin termin-intern" data-ende="2026-12-01T22:00">
+              <time class="termin-datum" datetime="2026-12-01"><span class="tag">1</span><span class="monat">Dez 2026</span></time>
+              <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
+            </div>
+            <div class="termin termin-intern" data-ende="2026-12-08T22:00">
+              <time class="termin-datum" datetime="2026-12-08"><span class="tag">8</span><span class="monat">Dez 2026</span></time>
+              <div><div class="termin-titel">Vollprobe</div><div class="small">Dienstag, 20:00–22:00 Uhr · Probelokal</div></div>
+            </div>
+            <div class="termin termin-intern" data-ende="2026-12-15T22:00">
+              <time class="termin-datum" datetime="2026-12-15"><span class="tag">15</span><span class="monat">Dez 2026</span></time>
+              <div><div class="termin-titel">Weihnachtsfeier</div><div class="small">Dienstag, 20:00–22:00 Uhr</div></div>
+            </div>
+            <p class="termine-leer small mb-0" hidden>Derzeit sind keine Proben eingetragen.</p>
+          </div><!-- /termine:proben -->
           <p class="small mt-3 mb-0">Geprobt wird jeden Dienstag von 20 bis 22 Uhr im Probelokal am Schusterbergweg 15. <a href="https://calendar.google.com/calendar/embed?src=fqpj3g4192u1doj07umm8apc0g%40group.calendar.google.com&amp;ctz=Europe%2FVienna&amp;mode=AGENDA&amp;hl=de" target="_blank" rel="noopener">Alle Probentermine im Kalender<span class="visually-hidden"> (öffnet Google Kalender)</span></a></p>
         </div>
       </div>
@@ -408,5 +414,6 @@
 <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
 <script src="js/main.js"></script>
 <script src="js/galerie.js"></script>
+<script src="js/termine.js"></script>
 </body>
 </html>

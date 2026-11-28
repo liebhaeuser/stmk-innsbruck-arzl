@@ -44,6 +44,20 @@ Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch m
 - Bootstrap 5.3.9 und Bootstrap Icons 1.11.3 (MIT-Lizenz)
 - Schriften Cormorant Garamond und Mulish von Google Fonts (SIL Open Font License), `vendor/fonts/fonts.css`
 
+## Termine
+
+Auftritte und Proben stehen in `data/termine.json`. Neue Termine dort eintragen und danach
+
+    python3 tools/termine.py
+
+ausführen; das Skript schreibt die Listen und die strukturierten Daten (schema.org MusicEvent) in `index.html`.
+
+- Pflichtfelder: `datum` (JJJJ-MM-TT) und `titel`; optional `beginn` und `ende` (HH:MM), `ort`, `link`, `gemeinde` (Standard: Innsbruck).
+- `"oeffentlich": true` markiert öffentliche Veranstaltungen; nur diese erscheinen in den strukturierten Daten.
+- Auf der Seite blendet `js/termine.js` vergangene Termine aus und zeigt je Liste höchstens drei (`data-max`). Ohne JavaScript sind alle eingetragenen Termine sichtbar.
+- Vergangene Termine können jederzeit aus der JSON-Datei gelöscht werden.
+- Der pre-commit-Hook prüft mit `--check`, ob `index.html` zur JSON-Datei passt.
+
 ## Navigationsmenü
 
 Das Menü wird zentral in `tools/navigation.py` gepflegt und von dort in alle Seiten geschrieben (aktuelle Seite wird automatisch markiert):
