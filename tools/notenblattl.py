@@ -42,7 +42,7 @@ o=[f'''<header class="page-header">
           <p class="eyebrow mb-2">Aktuelle Ausgabe</p>
           <h2 class="display-6 mb-2">Notenblattl {t}</h2>
           <p class="text-body-secondary mb-4">{a}</p>
-          <p class="mb-4">Das Notenblattl wird von unserem Redaktionsteam rund um Josef Putz und Wolfgang Fasser gestaltet. Hier können Sie jede Ausgabe online lesen.</p>
+          <p class="mb-4">Das Notenblattl wird von unserem Redaktionsteam rund um Josef Putz und Wolfgang Fasser gestaltet. Hier kannst du jede Ausgabe online lesen.</p>
           <div class="d-flex flex-wrap gap-3">
             {f'<a class="btn btn-smk" href="{yu}" target="_blank" rel="noopener">Online blättern<span class="visually-hidden"> (öffnet yumpu.com)</span></a>' if yu else ''}
             <a class="btn btn-smk-outline" href="{pdf}" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf me-1" aria-hidden="true"></i>PDF herunterladen</a>

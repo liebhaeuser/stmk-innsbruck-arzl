@@ -74,7 +74,7 @@ body=f'''<header class="page-header">
           <h3 class="h4 mb-3">Musik mit allen Sinnen</h3>
           <p>Neben den Instrumenten gehören Singen, Sprüche und Reime, Bodypercussion, Bewegungsspiele, Hörbeispiele und gemeinsames Musizieren dazu. Ein gemeinsames Lied begleitet die Kinder als roter Faden durch den Kurs.</p>
           <h3 class="h4 mt-4 mb-3">Wie geht es danach weiter?</h3>
-          <p class="mb-0">Während des Kurses achten die Betreuungspersonen auf Interesse, Motivation und die Freude Ihres Kindes. Am Ende laden wir Sie zu einem persönlichen Beratungsgespräch ins Probelokal ein. Gemeinsam mit Ihrem Kind sprechen wir über die nächsten Schritte und ein passendes Instrument – die Wünsche des Kindes stehen dabei im Mittelpunkt.</p>
+          <p class="mb-0">Während des Kurses achten die Betreuungspersonen auf Interesse, Motivation und die Freude deines Kindes. Am Ende laden wir dich zu einem persönlichen Beratungsgespräch ins Probelokal ein. Gemeinsam mit deinem Kind sprechen wir über die nächsten Schritte und ein passendes Instrument – die Wünsche des Kindes stehen dabei im Mittelpunkt.</p>
         </div>
       </div>
     </div>
@@ -84,7 +84,7 @@ body=f'''<header class="page-header">
     <div class="container" style="max-width: 860px">
       <p class="eyebrow mb-2">Anmeldung</p>
       <h2 class="display-6 mb-3">Jetzt anmelden</h2>
-      <p class="mb-4">Bitte melden Sie Ihr Kind bis spätestens <strong>23. Dezember 2026</strong> an. Wenn Sie auf „Anmeldung senden“ klicken, öffnet sich Ihr E-Mail-Programm mit einer fertigen Nachricht an <a href="mailto:{MAIL}">{MAIL}</a> – Sie müssen sie nur noch abschicken. Lieber auf Papier? Das <a href="downloads/instrumentenkarussell.pdf">Anmeldeformular mit allen Informationen (PDF)</a> können Sie ausdrucken und ausgefüllt einscannen.</p>
+      <p class="mb-4">Bitte melde dein Kind bis spätestens <strong>23. Dezember 2026</strong> an. Wenn du auf „Anmeldung senden“ klickst, öffnet sich dein E-Mail-Programm mit einer fertigen Nachricht an <a href="mailto:{MAIL}">{MAIL}</a> – du musst sie nur noch abschicken. Lieber auf Papier? Das <a href="downloads/instrumentenkarussell.pdf">Anmeldeformular mit allen Informationen (PDF)</a> kannst du ausdrucken und ausgefüllt einscannen.</p>
 
       <form id="karussell-formular" class="karussell-formular" novalidate>
         <fieldset>
@@ -107,11 +107,11 @@ body=f'''<header class="page-header">
 
         <fieldset>
           <legend>Musikalische Interessen</legend>
-          <p class="mb-2">Hat Ihr Kind bereits musikalische Erfahrungen gesammelt?</p>
+          <p class="mb-2">Hat dein Kind bereits musikalische Erfahrungen gesammelt?</p>
           <div class="form-check"><input class="form-check-input" type="radio" name="Musikalische Erfahrung" id="erf-nein" value="Nein, bisher noch nicht" checked><label class="form-check-label" for="erf-nein">Nein, bisher noch nicht</label></div>
           <div class="form-check"><input class="form-check-input" type="radio" name="Musikalische Erfahrung" id="erf-frueh" value="Musikalische Früherziehung"><label class="form-check-label" for="erf-frueh">Musikalische Früherziehung</label></div>
           <div class="form-check mb-3"><input class="form-check-input" type="radio" name="Musikalische Erfahrung" id="erf-andere" value="Andere musikalische Aktivitäten"><label class="form-check-label" for="erf-andere">Andere musikalische Aktivitäten</label></div>
-          <p class="mb-2">Interessiert sich Ihr Kind bereits für bestimmte Instrumente?</p>
+          <p class="mb-2">Interessiert sich dein Kind bereits für bestimmte Instrumente?</p>
           <div class="form-check"><input class="form-check-input" type="radio" name="Instrumentenwunsch" id="ins-nein" value="Nein, möglichst viele Instrumente kennenlernen" checked><label class="form-check-label" for="ins-nein">Nein, es möchte möglichst viele Instrumente kennenlernen.</label></div>
           <div class="form-check"><input class="form-check-input" type="radio" name="Instrumentenwunsch" id="ins-ja" value="Ja"><label class="form-check-label" for="ins-ja">Ja, folgende:</label></div>
           <input class="form-control mt-2" id="ins-welche" name="Gewünschte Instrumente" aria-label="Gewünschte Instrumente">
@@ -134,14 +134,14 @@ body=f'''<header class="page-header">
           <div class="form-check"><input class="form-check-input" type="checkbox" id="einverstanden" name="Einverständnis" value="Ja" required><label class="form-check-label" for="einverstanden">Hiermit melde ich mein Kind verbindlich zum Instrumentenkarussell der Stadtmusikkapelle Innsbruck-Arzl an. Ich nehme die Kursinformationen und den Kursbeitrag von 40&nbsp;€ zur Kenntnis und bin damit einverstanden, dass mein Kind die vorgestellten Instrumente unter fachkundiger Aufsicht ausprobieren darf.</label></div>
         </fieldset>
 
-        <p class="karussell-fehler" id="karussell-fehler" role="alert" hidden>Bitte füllen Sie alle Pflichtfelder aus und bestätigen Sie die Anmeldung.</p>
+        <p class="karussell-fehler" id="karussell-fehler" role="alert" hidden>Bitte fülle alle Pflichtfelder aus und bestätige die Anmeldung.</p>
         <button class="btn btn-smk" type="submit">Anmeldung senden</button>
-        <p class="small text-body-secondary mt-3 mb-0">Ihre Angaben werden nicht auf dieser Website gespeichert, sondern nur in die E-Mail übernommen, die Sie selbst abschicken.</p>
+        <p class="small text-body-secondary mt-3 mb-0">Deine Angaben werden nicht auf dieser Website gespeichert, sondern nur in die E-Mail übernommen, die du selbst abschickst.</p>
       </form>
 
       <div class="karussell-zahlung mt-5">
         <h3 class="h4 mb-2">Kursbeitrag und Zahlung</h3>
-        <p class="mb-0">Bitte überweisen Sie den Kursbeitrag von 40&nbsp;€ bis spätestens <strong>15. Jänner 2027</strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
+        <p class="mb-0">Bitte überweise den Kursbeitrag von 40&nbsp;€ bis spätestens <strong>15. Jänner 2027</strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
       </div>
       <p class="mt-4 mb-0">Wir freuen uns auf viele neugierige Kinder und zehn spannende Wochen voller Musik!</p>
     </div>

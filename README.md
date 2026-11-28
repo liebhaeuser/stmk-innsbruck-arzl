@@ -30,7 +30,7 @@ Alle Bilder liegen lokal in `img/`.
 
 ## Texte
 
-Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch mit Tiroler Begriffen, Erwachsene mit „Sie“, Kinder und Jugendliche mit „du“.
+Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch mit Tiroler Begriffen, alle Besucherinnen und Besucher werden mit „du“ angesprochen (nur Impressum und Datenschutz mit „Sie“).
 
 ## Offen
 
