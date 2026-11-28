@@ -42,4 +42,4 @@ Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch m
 ## Fremdbibliotheken in `vendor/`
 
 - Bootstrap 5.3.9 und Bootstrap Icons 1.11.3 (MIT-Lizenz)
-- Schriften Cormorant Garamond, Mulish und Figtree von Google Fonts (SIL Open Font License), `vendor/fonts/fonts.css`
+- Schriften Cormorant Garamond und Mulish von Google Fonts (SIL Open Font License), `vendor/fonts/fonts.css`

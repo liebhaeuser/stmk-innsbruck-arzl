@@ -50,11 +50,11 @@ main:focus { outline: none; }
   padding: .7rem 1.4rem;
 }
 
-/* Navigation (Variante A „Frisch & hell“): weiße Leiste, Figtree, hellblaue Pillen, roter Button */
+/* Navigation (Variante A „Frisch & hell“): weiße Leiste, Schrift Mulish, hellblaue Pillen, roter Button */
 .navbar-smk {
   background: #fff;
   box-shadow: 0 1px 0 rgba(31, 47, 79, .08), 0 6px 20px rgba(31, 47, 79, .06);
-  font-family: "Figtree", system-ui, sans-serif;
+  font-family: "Mulish", system-ui, sans-serif;
   padding-top: .55rem;
   padding-bottom: .55rem;
   transition: padding .25s ease;
@@ -66,7 +66,7 @@ main:focus { outline: none; }
 @media (min-width: 1200px) { .navbar-smk .marke { display: block; } }
 .navbar-smk .marke-kurz { color: var(--smk-blau); font-weight: 700; font-size: 1.05rem; letter-spacing: .01em; }
 @media (min-width: 1200px) { .navbar-smk .marke-kurz { display: none; } }
-.navbar-smk .nav-link { color: var(--smk-blau); font-weight: 600; border-radius: 2rem; padding: .45rem .65rem !important; margin: 0 .05rem; }
+.navbar-smk .nav-link { color: var(--smk-blau); font-weight: 500; border-radius: 2rem; padding: .45rem .65rem !important; margin: 0 .05rem; }
 .navbar-smk .nav-link:hover, .navbar-smk .nav-link:focus-visible { background: #e8f0fb; color: var(--smk-blau); }
 .navbar-smk .nav-link.active, .navbar-smk .nav-link.show { background: var(--smk-blau); color: #fff; }
 .navbar-smk .nav-link.btn-nav { background: var(--smk-rot); color: #fff; padding: .45rem 1.1rem !important; margin-left: .5rem; font-weight: 700; }
@@ -192,7 +192,7 @@ section { padding: 5rem 0; }
 
 /* Dropdown im Hauptmenü */
 .navbar-smk .dropdown-menu { background: #fff; border: 0; border-radius: 12px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); padding: .4rem; font-family: inherit; }
-.navbar-smk .dropdown-item { color: var(--smk-blau); font-weight: 600; padding: .5rem 1rem; border-radius: 8px; }
+.navbar-smk .dropdown-item { color: var(--smk-blau); font-weight: 500; padding: .5rem 1rem; border-radius: 8px; }
 .navbar-smk .dropdown-item:hover, .navbar-smk .dropdown-item:focus { background: #e8f0fb; color: var(--smk-blau); }
 .navbar-smk .dropdown-item.active, .navbar-smk .dropdown-item:active { background: var(--smk-blau); color: #fff; }
 @media (max-width: 1199.98px) {
