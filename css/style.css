@@ -83,7 +83,7 @@ main:focus { outline: none; }
 @media (max-width: 1199.98px) {
   .navbar-smk .nav-social { margin: .5rem 0 0; }
   .navbar-smk .nav-icon { font-size: 1rem; }
-  .navbar-smk .nav-icon { display: inline-flex; align-items: center; gap: .6rem; }
+  .navbar-smk .nav-link.nav-icon { display: inline-flex; align-items: center; gap: .6rem; }
   .navbar-smk .nav-icon-text { display: inline; }
 }
 .navbar-smk .navbar-toggler { border: 0; }
