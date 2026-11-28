@@ -43,3 +43,14 @@ Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch m
 
 - Bootstrap 5.3.9 und Bootstrap Icons 1.11.3 (MIT-Lizenz)
 - Schriften Cormorant Garamond und Mulish von Google Fonts (SIL Open Font License), `vendor/fonts/fonts.css`
+
+## Navigationsmenü
+
+Das Menü wird zentral in `tools/navigation.py` gepflegt und von dort in alle Seiten geschrieben (aktuelle Seite wird automatisch markiert):
+
+```
+python3 tools/navigation.py          # Menü in alle Seiten schreiben
+python3 tools/navigation.py --check  # prüfen, ob alle Seiten gleich sind
+```
+
+Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`) bricht einen Commit ab, wenn eine Seite abweicht.

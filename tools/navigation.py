@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Navigationsmenü zentral pflegen.
+
+Das Menü steht hier genau einmal (MENUE) und wird in alle Seiten geschrieben.
+Pro Seite werden nur die Linkpräfixe (index.html#…) und die Markierung der
+aktuellen Seite angepasst.
+
+  python3 tools/navigation.py          # Menü in alle Seiten schreiben
+  python3 tools/navigation.py --check  # nur prüfen (Exit-Code 1 bei Abweichung)
+"""
+import re, sys, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SEITEN = ['index.html', 'chronik.html', 'instrumentenkarussell.html', 'tbvm.html',
+          'marthadoerfler.html', 'notenblattl.html', 'impressum.html', 'datenschutz.html']
+SOLID = {'impressum.html', 'datenschutz.html'}  # Seiten ohne Kopf-Foto
+
+KAPELLE = [('Über uns', '#wer-wir-sind'), ('Termine', '#termine'), ('Mitspielen', '#mach-mit'),
+           ('Aktuelles', '#aktuelles'), ('Chronik', 'chronik.html')]
+HAUPT = [('Instrumentenkarussell', 'instrumentenkarussell.html', ''),
+         ('TBVM', 'tbvm.html', 'Team-basiertes Vereinsmanagement'),
+         ('Marthadörfler', 'marthadoerfler.html', ''),
+         ('Notenblattl', 'notenblattl.html', ''),
+         ('Kontakt', '#kontakt', '')]
+CTA = ('Mitspielen', '#mach-mit')
+SOCIAL = [('Facebook', 'https://www.facebook.com/stadtmusikkapelleinnsbruckarzl', 'bi-facebook'),
+          ('Instagram', 'https://www.instagram.com/musikkapelle_arzl/', 'bi-instagram')]
+
+
+def href(ziel, seite):
+    return ('index.html' + ziel) if ziel.startswith('#') and seite != 'index.html' else ziel
+
+
+def menue(seite):
+    aktiv = lambda ziel: (not ziel.startswith('#')) and ziel == seite
+    kapelle_aktiv = any(aktiv(z) for _, z in KAPELLE)
+    z = []
+    z.append(f'<nav class="navbar navbar-expand-xl navbar-smk fixed-top{" solid" if seite in SOLID else ""}" id="hauptnavigation">')
+    z.append('  <div class="container">')
+    z.append('    <a class="navbar-brand" href="index.html" aria-label="Stadtmusikkapelle Innsbruck-Arzl – zur Startseite">')
+    z.append('      <img src="img/logo.webp" alt="Logo der Stadtmusikkapelle Innsbruck-Arzl">')
+    z.append('      <span class="marke">Stadtmusikkapelle<strong>Innsbruck-Arzl</strong></span>')
+    z.append('      <span class="marke-kurz" aria-hidden="true">STMK <strong>Innsbruck-Arzl</strong></span>')
+    z.append('    </a>')
+    z.append('    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menue" aria-controls="menue" aria-expanded="false" aria-label="Menü öffnen">')
+    z.append('      <span class="navbar-toggler-icon"></span>')
+    z.append('    </button>')
+    z.append('    <div class="collapse navbar-collapse justify-content-end" id="menue">')
+    z.append('      <ul class="navbar-nav">')
+    z.append('        <li class="nav-item dropdown">')
+    z.append(f'          <a class="nav-link dropdown-toggle{" active" if kapelle_aktiv else ""}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Kapelle</a>')
+    z.append('          <ul class="dropdown-menu">')
+    for text, ziel in KAPELLE:
+        a = ' active" aria-current="page"' if aktiv(ziel) else '"'
+        z.append(f'            <li><a class="dropdown-item{a} href="{href(ziel, seite)}">{text}</a></li>')
+    z.append('          </ul>')
+    z.append('        </li>')
+    for text, ziel, titel in HAUPT:
+        a = ' active" aria-current="page"' if aktiv(ziel) else '"'
+        t = f' title="{titel}"' if titel else ''
+        z.append(f'        <li class="nav-item"><a class="nav-link{a}{t} href="{href(ziel, seite)}">{text}</a></li>')
+    z.append(f'        <li class="nav-item"><a class="nav-link btn-nav" href="{href(CTA[1], seite)}">{CTA[0]}</a></li>')
+    for i, (name, url, icon) in enumerate(SOCIAL):
+        klasse = 'nav-item nav-social' + (' nav-social-folge' if i else '')
+        z.append(f'        <li class="{klasse}"><a class="nav-link nav-icon" href="{url}" target="_blank" rel="noopener" aria-label="{name} (öffnet in neuem Fenster)"><i class="bi {icon}" aria-hidden="true"></i><span class="nav-icon-text">{name}</span></a></li>')
+    z.append('      </ul>')
+    z.append('    </div>')
+    z.append('  </div>')
+    z.append('</nav>')
+    return '\n'.join(z)
+
+
+def main():
+    pruefen = '--check' in sys.argv
+    abweichend = []
+    for seite in SEITEN:
+        pfad = ROOT / seite
+        alt = pfad.read_text(encoding='utf-8')
+        neu, n = re.subn(r'<nav class="navbar[^"]*" id="hauptnavigation">.*?</nav>', lambda m: menue(seite), alt, count=1, flags=re.S)
+        if n != 1:
+            sys.exit(f'{seite}: Navigation nicht gefunden')
+        if neu != alt:
+            abweichend.append(seite)
+            if not pruefen:
+                pfad.write_text(neu, encoding='utf-8')
+    if pruefen and abweichend:
+        print('Navigation weicht ab in: ' + ', '.join(abweichend) + '\n→ python3 tools/navigation.py ausführen')
+        sys.exit(1)
+    print(('Geprüft' if pruefen else 'Aktualisiert') + f': {len(SEITEN)} Seiten' + (f', geändert: {", ".join(abweichend)}' if abweichend and not pruefen else ''))
+
+
+if __name__ == '__main__':
+    main()
