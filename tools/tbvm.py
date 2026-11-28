@@ -81,7 +81,7 @@ for i,(k,n,c,lead,lt,txt,roles) in enumerate(T):
     <div class="container">
       <div class="row g-5">
         <div class="col-md-4 col-lg-3">
-          <img class="img-fluid tbvm-portrait" src="img/tbvm/{k}.jpg" alt="Porträt von {lead}" width="600" height="800" loading="lazy">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/{k}.jpg" alt="Porträt von {lead}" width="600" height="600" loading="lazy">
         </div>
         <div class="col-md-8 col-lg-9">
           <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
