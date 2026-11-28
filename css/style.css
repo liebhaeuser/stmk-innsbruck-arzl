@@ -89,12 +89,18 @@ main:focus { outline: none; }
 .navbar-smk .navbar-toggler { border: 0; }
 .navbar-smk .navbar-toggler:focus { box-shadow: none; }
 .navbar-smk .navbar-toggler:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
-.navbar-smk.scrolled,
-.navbar-smk.menu-open,
-.navbar-smk.solid { padding-top: .35rem; padding-bottom: .35rem; }
-.navbar-smk.scrolled .navbar-brand img,
-.navbar-smk.menu-open .navbar-brand img,
-.navbar-smk.solid .navbar-brand img { height: 44px; }
+/* Kompaktere Leiste beim Scrollen nur am Desktop. Mobil bleibt die Höhe
+   konstant (kein Springen beim Scrollen, Inhalt rutscht nicht unter die Leiste). */
+@media (min-width: 1200px) {
+  .navbar-smk.scrolled,
+  .navbar-smk.solid { padding-top: .35rem; padding-bottom: .35rem; }
+  .navbar-smk.scrolled .navbar-brand img,
+  .navbar-smk.solid .navbar-brand img { height: 44px; }
+}
+@media (max-width: 1199.98px) {
+  .navbar-smk, .navbar-smk .navbar-brand img { transition: none; }
+  .navbar-smk .navbar-brand img { height: 44px; }
+}
 @media (max-width: 1199.98px) {
   .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; }
   .navbar-smk .nav-link { display: inline-block; }
