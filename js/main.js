@@ -12,7 +12,7 @@
   if (nav && menue) {
     menue.addEventListener('show.bs.collapse', function () { nav.classList.add('menu-open'); });
     menue.addEventListener('hidden.bs.collapse', function () { nav.classList.remove('menu-open'); });
-    menue.querySelectorAll('a.nav-link').forEach(function (link) {
+    menue.querySelectorAll('a.nav-link:not(.dropdown-toggle), a.dropdown-item').forEach(function (link) {
       link.addEventListener('click', function () {
         if (menue.classList.contains('show') && window.bootstrap) {
           window.bootstrap.Collapse.getOrCreateInstance(menue).hide();
