@@ -13,17 +13,20 @@ Statische Website auf Basis von [Bootstrap 5.3.9](https://getbootstrap.com/), oh
 
 ## Ansehen
 
-`index.html` im Browser öffnen. Für Schriften, Bootstrap und Icons ist eine Internetverbindung nötig (CDN).
+`index.html` im Browser öffnen. Alle Schriften, Bootstrap, Bootstrap Icons und Bilder liegen im Repository (`vendor/`, `img/`), es wird kein CDN gebraucht. Nur die Google-Maps-Karte (nach Klick) und Links zu Konzertmeister und zur alten Seite gehen nach außen.
 
 ## Bilder
 
-Das Logo liegt lokal in `img/`. Die Fotos werden vorerst direkt von der bisherigen Vereinsseite (image.jimcdn.com) geladen. Sobald sie lokal im Ordner `img/` liegen, die Adressen in den HTML-Dateien durch die Dateinamen unten ersetzen.
+Alle Bilder liegen lokal in `img/`.
 
 | Datei | Herkunft |
 | --- | --- |
-| `gruppenbild.jpg` | Gruppenfoto von der bisherigen Startseite, unten Rasen weggeschnitten, 2400 × 1263 px (lokal vorhanden) |
-| `logo.webp` | Vereinslogo, freigestellt mit transparentem Hintergrund (lokal vorhanden) |
-| `marthadoerfler-weste.jpg`, `marthadoerfler-janker.jpg` | Fotos von der bisherigen Marthadörfler-Seite |
+| `gruppenbild.jpg` | Gruppenfoto von der bisherigen Startseite, unten Rasen weg, oben Himmel ergänzt, 2400 × 1419 px |
+| `logo.webp` | Vereinslogo, freigestellt mit transparentem Hintergrund |
+| `marthadoerfler-weste.jpg`, `marthadoerfler-janker.jpg` | Fotos von der bisherigen Marthadörfler-Seite, 1860 px breit |
+| `galerie/*.jpg`, `galerie/thumbs/*.jpg` | Gruppenbilder aus der Fotogalerie der bisherigen Seite (max. 2400 px) und Vorschaubilder 480 × 320 px |
+| `chronik/*.jpg` | Fotos und Dokumente aus der gedruckten Chronik |
+| `schriftzug-weiss.svg`, `schriftzug-blau.svg` | Schriftzug vom Plakat Frühjahrskonzert 2026, vektorisiert |
 
 ## Texte
 
@@ -35,4 +38,8 @@ Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch m
 - Impressum ergänzen: Vereinsanschrift, ZVR-Zahl, vertretungsbefugte Person, Vereinszweck
 - Datenschutz: Hosting-Anbieter ergänzen
 - Termine aktuell halten oder aus Konzertmeister einbinden
-- Schriften und Bootstrap lokal einbinden (Datenschutz)
+
+## Fremdbibliotheken in `vendor/`
+
+- Bootstrap 5.3.9 und Bootstrap Icons 1.11.3 (MIT-Lizenz)
+- Schriften Cormorant Garamond und Mulish von Google Fonts (SIL Open Font License), `vendor/fonts/fonts.css`

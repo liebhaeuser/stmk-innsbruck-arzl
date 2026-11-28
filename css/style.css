@@ -203,3 +203,8 @@ section { padding: 5rem 0; }
 .chronik-namen-liste { margin-top: .4rem; }
 .chronik-namen-liste summary { cursor: pointer; color: var(--smk-rot); font-weight: 600; }
 .chronik-namen-liste p { margin-top: .4rem; line-height: 1.55; }
+
+/* Galerie */
+.galerie-link { display: block; overflow: hidden; border-radius: 4px; box-shadow: 0 4px 16px rgba(15, 24, 42, .12); }
+.galerie-link img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .3s ease; }
+.galerie-link:hover img, .galerie-link:focus-visible img { transform: scale(1.04); }
