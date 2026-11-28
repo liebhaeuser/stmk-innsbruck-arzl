@@ -253,6 +253,16 @@ section { padding: 5rem 0; }
 .ehren-liste li { padding: .45rem 0; border-bottom: 1px solid rgba(31,47,79,.12); }
 .chronik-namen-liste summary { cursor: pointer; color: var(--smk-rot); font-weight: 600; }
 .chronik-namen-liste p { margin-top: .4rem; line-height: 1.55; }
+.chronik-namen-liste { background: rgba(255,255,255,.75); border: 1px solid rgba(31,47,79,.15); border-radius: 2px; padding: .5rem .9rem; }
+.chronik-namen-liste[open] { padding-bottom: .8rem; }
+.chronik-reihen-hinweis { font-size: .85rem; color: var(--bs-secondary-color); margin: .5rem 0 0; }
+.chronik-reihen { margin: 0; }
+.chronik-reihen dt { margin-top: .7rem; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--smk-blau); }
+.chronik-reihen dd { margin: 0; }
+.chronik-reihen ol { columns: 3 11rem; column-gap: 1.5rem; margin: .25rem 0 0; padding-left: 1.7rem; }
+.chronik-zeitleiste .chronik-reihen li { padding: .1rem 0; break-inside: avoid; color: var(--bs-body-color); }
+.chronik-zeitleiste .chronik-reihen li::before { content: none; }
+.chronik-reihen li::marker { color: var(--smk-rot); font-size: .85em; }
 
 /* Galerie */
 .galerie-link { display: block; overflow: hidden; border-radius: 4px; box-shadow: 0 4px 16px rgba(15, 24, 42, .12); }
