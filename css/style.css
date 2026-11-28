@@ -14,10 +14,14 @@
 body { background: var(--smk-creme); }
 
 h1, h2, h3, .serif {
-  font-family: "Cormorant Garamond", Georgia, serif;
+  font-family: "Source Serif 4", Georgia, serif;
   font-weight: 600;
+  font-variant-numeric: lining-nums;
   color: var(--smk-blau);
 }
+.display-5 { font-weight: 600; letter-spacing: -.015em; }
+.display-6 { font-size: calc(1.3rem + 1.1vw); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; }
+@media (min-width: 1200px) { .display-6 { font-size: 2.15rem; } }
 
 /* Barrierefreiheit */
 :focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
@@ -170,7 +174,7 @@ section { padding: 5rem 0; }
 .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; color: var(--smk-rot); font-weight: 700; }
 
 .fakt { border-left: 3px solid var(--smk-rot); padding-left: 1rem; }
-.fakt strong { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 2rem; color: var(--smk-blau); line-height: 1.1; }
+.fakt strong { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 1.8rem; font-variant-numeric: lining-nums; color: var(--smk-blau); line-height: 1.1; }
 
 .card-smk { border: 0; border-radius: 4px; box-shadow: 0 1px 0 rgba(31, 47, 79, .08), 0 8px 24px rgba(31, 47, 79, .06); height: 100%; }
 .card-smk .card-icon { width: 48px; height: 48px; border-radius: 50%; background: var(--smk-blau-hell); color: var(--smk-blau); display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 1rem; }
@@ -178,7 +182,7 @@ section { padding: 5rem 0; }
 .termin { display: flex; gap: 1.25rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid rgba(31, 47, 79, .12); color: inherit; text-decoration: none; }
 .termin:hover .termin-titel { color: var(--smk-rot); }
 .termin-datum { display: block; flex: 0 0 4.5rem; text-align: center; background: var(--smk-blau); color: #fff; border-radius: 4px; padding: .5rem 0; line-height: 1.1; }
-.termin-datum .tag { font-size: 1.6rem; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; display: block; }
+.termin-datum .tag { font-size: 1.4rem; font-family: "Source Serif 4", Georgia, serif; font-weight: 600; font-variant-numeric: lining-nums tabular-nums; display: block; }
 .termin-datum .monat { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
 .termin-titel { font-weight: 700; color: var(--smk-blau); }
 .termin-intern .termin-datum { background: var(--smk-blau-hell); color: var(--smk-blau); }
@@ -241,7 +245,7 @@ section { padding: 5rem 0; }
 .chronik-zeitleiste li { position: relative; padding: 0 0 1.6rem 1.6rem; }
 .chronik-zeitleiste li::before { content: ""; position: absolute; left: -7px; top: .55rem; width: 12px; height: 12px; border-radius: 50%; background: var(--smk-rot); box-shadow: 0 0 0 3px var(--smk-creme); }
 .section-alt .chronik-zeitleiste li::before { box-shadow: 0 0 0 3px #fff; }
-.chronik-jahr { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; font-weight: 600; color: var(--smk-blau); line-height: 1.2; margin-bottom: .2rem; }
+.chronik-jahr { font-family: "Source Serif 4", Georgia, serif; font-size: 1.35rem; font-weight: 600; font-variant-numeric: lining-nums tabular-nums; color: var(--smk-blau); line-height: 1.2; margin-bottom: .2rem; }
 .chronik-punkte { margin: 0; padding-left: 1.1rem; list-style: disc; }
 .chronik-zeitleiste .chronik-punkte li { padding: 0 0 .3rem; }
 .chronik-zeitleiste .chronik-punkte li:last-child { padding-bottom: 0; }
@@ -276,7 +280,7 @@ section { padding: 5rem 0; }
 .tbvm-vorstand { border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
 .tbvm-struktur { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
 .tbvm-spalte { border-top: 5px solid var(--team); background: var(--smk-creme); border-radius: 4px; padding: 1rem; }
-.tbvm-kopf { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.4rem; font-weight: 600; color: var(--smk-blau); text-decoration: none; margin-bottom: .5rem; }
+.tbvm-kopf { display: block; font-family: "Source Serif 4", Georgia, serif; font-size: 1.4rem; font-weight: 600; color: var(--smk-blau); text-decoration: none; margin-bottom: .5rem; }
 .tbvm-kopf:hover { text-decoration: underline; }
 .tbvm-spalte ul { list-style: none; padding: 0; margin: 0; font-size: .9rem; }
 .tbvm-spalte li { padding: .3rem 0; border-bottom: 1px solid rgba(31, 47, 79, .1); }
@@ -294,14 +298,14 @@ section { padding: 5rem 0; }
 .nb-cover:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15, 24, 42, .22); }
 .nb-cover img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
 .nb-platzhalter { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 3 / 4; padding: 1.2rem; background: var(--smk-blau); color: #fff; }
-.nb-platzhalter span { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; line-height: 1.1; }
+.nb-platzhalter span { font-family: "Source Serif 4", Georgia, serif; font-size: 1.6rem; line-height: 1.1; }
 .nb-platzhalter strong { font-size: 1.1rem; }
 .nb-titel { font-weight: 700; color: var(--smk-blau); }
 
 /* Instrumentenkarussell */
 .karussell-hinweis { background: var(--smk-blau-hell); border-left: 4px solid var(--smk-blau); padding: 1rem 1.2rem; border-radius: 4px; }
 .karussell-formular fieldset { background: var(--smk-creme); border-radius: 6px; padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; }
-.karussell-formular legend { float: none; width: auto; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.5rem; font-weight: 600; color: var(--smk-blau); margin-bottom: .75rem; }
+.karussell-formular legend { float: none; width: auto; font-family: "Source Serif 4", Georgia, serif; font-size: 1.5rem; font-weight: 600; color: var(--smk-blau); margin-bottom: .75rem; }
 .karussell-formular .form-control:focus, .karussell-formular .form-check-input:focus { border-color: var(--smk-blau); box-shadow: 0 0 0 .2rem rgba(31, 47, 79, .2); }
 .karussell-formular .form-check-input:checked { background-color: var(--smk-blau); border-color: var(--smk-blau); }
 .karussell-fehler { color: var(--smk-rot-dunkel); font-weight: 600; }
