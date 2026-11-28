@@ -8,8 +8,8 @@ Statische Website auf Basis von [Bootstrap 5.3.9](https://getbootstrap.com/), oh
 | --- | --- |
 | `index.html` | Startseite: Gruppenbild, Wer wir sind, Mach mit, Termine, Aktuelles, FAQ, Kontakt |
 | `marthadoerfler.html` | Die Inntaler-Partie mit Text, Besetzung und Fotos |
-| `impressum.html` | Vorlage, Angaben in eckigen Klammern ergänzen |
-| `datenschutz.html` | Vorlage, vor Veröffentlichung prüfen lassen |
+| `impressum.html` | Verantwortlicher, Copyright und Haftung von der bisherigen Seite; Pflichtangaben noch offen |
+| `datenschutz.html` | Verantwortlicher von der bisherigen Seite, Dienste an die neue Seite angepasst |
 
 ## Ansehen
 
@@ -31,8 +31,8 @@ Tonalität nach dem Vorbild des Notenblattl: warm und persönlich, Hochdeutsch m
 
 ## Offen
 
-- E-Mail-Adresse im Kontaktbereich (`mailto:[E-Mail-Adresse eintragen]`)
 - FAQ-Antwort zu Anfragen für die Marthadörfler
-- Impressum und Datenschutz vervollständigen
+- Impressum ergänzen: Vereinsanschrift, ZVR-Zahl, vertretungsbefugte Person, Vereinszweck
+- Datenschutz: Hosting-Anbieter ergänzen
 - Termine aktuell halten oder aus Konzertmeister einbinden
 - Schriften und Bootstrap lokal einbinden (Datenschutz)
