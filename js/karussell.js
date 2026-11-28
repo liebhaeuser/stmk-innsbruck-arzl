@@ -3,7 +3,8 @@
   var form = document.getElementById('karussell-formular');
   if (!form) return;
   var fehler = document.getElementById('karussell-fehler');
-  var ziel = 'jugend@musik-innsbruck-arzl.at';
+  // Vorläufig: Testadresse statt jugend@musik-innsbruck-arzl.at (vor Go-live zurückstellen)
+  var ziel = 'liebhaeuser@mailbox.org';
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();

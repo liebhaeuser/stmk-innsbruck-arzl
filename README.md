@@ -54,3 +54,7 @@ python3 tools/navigation.py --check  # prüfen, ob alle Seiten gleich sind
 ```
 
 Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`) bricht einen Commit ab, wenn eine Seite abweicht.
+
+## Vor dem Go-live zurückstellen
+
+- E-Mail-Links (`mailto:`) und das Ziel des Anmeldeformulars (`js/karussell.js`, `var ziel`) zeigen vorläufig auf die Testadresse liebhaeuser@mailbox.org. Sichtbar stehen die echten Vereinsadressen. Vor dem Livegang wieder auf obmann@ bzw. jugend@musik-innsbruck-arzl.at stellen.
