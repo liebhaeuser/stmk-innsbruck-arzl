@@ -40,3 +40,28 @@
   var welche = document.getElementById('ins-welche');
   if (welche) welche.addEventListener('input', function () { if (welche.value) document.getElementById('ins-ja').checked = true; });
 })();
+
+// Foto der Jugendbanda: zuerst das brave Bild, beim Darüberfahren zufällig eine lustige Variante
+(function () {
+  document.querySelectorAll('.wechselbild').forEach(function (box) {
+    var lustig = box.querySelectorAll('.wechselbild-lustig');
+    var letzte = -1;
+    var zeigen = function () {
+      var i = Math.floor(Math.random() * lustig.length);
+      if (lustig.length > 1 && i === letzte) i = (i + 1) % lustig.length;
+      letzte = i;
+      lustig.forEach(function (img, n) { img.classList.toggle('sichtbar', n === i); });
+      box.classList.add('lustig');
+    };
+    var zurueck = function () { box.classList.remove('lustig'); };
+    box.addEventListener('mouseenter', zeigen);
+    box.addEventListener('mouseleave', zurueck);
+    box.addEventListener('focus', zeigen);
+    box.addEventListener('blur', zurueck);
+    // Touch: Antippen wechselt hin und her
+    box.addEventListener('touchstart', function (e) {
+      e.preventDefault();
+      if (box.classList.contains('lustig')) zurueck(); else zeigen();
+    }, { passive: false });
+  });
+})();

@@ -252,3 +252,11 @@ section { padding: 5rem 0; }
 .karussell-formular .form-check-input:checked { background-color: var(--smk-blau); border-color: var(--smk-blau); }
 .karussell-fehler { color: var(--smk-rot-dunkel); font-weight: 600; }
 .karussell-zahlung { border: 2px solid var(--smk-blau-hell); border-radius: 6px; padding: 1.25rem 1.5rem; }
+
+/* Wechselbild: braves Foto, beim Hover lustige Variante */
+.wechselbild { position: relative; border-radius: 4px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); cursor: pointer; }
+.wechselbild img { display: block; width: 100%; height: auto; }
+.wechselbild .wechselbild-lustig { position: absolute; inset: 0; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
+.wechselbild.lustig .wechselbild-lustig.sichtbar { opacity: 1; }
+.wechselbild:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .wechselbild .wechselbild-lustig { transition: none; } }

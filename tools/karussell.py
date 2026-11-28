@@ -24,7 +24,11 @@ body=f'''<header class="page-header">
           </div>
         </div>
         <div class="col-lg-6">
-          <img class="img-fluid tbvm-vorstand" src="img/jugend/jugendbanda-1.jpg" alt="Jugendliche der Jugendbanda Arzl in Tracht mit ihren Instrumenten" width="1600" height="1068" loading="lazy">
+          <div class="wechselbild" tabindex="0" aria-label="Foto der Jugendbanda – mit der Maus darüberfahren oder antippen für eine lustige Variante">
+            <img class="wechselbild-brav" src="img/jugend/jugendbanda-2.jpg" alt="Jugendliche der Jugendbanda Arzl in Tracht mit ihren Instrumenten" width="1600" height="1068" loading="lazy">
+            <img class="wechselbild-lustig" src="img/jugend/jugendbanda-1.jpg" alt="" width="1600" height="1068" loading="lazy">
+            <img class="wechselbild-lustig" src="img/jugend/jugendbanda-3.jpg" alt="" width="1600" height="1068" loading="lazy">
+          </div>
         </div>
       </div>
     </div>
