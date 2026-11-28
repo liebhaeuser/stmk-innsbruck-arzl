@@ -127,7 +127,7 @@ main:focus { outline: none; }
 .hero-panel { padding: 1.75rem 0 2.5rem; }
 
 @media (max-width: 991.98px) {
-  .hero { padding-top: 96px; }
+  .hero { padding-top: 72px; } /* = Höhe der Navigationsleiste mobil */
   .hero-bild { aspect-ratio: 4 / 3; height: auto; }
   .hero-klein .hero-bild { aspect-ratio: 3 / 2; }
 }
