@@ -286,3 +286,11 @@ section { padding: 5rem 0; }
 /* Mobil: kein seitliches Verschieben der Seite */
 @media (max-width: 767.98px) { .row.g-5 { --bs-gutter-x: 1.5rem; } }
 html, body { overflow-x: clip; }
+
+/* Spendenkonto: QR-Code (Desktop) und IBAN kopieren (Handy) */
+.spende-qr { align-items: center; gap: .9rem; margin-bottom: .5rem; }
+.spende-qr img { width: 110px; height: 110px; border-radius: 6px; background: #fff; padding: 4px; }
+.spende-qr span { font-size: .8rem; color: rgba(255, 255, 255, .75); max-width: 10rem; }
+.btn-kopieren { background: transparent; color: #fff; border: 1px solid rgba(255, 255, 255, .45); border-radius: 2rem; padding: .35rem .9rem; font-size: .85rem; }
+.btn-kopieren:hover, .btn-kopieren:focus-visible { background: #fff; color: var(--smk-blau); }
+.karussell-qr { width: 160px; height: 160px; border-radius: 8px; box-shadow: 0 4px 16px rgba(15, 24, 42, .12); }

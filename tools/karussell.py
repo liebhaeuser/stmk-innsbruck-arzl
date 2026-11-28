@@ -140,8 +140,18 @@ body=f'''<header class="page-header">
       </form>
 
       <div class="karussell-zahlung mt-5">
-        <h3 class="h4 mb-2">Kursbeitrag und Zahlung</h3>
-        <p class="mb-0">Bitte überweise den Kursbeitrag von 40&nbsp;€ bis spätestens <strong>15. Jänner 2027</strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
+        <div class="row g-4 align-items-center">
+          <div class="col-md-8">
+            <h3 class="h4 mb-2">Kursbeitrag und Zahlung</h3>
+            <p class="mb-2">Bitte überweise den Kursbeitrag von 40&nbsp;€ bis spätestens <strong>15. Jänner 2027</strong> an die Stadtmusikkapelle Innsbruck/Arzl, IBAN AT59&nbsp;3631&nbsp;0000&nbsp;0022&nbsp;5888, BIC RZTIAT22310. Nach Eingang der Zahlung ist die Teilnahme fix.</p>
+            <p class="small text-body-secondary mb-0">Bitte im Verwendungszweck den Namen deines Kindes ergänzen.</p>
+            <button type="button" class="btn btn-smk-outline btn-sm mt-3 d-md-none" data-kopieren="AT593631000000225888"><i class="bi bi-copy" aria-hidden="true"></i> IBAN kopieren</button>
+          </div>
+          <div class="col-md-4 d-none d-md-block text-center">
+            <img class="karussell-qr" src="img/qr-instrumentenkarussell.svg" alt="QR-Code für die Überweisung des Kursbeitrags von 40 Euro" width="160" height="160" loading="lazy">
+            <p class="small text-body-secondary mt-2 mb-0">Mit der Banking-App scannen<br>(40&nbsp;€, „Instrumentenkarussell“)</p>
+          </div>
+        </div>
       </div>
       <p class="mt-4 mb-0">Wir freuen uns auf viele neugierige Kinder und zehn spannende Wochen voller Musik!</p>
     </div>

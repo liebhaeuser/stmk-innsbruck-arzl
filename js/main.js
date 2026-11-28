@@ -40,3 +40,18 @@
     });
   }
 })();
+
+// IBAN in die Zwischenablage kopieren (Knöpfe mit data-kopieren)
+document.querySelectorAll('[data-kopieren]').forEach(function (knopf) {
+  knopf.addEventListener('click', function () {
+    var text = knopf.getAttribute('data-kopieren');
+    var fertig = function () {
+      var alt = knopf.innerHTML;
+      knopf.textContent = 'IBAN kopiert ✓';
+      setTimeout(function () { knopf.innerHTML = alt; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(fertig, function () { window.prompt('IBAN:', text); });
+    } else { window.prompt('IBAN:', text); }
+  });
+});
