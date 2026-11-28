@@ -208,3 +208,20 @@ section { padding: 5rem 0; }
 .galerie-link { display: block; overflow: hidden; border-radius: 4px; box-shadow: 0 4px 16px rgba(15, 24, 42, .12); }
 .galerie-link img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .3s ease; }
 .galerie-link:hover img, .galerie-link:focus-visible img { transform: scale(1.04); }
+
+/* TBVM */
+.tbvm-vorstand { border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
+.tbvm-struktur { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.tbvm-spalte { border-top: 5px solid var(--team); background: var(--smk-creme); border-radius: 4px; padding: 1rem; }
+.tbvm-kopf { display: block; font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.4rem; font-weight: 600; color: var(--smk-blau); text-decoration: none; margin-bottom: .5rem; }
+.tbvm-kopf:hover { text-decoration: underline; }
+.tbvm-spalte ul { list-style: none; padding: 0; margin: 0; font-size: .9rem; }
+.tbvm-spalte li { padding: .3rem 0; border-bottom: 1px solid rgba(31, 47, 79, .1); }
+.tbvm-spalte li:last-child { border-bottom: 0; }
+.tbvm-portrait { border-radius: 4px; border-bottom: 6px solid var(--team); box-shadow: 0 8px 24px rgba(15, 24, 42, .15); }
+.tbvm-eyebrow { color: var(--team); }
+.tbvm-rollen { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem 2rem; }
+.tbvm-rollen-schmal { grid-template-columns: 1fr; }
+.tbvm-rolle { border-left: 3px solid var(--team, var(--smk-rot)); padding-left: .9rem; }
+.tbvm-rolle dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #5a6475; font-weight: 700; }
+.tbvm-rolle dd { margin: .15rem 0 0; }
