@@ -146,7 +146,8 @@ main:focus { outline: none; }
   /* Kleiner Kopfbereich (Unterseiten): Foto vollständig rechts, unscharf erweiterter Hintergrund */
   .hero-klein { min-height: 62svh; overflow: hidden; background: var(--smk-blau); }
   .hero-unschaerfe { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: blur(28px) brightness(.62) saturate(.9); }
-  .hero-klein .hero-bild { left: 42%; width: 58%; object-fit: contain; object-position: center; }
+  .hero-klein .hero-bild { left: 42%; width: 58%; top: 80px; height: calc(100% - 80px); object-fit: contain; object-position: center top; }
+  .hero-klein { padding-top: 80px; }
   .hero-klein .hero-inhalt { z-index: 1; }
   .hero-klein .hero-panel { max-width: 440px; }
 }
