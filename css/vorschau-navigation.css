@@ -1,0 +1,67 @@
+/* Vorschau: drei Varianten der Navigationsleiste (Klasse am <body>) */
+.marke { display: none; }
+.nav-cta { display: none; }
+
+/* gemeinsame Basis aller Varianten */
+body[class*="nav-"] .navbar-smk { -webkit-backdrop-filter: none; backdrop-filter: none; padding-top: .55rem; padding-bottom: .55rem; }
+body[class*="nav-"] .navbar-smk .navbar-brand { display: flex; align-items: center; gap: .7rem; line-height: 1; }
+body[class*="nav-"] .navbar-smk .navbar-brand img { height: 52px; }
+body[class*="nav-"] .navbar-smk.scrolled .navbar-brand img { height: 44px; }
+body[class*="nav-"] .marke { display: block; font-size: .78rem; line-height: 1.15; text-transform: uppercase; letter-spacing: .08em; }
+body[class*="nav-"] .marke strong { display: block; font-size: 1rem; letter-spacing: .02em; text-transform: none; }
+body[class*="nav-"] .nav-cta { display: block; }
+body[class*="nav-"] .navbar-smk .nav-link { text-decoration: none !important; }
+body[class*="nav-"] .navbar-smk .nav-link.btn-nav { border-radius: 2rem; padding: .45rem 1.1rem; margin-left: .5rem; font-weight: 700; }
+@media (max-width: 1199.98px) { body[class*="nav-"] .marke { display: none; } }
+@media (max-width: 991.98px) { body[class*="nav-"] .navbar-smk .nav-link.btn-nav { display: inline-block; margin: .5rem 0 0; } }
+
+/* A – Frisch & hell: weiß, Figtree, Pillen in Hellblau, roter Button */
+.nav-a .navbar-smk, .nav-a .navbar-smk.scrolled, .nav-a .navbar-smk.menu-open { background: #fff; box-shadow: 0 1px 0 rgba(31, 47, 79, .08), 0 6px 20px rgba(31, 47, 79, .06); }
+.nav-a .navbar-smk, .nav-a .navbar-smk .dropdown-menu { font-family: "Figtree", system-ui, sans-serif; }
+.nav-a .marke { color: var(--smk-blau); font-family: "Figtree", sans-serif; }
+.nav-a .navbar-smk .nav-link { color: var(--smk-blau); font-weight: 600; border-radius: 2rem; padding: .45rem .9rem; margin: 0 .1rem; }
+.nav-a .navbar-smk .nav-link:hover { background: #e8f0fb; }
+.nav-a .navbar-smk .nav-link.active { background: var(--smk-blau); color: #fff; }
+.nav-a .navbar-smk .nav-link.btn-nav { background: var(--smk-rot); color: #fff; }
+.nav-a .navbar-smk .nav-link.btn-nav:hover { background: var(--smk-rot-dunkel); }
+.nav-a .navbar-smk .dropdown-menu { background: #fff; border-radius: 12px; }
+.nav-a .navbar-smk .dropdown-item { font-weight: 600; }
+.nav-a .navbar-smk .dropdown-item:hover { background: #e8f0fb; }
+
+/* B – Vereinsblau kräftig: blaue Leiste, Outfit, Akzent Sonnengelb */
+.nav-b .navbar-smk, .nav-b .navbar-smk.scrolled, .nav-b .navbar-smk.menu-open { background: var(--smk-blau); box-shadow: 0 4px 18px rgba(15, 24, 42, .25); }
+.nav-b .navbar-smk, .nav-b .navbar-smk .dropdown-menu { font-family: "Outfit", system-ui, sans-serif; }
+.nav-b .navbar-smk .navbar-brand img { background: #fff; border-radius: 50%; padding: 5px; }
+.nav-b .marke { color: #fff; font-family: "Outfit", sans-serif; }
+.nav-b .marke span { color: #f6c445; }
+.nav-b .navbar-smk .nav-link { color: rgba(255, 255, 255, .88); font-weight: 500; padding: .5rem .85rem; position: relative; }
+.nav-b .navbar-smk .nav-link:hover, .nav-b .navbar-smk .nav-link.active { color: #fff; }
+.nav-b .navbar-smk .nav-link:not(.btn-nav)::after { content: ""; position: absolute; left: .85rem; right: .85rem; bottom: .2rem; height: 3px; border-radius: 3px; background: #f6c445; transform: scaleX(0); transition: transform .2s ease; }
+.nav-b .navbar-smk .nav-link:hover::after, .nav-b .navbar-smk .nav-link.active::after { transform: scaleX(1); }
+.nav-b .navbar-smk .dropdown-toggle::after { border-top-color: currentColor; }
+.nav-b .navbar-smk .nav-link.btn-nav { background: #f6c445; color: var(--smk-blau); }
+.nav-b .navbar-smk .nav-link.btn-nav:hover { background: #ffd666; }
+.nav-b .navbar-smk .navbar-toggler-icon { filter: invert(1); }
+.nav-b .navbar-smk .dropdown-menu { background: #26395f; border-radius: 10px; }
+.nav-b .navbar-smk .dropdown-item { color: #fff; }
+.nav-b .navbar-smk .dropdown-item:hover, .nav-b .navbar-smk .dropdown-item:focus { background: rgba(255, 255, 255, .1); color: #fff; }
+.nav-b .navbar-smk .dropdown-item.active { background: #f6c445; color: var(--smk-blau); }
+
+/* C – Himmelblau: hellblaue Leiste, rot-weiß-rote Kante, Outfit, blauer Button */
+.nav-c .navbar-smk, .nav-c .navbar-smk.scrolled, .nav-c .navbar-smk.menu-open { background: #eaf2fc; box-shadow: 0 1px 0 rgba(31, 47, 79, .1); border-top: 4px solid transparent; border-image: linear-gradient(90deg, var(--smk-rot) 0 33.3%, #fff 33.3% 66.6%, var(--smk-rot) 66.6%) 1; }
+.nav-c .navbar-smk, .nav-c .navbar-smk .dropdown-menu { font-family: "Outfit", system-ui, sans-serif; }
+.nav-c .marke { color: var(--smk-blau); font-family: "Outfit", sans-serif; }
+.nav-c .navbar-smk .nav-link { color: var(--smk-blau); font-weight: 500; padding: .5rem .85rem; position: relative; }
+.nav-c .navbar-smk .nav-link:hover { color: var(--smk-rot); }
+.nav-c .navbar-smk .nav-link.active { color: var(--smk-blau); font-weight: 600; }
+.nav-c .navbar-smk .nav-link.active:not(.dropdown-toggle)::before, .nav-c .navbar-smk .dropdown-toggle.active::before { content: ""; position: absolute; left: 50%; bottom: 0; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--smk-rot); }
+.nav-c .navbar-smk .nav-link.btn-nav { background: var(--smk-blau); color: #fff; }
+.nav-c .navbar-smk .nav-link.btn-nav:hover { background: #2d4572; color: #fff; }
+.nav-c .navbar-smk .dropdown-menu { background: #fff; border-radius: 10px; border-top: 3px solid var(--smk-rot); }
+
+/* Umschalter der Vorschau */
+.vorschau-schalter { position: fixed; left: 1rem; bottom: 1rem; z-index: 2000; background: #fff; border-radius: 12px; box-shadow: 0 8px 30px rgba(15, 24, 42, .25); padding: .75rem 1rem; font: 500 .85rem "Mulish", sans-serif; color: var(--smk-blau); max-width: 300px; }
+.vorschau-schalter p { margin: 0 0 .5rem; font-weight: 700; }
+.vorschau-schalter button { border: 2px solid var(--smk-blau); background: #fff; color: var(--smk-blau); border-radius: 2rem; padding: .25rem .8rem; margin: 0 .25rem .25rem 0; font-weight: 700; }
+.vorschau-schalter button[aria-pressed="true"] { background: var(--smk-blau); color: #fff; }
+.vorschau-schalter small { display: block; margin-top: .25rem; color: #5a6475; }
