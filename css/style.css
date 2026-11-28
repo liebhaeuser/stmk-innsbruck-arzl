@@ -74,6 +74,7 @@ main:focus { outline: none; }
 .navbar-smk .nav-link.btn-nav:hover, .navbar-smk .nav-link.btn-nav:focus-visible { background: var(--smk-rot-dunkel); color: #fff; }
 /* Social-Media-Icons rechts in der Leiste */
 .navbar-smk .nav-social { margin-left: .35rem; }
+.navbar-smk .nav-social-folge { margin-left: 0; }
 .navbar-smk .nav-icon { font-size: 1.2rem; line-height: 1; padding: .5rem .6rem !important; }
 .navbar-smk .nav-icon-text { display: none; }
 @media (max-width: 1199.98px) {
