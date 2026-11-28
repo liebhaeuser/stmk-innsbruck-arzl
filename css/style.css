@@ -282,3 +282,7 @@ section { padding: 5rem 0; }
 .wechselbild.lustig .wechselbild-lustig.sichtbar { opacity: 1; }
 .wechselbild:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .wechselbild .wechselbild-lustig { transition: none; } }
+
+/* Mobil: kein seitliches Verschieben der Seite */
+@media (max-width: 767.98px) { .row.g-5 { --bs-gutter-x: 1.5rem; } }
+html, body { overflow-x: clip; }
