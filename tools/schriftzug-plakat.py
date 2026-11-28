@@ -9,8 +9,8 @@ S=4
 # Weißanteil: Minimum der Kanäle (Lila-Hintergrund hat niedriges G/B)
 v=c.min(2)
 v=cv2.resize(v,(v.shape[1]*S,v.shape[0]*S),interpolation=cv2.INTER_CUBIC)
-v=cv2.GaussianBlur(v,(0,0),0.9*S)
-thr=float(sys.argv[1]) if len(sys.argv)>1 else 120
+v=cv2.GaussianBlur(v,(0,0),0.6*S)
+thr=float(sys.argv[1]) if len(sys.argv)>1 else 140
 m=(v>thr).astype(np.uint8)
 n,lab,st,_=cv2.connectedComponentsWithStats(m,8)
 for i in range(1,n):
@@ -27,7 +27,7 @@ pad=4; ox,oy=bx0-pad,by0-pad; W=bx1-bx0+2*pad; H=by1-by0+2*pad
 paths=[]
 for cc in cs:
     if cv2.contourArea(cc)<4*S*S: continue
-    p=gs(cc[:,0,:],float(sys.argv[2]) if len(sys.argv)>2 else 4)
+    p=gs(cc[:,0,:],float(sys.argv[2]) if len(sys.argv)>2 else 7)
     p=cv2.approxPolyDP(p.astype(np.float32).reshape(-1,1,2),0.6,True)[:,0,:].astype(float)/S
     p-=[ox,oy]; n=len(p)
     if n<3: continue
