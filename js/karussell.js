@@ -41,29 +41,27 @@
   if (welche) welche.addEventListener('input', function () { if (welche.value) document.getElementById('ins-ja').checked = true; });
 })();
 
-// Foto der Jugendbanda: zuerst das brave Bild, beim Darüberfahren zufällig eine lustige Variante
+// Foto der Jugendbanda: zuerst das brave Bild, beim Darüberfahren eine lustige Variante,
+// jeder Klick (oder Enter/Leertaste) schaltet zum nächsten Bild weiter
 (function () {
   document.querySelectorAll('.wechselbild').forEach(function (box) {
     var lustig = box.querySelectorAll('.wechselbild-lustig');
-    var letzte = -1;
-    var zeigen = function () {
-      var i = Math.floor(Math.random() * lustig.length);
-      if (lustig.length > 1 && i === letzte) i = (i + 1) % lustig.length;
-      letzte = i;
-      lustig.forEach(function (img, n) { img.classList.toggle('sichtbar', n === i); });
-      box.classList.add('lustig');
+    var stand = 0; // 0 = brav, 1..n = lustige Varianten
+    var zeige = function (n) {
+      stand = n;
+      lustig.forEach(function (img, i) { img.classList.toggle('sichtbar', i === n - 1); });
+      box.classList.toggle('lustig', n > 0);
     };
-    var zurueck = function () { box.classList.remove('lustig'); };
+    var weiter = function () { zeige((stand + 1) % (lustig.length + 1)); };
+    box.addEventListener('click', weiter);
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); weiter(); }
+    });
     if (window.matchMedia('(hover: hover)').matches) {
-      box.addEventListener('mouseenter', zeigen);
-      box.addEventListener('mouseleave', zurueck);
-      box.addEventListener('focus', zeigen);
-      box.addEventListener('blur', zurueck);
-    } else {
-      // Touch-Geräte: Antippen wechselt hin und her (Scrollen bleibt möglich)
-      box.addEventListener('click', function () {
-        if (box.classList.contains('lustig')) zurueck(); else zeigen();
+      box.addEventListener('mouseenter', function () {
+        if (stand === 0) zeige(1 + Math.floor(Math.random() * lustig.length));
       });
+      box.addEventListener('mouseleave', function () { zeige(0); });
     }
   });
 })();
