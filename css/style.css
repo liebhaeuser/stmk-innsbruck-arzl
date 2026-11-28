@@ -197,3 +197,9 @@ section { padding: 5rem 0; }
 .chronik-jahr { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; font-weight: 600; color: var(--smk-blau); line-height: 1.2; margin-bottom: .2rem; }
 .chronik-datum { font-family: "Mulish", sans-serif; font-size: .85rem; font-weight: 500; color: var(--smk-rot); margin-left: .4rem; }
 .chronik-bilder li { padding: .15rem 0; }
+.chronik-bild { margin: 1rem 0 .4rem; max-width: 560px; }
+.chronik-bild img { width: 100%; height: auto; border-radius: 3px; box-shadow: 0 6px 24px rgba(15, 24, 42, .18); }
+.chronik-bild figcaption { font-size: .9rem; color: #5a6475; margin-top: .6rem; }
+.chronik-namen-liste { margin-top: .4rem; }
+.chronik-namen-liste summary { cursor: pointer; color: var(--smk-rot); font-weight: 600; }
+.chronik-namen-liste p { margin-top: .4rem; line-height: 1.55; }
