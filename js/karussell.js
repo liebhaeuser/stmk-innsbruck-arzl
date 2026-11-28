@@ -54,14 +54,16 @@
       box.classList.add('lustig');
     };
     var zurueck = function () { box.classList.remove('lustig'); };
-    box.addEventListener('mouseenter', zeigen);
-    box.addEventListener('mouseleave', zurueck);
-    box.addEventListener('focus', zeigen);
-    box.addEventListener('blur', zurueck);
-    // Touch: Antippen wechselt hin und her
-    box.addEventListener('touchstart', function (e) {
-      e.preventDefault();
-      if (box.classList.contains('lustig')) zurueck(); else zeigen();
-    }, { passive: false });
+    if (window.matchMedia('(hover: hover)').matches) {
+      box.addEventListener('mouseenter', zeigen);
+      box.addEventListener('mouseleave', zurueck);
+      box.addEventListener('focus', zeigen);
+      box.addEventListener('blur', zurueck);
+    } else {
+      // Touch-Geräte: Antippen wechselt hin und her (Scrollen bleibt möglich)
+      box.addEventListener('click', function () {
+        if (box.classList.contains('lustig')) zurueck(); else zeigen();
+      });
+    }
   });
 })();
