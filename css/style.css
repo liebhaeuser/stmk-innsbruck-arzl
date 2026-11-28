@@ -170,3 +170,6 @@ section { padding: 5rem 0; }
 .hero-d-outline { border-radius: 2px; padding: .7rem 1.4rem; }
 .hero-d-termin { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .hero-d-termin:hover { color: #fff; }
+
+/* Schriftzug von der Trommel als Titel */
+.hero-d-titel img { display: block; width: min(560px, 86vw); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
