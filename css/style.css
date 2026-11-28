@@ -239,6 +239,11 @@ section { padding: 5rem 0; }
 .chronik-zeitleiste li::before { content: ""; position: absolute; left: -7px; top: .55rem; width: 12px; height: 12px; border-radius: 50%; background: var(--smk-rot); box-shadow: 0 0 0 3px var(--smk-creme); }
 .section-alt .chronik-zeitleiste li::before { box-shadow: 0 0 0 3px #fff; }
 .chronik-jahr { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; font-weight: 600; color: var(--smk-blau); line-height: 1.2; margin-bottom: .2rem; }
+.chronik-punkte { margin: 0; padding-left: 1.1rem; list-style: disc; }
+.chronik-zeitleiste .chronik-punkte li { padding: 0 0 .3rem; }
+.chronik-zeitleiste .chronik-punkte li:last-child { padding-bottom: 0; }
+.chronik-zeitleiste .chronik-punkte li::before { content: none; }
+.chronik-punkte li::marker { color: var(--smk-rot); }
 .chronik-datum { font-family: "Mulish", sans-serif; font-size: .85rem; font-weight: 500; color: var(--smk-rot); margin-left: .4rem; }
 .chronik-bilder li { padding: .15rem 0; }
 .chronik-bild { margin: 1rem 0 .4rem; max-width: 560px; }
