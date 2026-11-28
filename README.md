@@ -62,6 +62,14 @@ ausführen; das Skript schreibt die Listen und die strukturierten Daten (schema.
 
 `changelog.html` listet kompakt, was sich an der Webseite geändert hat (Link „Änderungen“ im Footer aller Seiten). Neue Einträge oben unter dem jeweiligen Datum einfügen, je Eintrag eine Zeile mit der Art `Neu`, `Geändert` oder `Behoben`. Die Seite ist nur für die Umsetzungsphase gedacht und auf `noindex` gesetzt.
 
+## Dark Mode
+
+Die Seite folgt automatisch der Systemeinstellung (hell/dunkel); im Footer lässt sich unter „Darstellung“ Hell, Dunkel oder Automatisch wählen. `js/darstellung.js` steht im `<head>` jeder Seite, setzt `data-bs-theme` auf `<html>` und merkt sich die Wahl im Local Storage.
+
+- Farben in `css/style.css` nicht direkt als `#fff` oder `var(--smk-blau)` für Schrift setzen, sondern über die Rollen-Variablen (`--smk-grund`, `--smk-flaeche`, `--smk-titel`, `--smk-akzent`, `--smk-linie`, `--smk-hell` …). Sie werden im Block „Dark Mode“ am Ende umdefiniert.
+- Logo und QR-Codes behalten im Dark Mode ihren weißen Hintergrund.
+- Neue Seiten brauchen `<script src="js/darstellung.js"></script>` im `<head>` und den Darstellungs-Schalter im Footer.
+
 ## Navigationsmenü
 
 Das Menü wird zentral in `tools/navigation.py` gepflegt und von dort in alle Seiten geschrieben (aktuelle Seite wird automatisch markiert):

@@ -12,6 +12,7 @@
   <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
   <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+  <script src="js/darstellung.js"></script>
 </head>
 <body>
 <a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -59,6 +60,7 @@
       <div class="aenderungen">
         <h2 class="h5"><time datetime="2026-11-28">28. November 2026</time></h2>
         <ul class="aenderungen-liste list-unstyled mb-0">
+          <li><span class="aenderung-art aenderung-neu">Neu</span> <span>Dark Mode: folgt automatisch der Systemeinstellung, im Footer umschaltbar (Hell, Dunkel, Automatisch).</span></li>
           <li><span class="aenderung-art aenderung-behoben">Behoben</span> <span>Kontraste geprüft: farbige Bereichsbezeichnungen auf der TBVM-Seite abgedunkelt (mindestens 4,5:1).</span></li>
           <li><span class="aenderung-art aenderung-geaendert">Geändert</span> <span>Überschriftenschrift Source Serif 4 statt Cormorant Garamond, Ziffern in gleicher Höhe und Breite.</span></li>
           <li><span class="aenderung-art aenderung-neu">Neu</span> <span>Termine: Prozessionen 2027 (Ostermontag, Fronleichnam, Herz-Jesu) eingetragen.</span></li>
@@ -117,6 +119,12 @@
           <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
           <li><a class="d-inline-block py-1" href="changelog.html">Änderungen</a></li>
         </ul>
+        <p class="mb-2 mt-3"><strong id="darstellung-titel">Darstellung</strong></p>
+        <div class="darstellung" role="group" aria-labelledby="darstellung-titel" hidden>
+          <button type="button" data-darstellung="hell" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i>Hell</button>
+          <button type="button" data-darstellung="dunkel" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i>Dunkel</button>
+          <button type="button" data-darstellung="auto" aria-pressed="false"><i class="bi bi-circle-half" aria-hidden="true"></i>Automatisch</button>
+        </div>
       </div>
     </div>
   </div>

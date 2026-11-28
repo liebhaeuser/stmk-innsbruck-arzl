@@ -11,6 +11,7 @@
   <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
   <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+  <script src="js/darstellung.js"></script>
   <style>
     .neu-legende { background: #fff3b0; border-bottom: 1px solid #e6d27a; padding: 1rem 0; }
     .neu { background: #fff3b0; box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0 .15em; }
@@ -404,6 +405,12 @@
           <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
           <li><a class="d-inline-block py-1" href="changelog.html">Änderungen</a></li>
         </ul>
+        <p class="mb-2 mt-3"><strong id="darstellung-titel">Darstellung</strong></p>
+        <div class="darstellung" role="group" aria-labelledby="darstellung-titel" hidden>
+          <button type="button" data-darstellung="hell" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i>Hell</button>
+          <button type="button" data-darstellung="dunkel" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i>Dunkel</button>
+          <button type="button" data-darstellung="auto" aria-pressed="false"><i class="bi bi-circle-half" aria-hidden="true"></i>Automatisch</button>
+        </div>
       </div>
     </div>
   </div>

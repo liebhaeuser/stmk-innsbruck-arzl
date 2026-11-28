@@ -10,6 +10,7 @@
   <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
   <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
+  <script src="js/darstellung.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -380,7 +381,7 @@
           <div class="map-placeholder" id="karte">
             <div>
               <p class="mb-3">Die Karte wird von Google Maps geladen. Dabei werden Daten an Google übertragen.</p>
-              <button type="button" class="btn btn-outline-dark" id="karteLaden" style="border-radius:2px">Karte anzeigen</button>
+              <button type="button" class="btn btn-smk-outline" id="karteLaden">Karte anzeigen</button>
               <p class="small mt-3 mb-0"><a href="https://www.google.com/maps/search/?api=1&amp;query=Schusterbergweg+15,+6020+Innsbruck" target="_blank" rel="noopener">In Google Maps öffnen</a></p>
             </div>
           </div>
@@ -421,6 +422,12 @@
           <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
           <li><a class="d-inline-block py-1" href="changelog.html">Änderungen</a></li>
         </ul>
+        <p class="mb-2 mt-3"><strong id="darstellung-titel">Darstellung</strong></p>
+        <div class="darstellung" role="group" aria-labelledby="darstellung-titel" hidden>
+          <button type="button" data-darstellung="hell" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i>Hell</button>
+          <button type="button" data-darstellung="dunkel" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i>Dunkel</button>
+          <button type="button" data-darstellung="auto" aria-pressed="false"><i class="bi bi-circle-half" aria-hidden="true"></i>Automatisch</button>
+        </div>
       </div>
     </div>
   </div>
