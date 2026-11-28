@@ -3,6 +3,10 @@
   if (nav && !nav.classList.contains('solid')) {
     var onScroll = function () {
       nav.classList.toggle('scrolled', window.scrollY > 40);
+      var hero = document.getElementById('hero-header');
+      if (hero) {
+        hero.classList.toggle('scrolled', window.scrollY > 100);
+      }
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
