@@ -2,7 +2,10 @@
   "_hinweis": "Termine hier eintragen, danach: python3 tools/termine.py. Felder: datum (JJJJ-MM-TT, Pflicht), titel (Pflicht), beginn/ende (HH:MM), ort, link, oeffentlich (true = öffentliche Veranstaltung, erscheint in den strukturierten Daten), gemeinde (Standard: Innsbruck). Vergangene Termine blendet die Seite selbst aus und können jederzeit gelöscht werden.",
   "auftritte": [
     { "datum": "2026-12-13", "beginn": "17:00", "ende": "19:00", "titel": "Adventsingen", "ort": "Kirche Arzl", "oeffentlich": true, "link": "https://web.konzertmeister.app/appointment/4484704" },
+    { "datum": "2027-03-29", "titel": "Ostermontagsprozession (Sebastiani)", "ort": "Kirchenausrückung" },
     { "datum": "2027-04-16", "titel": "Frühjahrskonzert", "oeffentlich": true },
+    { "datum": "2027-05-27", "titel": "Fronleichnamsprozession", "ort": "Kirchenausrückung" },
+    { "datum": "2027-06-06", "titel": "Herz-Jesu-Prozession", "ort": "Kirchenausrückung" },
     { "datum": "2027-06-12", "beginn": "10:00", "ende": "12:00", "titel": "Firmung", "ort": "Kirchenausrückung", "link": "https://web.konzertmeister.app/appointment/4069978" },
     { "datum": "2027-06-18", "titel": "Movie Night Arzl", "oeffentlich": true },
     { "datum": "2027-08-19", "titel": "Movie Night Rum", "oeffentlich": true, "gemeinde": "Rum" }
