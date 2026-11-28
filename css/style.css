@@ -97,7 +97,7 @@ main:focus { outline: none; }
 .navbar-smk .nav-social-folge { margin-left: 0; }
 .navbar-smk .nav-icon { font-size: 1.2rem; line-height: 1; padding: .5rem .6rem !important; }
 .navbar-smk .nav-icon-text { display: none; }
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .navbar-smk .nav-social { margin: .5rem 0 0; }
   .navbar-smk .nav-icon { font-size: 1rem; }
   .navbar-smk .nav-link.nav-icon { display: inline-flex; align-items: center; gap: .6rem; }
@@ -106,19 +106,19 @@ main:focus { outline: none; }
 .navbar-smk .navbar-toggler { border: 0; }
 .navbar-smk .navbar-toggler:focus { box-shadow: none; }
 .navbar-smk .navbar-toggler:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
-/* Kompaktere Leiste beim Scrollen nur am Desktop. Mobil bleibt die Höhe
+/* Kompaktere Leiste beim Scrollen nur ab 992 px (Menü nebeneinander). Mobil bleibt die Höhe
    konstant (kein Springen beim Scrollen, Inhalt rutscht nicht unter die Leiste). */
-@media (min-width: 1200px) {
+@media (min-width: 992px) {
   .navbar-smk.scrolled,
   .navbar-smk.solid { padding-top: .35rem; padding-bottom: .35rem; }
   .navbar-smk.scrolled .navbar-brand img,
   .navbar-smk.solid .navbar-brand img { height: 44px; }
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .navbar-smk, .navbar-smk .navbar-brand img { transition: none; }
   .navbar-smk .navbar-brand img { height: 44px; }
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; }
   .navbar-smk .nav-link { display: inline-block; }
   .navbar-smk .nav-item { padding: .1rem 0; }
@@ -243,7 +243,7 @@ section { padding: 5rem 0; }
 .navbar-smk .dropdown-item { color: var(--smk-titel); font-weight: 500; padding: .5rem 1rem; border-radius: 2px; }
 .navbar-smk .dropdown-item:hover, .navbar-smk .dropdown-item:focus { background: var(--smk-hover); color: var(--smk-titel); }
 .navbar-smk .dropdown-item.active, .navbar-smk .dropdown-item:active { background: var(--smk-blau-flaeche); color: #fff; }
-@media (max-width: 1199.98px) {
+@media (max-width: 991.98px) {
   .navbar-smk .dropdown-menu { box-shadow: none; padding: 0 0 .4rem 1rem; }
 }
 

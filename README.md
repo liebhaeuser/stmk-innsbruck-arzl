@@ -79,6 +79,10 @@ python3 tools/navigation.py          # Menü in alle Seiten schreiben
 python3 tools/navigation.py --check  # prüfen, ob alle Seiten gleich sind
 ```
 
+Aufbau (`MENUE`): Termine · Mitmachen ▾ · Kapelle ▾ · Notenblattl · Kontakt, dazu der rote Button und Facebook/Instagram. Ab 992 px steht das Menü nebeneinander, darunter als Hamburger-Menü.
+
+Der rote Button (`CTA`) zeigt standardmäßig „Mitspielen“. Im Zeitraum `SAISON` (von–bis, einschließlich) tauscht `js/main.js` Text und Ziel aus, derzeit bis 22. Februar 2027 auf „Instrumentenkarussell“. Für die nächste Saison nur `SAISON` anpassen und das Skript ausführen.
+
 Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`) bricht einen Commit ab, wenn eine Seite abweicht.
 
 ## Vor dem Go-live zurückstellen

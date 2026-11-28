@@ -16,14 +16,21 @@ SEITEN = ['index.html', 'chronik.html', 'instrumentenkarussell.html', 'tbvm.html
           'changelog.html']
 SOLID = {'impressum.html', 'datenschutz.html', 'changelog.html'}  # Seiten ohne Kopf-Foto
 
-KAPELLE = [('Über uns', '#wer-wir-sind'), ('Termine', '#termine'), ('Mitspielen', '#mach-mit'),
-           ('Aktuelles', '#aktuelles'), ('Chronik', 'chronik.html')]
-HAUPT = [('Instrumentenkarussell', 'instrumentenkarussell.html', ''),
-         ('TBVM', 'tbvm.html', 'Team-basiertes Vereinsmanagement'),
-         ('Marthadörfler', 'marthadoerfler.html', ''),
-         ('Notenblattl', 'notenblattl.html', ''),
-         ('Kontakt', '#kontakt', '')]
+# Hauptmenü: Einträge sind (Text, Ziel) oder (Text, [Untermenü]) für ein Dropdown
+MENUE = [
+    ('Termine', '#termine'),
+    ('Mitmachen', [('Mitspielen', '#mach-mit'), ('Jugendbanda', '#mach-mit'),
+                   ('Instrumentenkarussell', 'instrumentenkarussell.html')]),
+    ('Kapelle', [('Über uns', '#wer-wir-sind'), ('Marthadörfler', 'marthadoerfler.html'),
+                 ('Organisation (TBVM)', 'tbvm.html'), ('Chronik', 'chronik.html')]),
+    ('Notenblattl', 'notenblattl.html'),
+    ('Kontakt', '#kontakt'),
+]
+# Roter Button: Standard und saisonale Variante. js/main.js tauscht Text und Ziel im
+# Zeitraum von–bis (jeweils einschließlich) aus; ohne JavaScript bleibt der Standard.
 CTA = ('Mitspielen', '#mach-mit')
+SAISON = {'von': '2026-11-01', 'bis': '2027-02-22',
+          'text': 'Instrumentenkarussell', 'ziel': 'instrumentenkarussell.html'}
 SOCIAL = [('Facebook', 'https://www.facebook.com/stadtmusikkapelleinnsbruckarzl', 'bi-facebook'),
           ('Instagram', 'https://www.instagram.com/musikkapelle_arzl/', 'bi-instagram')]
 
@@ -34,9 +41,8 @@ def href(ziel, seite):
 
 def menue(seite):
     aktiv = lambda ziel: (not ziel.startswith('#')) and ziel == seite
-    kapelle_aktiv = any(aktiv(z) for _, z in KAPELLE)
     z = []
-    z.append(f'<nav class="navbar navbar-expand-xl navbar-smk fixed-top{" solid" if seite in SOLID else ""}" id="hauptnavigation">')
+    z.append(f'<nav class="navbar navbar-expand-lg navbar-smk fixed-top{" solid" if seite in SOLID else ""}" id="hauptnavigation">')
     z.append('  <div class="container">')
     z.append('    <a class="navbar-brand" href="index.html" aria-label="Stadtmusikkapelle Innsbruck-Arzl – zur Startseite">')
     z.append('      <img src="img/logo.webp" alt="Logo der Stadtmusikkapelle Innsbruck-Arzl">')
@@ -48,19 +54,23 @@ def menue(seite):
     z.append('    </button>')
     z.append('    <div class="collapse navbar-collapse justify-content-end" id="menue">')
     z.append('      <ul class="navbar-nav">')
-    z.append('        <li class="nav-item dropdown">')
-    z.append(f'          <a class="nav-link dropdown-toggle{" active" if kapelle_aktiv else ""}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Kapelle</a>')
-    z.append('          <ul class="dropdown-menu">')
-    for text, ziel in KAPELLE:
-        a = ' active" aria-current="page"' if aktiv(ziel) else '"'
-        z.append(f'            <li><a class="dropdown-item{a} href="{href(ziel, seite)}">{text}</a></li>')
-    z.append('          </ul>')
-    z.append('        </li>')
-    for text, ziel, titel in HAUPT:
-        a = ' active" aria-current="page"' if aktiv(ziel) else '"'
-        t = f' title="{titel}"' if titel else ''
-        z.append(f'        <li class="nav-item"><a class="nav-link{a}{t} href="{href(ziel, seite)}">{text}</a></li>')
-    z.append(f'        <li class="nav-item"><a class="nav-link btn-nav" href="{href(CTA[1], seite)}">{CTA[0]}</a></li>')
+    for text, ziel in MENUE:
+        if isinstance(ziel, list):
+            gruppe_aktiv = any(aktiv(u) for _, u in ziel)
+            z.append('        <li class="nav-item dropdown">')
+            z.append(f'          <a class="nav-link dropdown-toggle{" active" if gruppe_aktiv else ""}" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">{text}</a>')
+            z.append('          <ul class="dropdown-menu">')
+            for utext, uziel in ziel:
+                a = ' active" aria-current="page"' if aktiv(uziel) else '"'
+                z.append(f'            <li><a class="dropdown-item{a} href="{href(uziel, seite)}">{utext}</a></li>')
+            z.append('          </ul>')
+            z.append('        </li>')
+        else:
+            a = ' active" aria-current="page"' if aktiv(ziel) else '"'
+            z.append(f'        <li class="nav-item"><a class="nav-link{a} href="{href(ziel, seite)}">{text}</a></li>')
+    saison = (f' data-saison-von="{SAISON["von"]}" data-saison-bis="{SAISON["bis"]}"'
+              f' data-saison-text="{SAISON["text"]}" data-saison-ziel="{href(SAISON["ziel"], seite)}"')
+    z.append(f'        <li class="nav-item"><a class="nav-link btn-nav" href="{href(CTA[1], seite)}"{saison}>{CTA[0]}</a></li>')
     for i, (name, url, icon) in enumerate(SOCIAL):
         klasse = 'nav-item nav-social' + (' nav-social-folge' if i else '')
         z.append(f'        <li class="{klasse}"><a class="nav-link nav-icon" href="{url}" target="_blank" rel="noopener" aria-label="{name} (öffnet in neuem Fenster)"><i class="bi {icon}" aria-hidden="true"></i><span class="nav-icon-text">{name}</span></a></li>')

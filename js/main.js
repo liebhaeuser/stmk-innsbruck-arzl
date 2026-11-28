@@ -55,3 +55,17 @@ document.querySelectorAll('[data-kopieren]').forEach(function (knopf) {
     } else { window.prompt('IBAN:', text); }
   });
 });
+
+/* Saisonaler roter Button in der Navigation (Zeitraum in tools/navigation.py, SAISON) */
+(function () {
+  var knopf = document.querySelector('.btn-nav[data-saison-von]');
+  if (!knopf) return;
+  var heute = new Date();
+  var tag = heute.getFullYear() + '-' + String(heute.getMonth() + 1).padStart(2, '0') + '-' + String(heute.getDate()).padStart(2, '0');
+  var ziel = knopf.getAttribute('data-saison-ziel');
+  var aufZielseite = location.pathname.split('/').pop() === ziel;
+  if (tag >= knopf.getAttribute('data-saison-von') && tag <= knopf.getAttribute('data-saison-bis') && !aufZielseite) {
+    knopf.textContent = knopf.getAttribute('data-saison-text');
+    knopf.setAttribute('href', ziel);
+  }
+})();
