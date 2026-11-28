@@ -128,6 +128,9 @@ main:focus { outline: none; }
 
 @media (max-width: 991.98px) {
   .hero { padding-top: 72px; } /* = Höhe der Navigationsleiste mobil */
+  /* Unterseiten mit Foto-Kopf: Überschrift und erster Absatz enger zusammen */
+  .hero-klein .hero-panel { padding-bottom: 1rem; }
+  .hero-klein + main > section:first-child { padding-top: 1rem; }
   .hero-bild { aspect-ratio: 4 / 3; height: auto; }
   .hero-klein .hero-bild { aspect-ratio: 3 / 2; }
 }
