@@ -125,5 +125,5 @@ a=s.index('<main id="inhalt"'); b=s.index('</main>')+len('</main>')
 s=s[:a]+body+s[b:]
 s=re.sub(r'<title>[^<]*</title>','<title>TBVM – Team-basiertes Vereinsmanagement der Stadtmusikkapelle Innsbruck-Arzl</title>',s)
 s=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Ohne Obmann, mit sechs gleichberechtigten Teams: So organisiert sich die Stadtmusikkapelle Innsbruck-Arzl im team-basierten Vereinsmanagement.">',s)
-s=re.sub(r'<img class="hero-bild" src="[^"]*" alt="[^"]*"[^>]*>','<img class="hero-bild" src="img/tbvm/vorstand.jpg" alt="Der Vorstand der Stadtmusikkapelle Innsbruck-Arzl in Tracht" fetchpriority="high" width="2000" height="1334">',s)
+# Kopfbereich: schlichter page-header (kein großes Hintergrundbild)
 open(p,'w',encoding='utf-8').write(s)

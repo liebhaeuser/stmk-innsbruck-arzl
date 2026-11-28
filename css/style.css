@@ -225,3 +225,12 @@ section { padding: 5rem 0; }
 .tbvm-rolle { border-left: 3px solid var(--team, var(--smk-rot)); padding-left: .9rem; }
 .tbvm-rolle dt { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: #5a6475; font-weight: 700; }
 .tbvm-rolle dd { margin: .15rem 0 0; }
+
+/* Notenblattl */
+.nb-cover { display: block; border-radius: 3px; overflow: hidden; box-shadow: 0 6px 20px rgba(15, 24, 42, .18); transition: transform .2s ease, box-shadow .2s ease; }
+.nb-cover:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(15, 24, 42, .22); }
+.nb-cover img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.nb-platzhalter { display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 3 / 4; padding: 1.2rem; background: var(--smk-blau); color: #fff; }
+.nb-platzhalter span { font-family: "Cormorant Garamond", Georgia, serif; font-size: 1.6rem; line-height: 1.1; }
+.nb-platzhalter strong { font-size: 1.1rem; }
+.nb-titel { font-weight: 700; color: var(--smk-blau); }
