@@ -346,3 +346,10 @@ html, body { overflow-x: clip; }
 @media (max-width: 767.98px) {
   .lightbox .carousel-control-prev, .lightbox .carousel-control-next { display: none; }
 }
+
+/* Änderungen (changelog.html) */
+.aenderungen-liste li { display: flex; gap: .75rem; align-items: baseline; padding: .55rem 0; border-bottom: 1px solid rgba(31,47,79,.12); }
+.aenderung-art { flex: 0 0 5.2rem; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; text-align: center; padding: .15rem .3rem; border-radius: 2px; }
+.aenderung-neu { background: var(--smk-blau); color: #fff; }
+.aenderung-geaendert { background: var(--smk-blau-hell); color: var(--smk-blau); }
+.aenderung-behoben { background: #f6dfe2; color: var(--smk-rot-dunkel); }

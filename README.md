@@ -58,6 +58,10 @@ ausführen; das Skript schreibt die Listen und die strukturierten Daten (schema.
 - Vergangene Termine können jederzeit aus der JSON-Datei gelöscht werden.
 - Der pre-commit-Hook prüft mit `--check`, ob `index.html` zur JSON-Datei passt.
 
+## Änderungen (Changelog)
+
+`changelog.html` listet kompakt, was sich an der Webseite geändert hat (Link „Änderungen“ im Footer aller Seiten). Neue Einträge oben unter dem jeweiligen Datum einfügen, je Eintrag eine Zeile mit der Art `Neu`, `Geändert` oder `Behoben`. Die Seite ist nur für die Umsetzungsphase gedacht und auf `noindex` gesetzt.
+
 ## Navigationsmenü
 
 Das Menü wird zentral in `tools/navigation.py` gepflegt und von dort in alle Seiten geschrieben (aktuelle Seite wird automatisch markiert):
@@ -71,4 +75,5 @@ Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`
 
 ## Vor dem Go-live zurückstellen
 
+- `changelog.html` und den Footer-Link „Änderungen“ entfernen (Seite auch aus `SEITEN` in `tools/navigation.py` streichen), falls das Changelog nicht öffentlich bleiben soll.
 - E-Mail-Links (`mailto:`) und das Ziel des Anmeldeformulars (`js/karussell.js`, `var ziel`) zeigen vorläufig auf die Testadresse liebhaeuser@mailbox.org. Sichtbar stehen die echten Vereinsadressen. Vor dem Livegang wieder auf obmann@ bzw. jugend@musik-innsbruck-arzl.at stellen.

@@ -12,8 +12,9 @@ import re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SEITEN = ['index.html', 'chronik.html', 'instrumentenkarussell.html', 'tbvm.html',
-          'marthadoerfler.html', 'notenblattl.html', 'impressum.html', 'datenschutz.html']
-SOLID = {'impressum.html', 'datenschutz.html'}  # Seiten ohne Kopf-Foto
+          'marthadoerfler.html', 'notenblattl.html', 'impressum.html', 'datenschutz.html',
+          'changelog.html']
+SOLID = {'impressum.html', 'datenschutz.html', 'changelog.html'}  # Seiten ohne Kopf-Foto
 
 KAPELLE = [('Über uns', '#wer-wir-sind'), ('Termine', '#termine'), ('Mitspielen', '#mach-mit'),
            ('Aktuelles', '#aktuelles'), ('Chronik', 'chronik.html')]
