@@ -23,7 +23,7 @@ T=[
    ('Chronist','Manfred Putz','hält alle wichtigen Ereignisse in Wort und Bild fest, führt das Archiv')]),
  ('verwaltung','Verwaltung','#0096d6','Alexander Zecha','Bereichsleiter',
   'Der Bereich Verwaltung sorgt für Übersicht, Ordnung und einen reibungslosen Ablauf im Verein. Hier laufen viele Aufgaben im Hintergrund zusammen: Instrumente, Trachten und Uniformen, Noten und die Mitgliederverwaltung.',
-  [('Zeugwart','Alois Weger','Trachten samt Zubehör, Inventar, Leihvereinbarungen, Reparaturen'),
+  [('Zeugwart','Alexander Muigg','Trachten samt Zubehör, Inventar, Leihvereinbarungen, Reparaturen'),
    ('Instrumentenwart','Klaus Kager','Instrumente samt Zubehör, Inventar, Leihvereinbarungen, Pflege und Reparaturen'),
    ('Notenwart','Alexander Zecha','Notenmaterial in digitaler und analoger Form, Vorbereitung der aktuellen Noten'),
    ('Probelokal','Josef Putz','Betreuung des Probelokals, Schlüsselverwaltung'),
