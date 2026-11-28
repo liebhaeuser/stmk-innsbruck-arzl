@@ -72,6 +72,16 @@ main:focus { outline: none; }
 .navbar-smk .nav-link.active, .navbar-smk .nav-link.show { background: var(--smk-blau); color: #fff; }
 .navbar-smk .nav-link.btn-nav { background: var(--smk-rot); color: #fff; padding: .45rem 1.1rem !important; margin-left: .5rem; font-weight: 700; }
 .navbar-smk .nav-link.btn-nav:hover, .navbar-smk .nav-link.btn-nav:focus-visible { background: var(--smk-rot-dunkel); color: #fff; }
+/* Social-Media-Icons rechts in der Leiste */
+.navbar-smk .nav-social { margin-left: .35rem; }
+.navbar-smk .nav-icon { font-size: 1.2rem; line-height: 1; padding: .5rem .6rem !important; }
+.navbar-smk .nav-icon-text { display: none; }
+@media (max-width: 1199.98px) {
+  .navbar-smk .nav-social { margin: .5rem 0 0; }
+  .navbar-smk .nav-icon { font-size: 1rem; }
+  .navbar-smk .nav-icon .bi { margin-right: .4rem; }
+  .navbar-smk .nav-icon-text { display: inline; }
+}
 .navbar-smk .navbar-toggler { border: 0; }
 .navbar-smk .navbar-toggler:focus { box-shadow: none; }
 .navbar-smk .navbar-toggler:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
