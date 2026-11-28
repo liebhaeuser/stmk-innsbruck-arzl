@@ -1,3 +1,13 @@
+"""Erzeugte ursprünglich den Inhalt von chronik.html aus chronicle/*.txt.
+
+Seit November 2026 wird chronik.html direkt gepflegt (Ergänzungen aus dem
+Chronik-PDF und dem Arzler Notenblattl). Ein erneuter Lauf würde diese
+Ergänzungen überschreiben, daher nur noch mit --force.
+"""
+import sys
+if '--force' not in sys.argv:
+    sys.exit('chronik.html wird direkt gepflegt – tools/chronik.py nicht mehr ausführen (oder --force).')
+sys.argv.remove('--force')
 import re, html, sys
 root=sys.argv[1]
 src=open(root+'/chronicle/Chronik der Stadtmusikkapelle Innsbruck-Arzl.txt',encoding='utf-8').read()

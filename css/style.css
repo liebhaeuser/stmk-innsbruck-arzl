@@ -245,6 +245,7 @@ section { padding: 5rem 0; }
 .chronik-bild img { width: 100%; height: auto; border-radius: 3px; box-shadow: 0 6px 24px rgba(15, 24, 42, .18); }
 .chronik-bild figcaption { font-size: .9rem; color: #5a6475; margin-top: .6rem; }
 .chronik-namen-liste { margin-top: .4rem; }
+.ehren-liste li { padding: .45rem 0; border-bottom: 1px solid rgba(31,47,79,.12); }
 .chronik-namen-liste summary { cursor: pointer; color: var(--smk-rot); font-weight: 600; }
 .chronik-namen-liste p { margin-top: .4rem; line-height: 1.55; }
 
