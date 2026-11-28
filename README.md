@@ -21,7 +21,7 @@ Das Logo liegt lokal in `img/`. Die Fotos werden vorerst direkt von der bisherig
 
 | Datei | Herkunft |
 | --- | --- |
-| `gruppenbild.jpg` | Gruppenfoto von der bisherigen Startseite |
+| `gruppenbild.jpg` | Gruppenfoto von der bisherigen Startseite, unten Rasen weggeschnitten, 2400 × 1263 px (lokal vorhanden) |
 | `logo.webp` | Vereinslogo, freigestellt mit transparentem Hintergrund (lokal vorhanden) |
 | `marthadoerfler-weste.jpg`, `marthadoerfler-janker.jpg` | Fotos von der bisherigen Marthadörfler-Seite |
 
