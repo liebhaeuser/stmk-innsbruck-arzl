@@ -81,7 +81,7 @@ main:focus { outline: none; }
 .navbar-smk.menu-open .navbar-brand img,
 .navbar-smk.solid .navbar-brand img { height: 44px; }
 @media (max-width: 1199.98px) {
-  .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; }
+  .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; max-height: calc(100vh - 64px); max-height: calc(100dvh - 64px); overflow-y: auto; overscroll-behavior: contain; }
   .navbar-smk .nav-link { display: inline-block; }
   .navbar-smk .nav-item { padding: .1rem 0; }
   .navbar-smk .nav-link.btn-nav { margin: .5rem 0 0; }
