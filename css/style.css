@@ -50,34 +50,40 @@ main:focus { outline: none; }
   padding: .7rem 1.4rem;
 }
 
-/* Navigation: transparent über dem Bild, beim Scrollen hell */
+/* Navigation (Variante A „Frisch & hell“): weiße Leiste, Figtree, hellblaue Pillen, roter Button */
 .navbar-smk {
-  background: rgba(247, 244, 238, .85);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  transition: background-color .25s ease, box-shadow .25s ease, padding .25s ease;
-  padding-top: .9rem;
-  padding-bottom: .9rem;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(31, 47, 79, .08), 0 6px 20px rgba(31, 47, 79, .06);
+  font-family: "Figtree", system-ui, sans-serif;
+  padding-top: .55rem;
+  padding-bottom: .55rem;
+  transition: padding .25s ease;
 }
-.navbar-smk .navbar-brand img { height: 64px; width: auto; transition: height .25s ease; }
-.navbar-smk .nav-link { color: var(--smk-blau); font-weight: 500; }
-.navbar-smk .nav-link:hover, .navbar-smk .nav-link.active { color: var(--smk-blau); text-decoration: underline; text-underline-offset: 6px; }
+.navbar-smk .navbar-brand { display: flex; align-items: center; gap: .7rem; line-height: 1; }
+.navbar-smk .navbar-brand img { height: 52px; width: auto; transition: height .25s ease; }
+.navbar-smk .marke { display: none; color: var(--smk-blau); font-size: .78rem; line-height: 1.15; text-transform: uppercase; letter-spacing: .08em; }
+.navbar-smk .marke strong { display: block; font-size: 1rem; letter-spacing: .02em; text-transform: none; }
+@media (min-width: 1200px) { .navbar-smk .marke { display: block; } }
+.navbar-smk .nav-link { color: var(--smk-blau); font-weight: 600; border-radius: 2rem; padding: .45rem .65rem !important; margin: 0 .05rem; }
+.navbar-smk .nav-link:hover, .navbar-smk .nav-link:focus-visible { background: #e8f0fb; color: var(--smk-blau); }
+.navbar-smk .nav-link.active, .navbar-smk .nav-link.show { background: var(--smk-blau); color: #fff; }
+.navbar-smk .nav-link.btn-nav { background: var(--smk-rot); color: #fff; padding: .45rem 1.1rem !important; margin-left: .5rem; font-weight: 700; }
+.navbar-smk .nav-link.btn-nav:hover, .navbar-smk .nav-link.btn-nav:focus-visible { background: var(--smk-rot-dunkel); color: #fff; }
 .navbar-smk .navbar-toggler { border: 0; }
 .navbar-smk .navbar-toggler:focus { box-shadow: none; }
 .navbar-smk .navbar-toggler:focus-visible { outline: 3px solid var(--smk-rot); outline-offset: 2px; }
-.navbar-smk .navbar-brand { line-height: 0; }
-
 .navbar-smk.scrolled,
 .navbar-smk.menu-open,
-.navbar-smk.solid {
-  background: rgba(247, 244, 238, .97);
-  box-shadow: 0 1px 0 rgba(31, 47, 79, .12);
-  padding-top: .35rem;
-  padding-bottom: .35rem;
-}
+.navbar-smk.solid { padding-top: .35rem; padding-bottom: .35rem; }
 .navbar-smk.scrolled .navbar-brand img,
 .navbar-smk.menu-open .navbar-brand img,
-.navbar-smk.solid .navbar-brand img { height: 42px; }
+.navbar-smk.solid .navbar-brand img { height: 44px; }
+@media (max-width: 1199.98px) {
+  .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; }
+  .navbar-smk .nav-link { display: inline-block; }
+  .navbar-smk .nav-item { padding: .1rem 0; }
+  .navbar-smk .nav-link.btn-nav { margin: .5rem 0 0; }
+}
 
 /* Titelbild: Foto als Bild-Element, Textbox unten links (Desktop) bzw. unter dem Foto (Handy) */
 .hero { position: relative; background: var(--smk-creme); }
@@ -165,7 +171,6 @@ section { padding: 5rem 0; }
 .foto-rahmen img { border-radius: 4px; }
 
 @media (max-width: 991.98px) {
-  .navbar-smk .navbar-collapse { padding: .5rem 0 1rem; }
   section { padding: 3.5rem 0; }
 }
 
@@ -184,12 +189,12 @@ section { padding: 5rem 0; }
 .hero-d-titel img { display: block; width: min(560px, 86vw); height: auto; margin: 0 auto; filter: drop-shadow(0 2px 6px rgba(0,0,0,.35)); }
 
 /* Dropdown im Hauptmenü */
-.navbar-smk .dropdown-menu { background: var(--smk-creme); border: 0; border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); padding: .4rem 0; }
-.navbar-smk .dropdown-item { color: var(--smk-blau); font-weight: 500; padding: .5rem 1.2rem; }
-.navbar-smk .dropdown-item:hover, .navbar-smk .dropdown-item:focus { background: var(--smk-blau-hell); color: var(--smk-blau); }
+.navbar-smk .dropdown-menu { background: #fff; border: 0; border-radius: 12px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); padding: .4rem; font-family: inherit; }
+.navbar-smk .dropdown-item { color: var(--smk-blau); font-weight: 600; padding: .5rem 1rem; border-radius: 8px; }
+.navbar-smk .dropdown-item:hover, .navbar-smk .dropdown-item:focus { background: #e8f0fb; color: var(--smk-blau); }
 .navbar-smk .dropdown-item.active, .navbar-smk .dropdown-item:active { background: var(--smk-blau); color: #fff; }
-@media (max-width: 991.98px) {
-  .navbar-smk .dropdown-menu { box-shadow: none; background: transparent; padding: 0 0 .4rem 1rem; }
+@media (max-width: 1199.98px) {
+  .navbar-smk .dropdown-menu { box-shadow: none; padding: 0 0 .4rem 1rem; }
 }
 
 /* Chronik */
