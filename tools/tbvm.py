@@ -10,7 +10,7 @@ T=[
   'Der Bereich Musik ist das Kernstück unseres Vereins. Dazu zählen die Unterstützung des Kapellmeisters bei der Umsetzung unserer musikalischen Ziele und die Zusammenstellung kleiner Gruppen für verschiedene Anlässe.',
   [('Kapellmeister','Maximilian Pfülb','musikalische Leitung, Probenplan, Programmauswahl'),
    ('Kapellmeister-Stellvertreter','Stephan Moosmann','Vertretung des Kapellmeisters'),
-   ('Stabführer','Alois Weger','leitet die Auftritte mit Musik in Bewegung'),
+   ('Stabführer','Hannes Stern','leitet die Auftritte mit Musik in Bewegung'),
    ('Registerführer','je ein Musikant aus jedem Register','Organisation des Registers, Ansprechperson für den Kapellmeister bei Fragen und Anregungen')]),
  ('marketing','Marketing','#6aa84f','Manfred Putz','Bereichsleiter',
   'Im Bereich Marketing wird unser Verein ansprechend und professionell nach außen präsentiert. Ziel ist es, Veranstaltungen, Aktivitäten, Öffentlichkeitsarbeit und die Gemeinschaft hinter der Musikkapelle vorzustellen.',
