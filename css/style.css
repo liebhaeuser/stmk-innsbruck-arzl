@@ -70,7 +70,7 @@ h1, h2, h3, .serif {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(247, 244, 238, .58);
+  background: rgba(247, 244, 238, .2);
 }
 .hero > .container { position: relative; }
 .hero-klein { min-height: 70svh; padding-top: 5rem; }
@@ -81,6 +81,19 @@ h1, h2, h3, .serif {
   hyphens: manual;
 }
 .hero .lead { max-width: 38rem; margin-inline: auto; font-size: 1.2rem; }
+.hero-panel {
+  background: rgba(247, 244, 238, .9);
+  border-radius: 6px;
+  padding: 2.5rem 2rem;
+  max-width: 760px;
+  margin-inline: auto;
+  box-shadow: 0 10px 40px rgba(15, 24, 42, .18);
+}
+.hero-panel .lead { color: var(--smk-text); font-weight: 500; }
+@media (max-width: 575.98px) {
+  .hero-panel { padding: 1.75rem 1.25rem; }
+  .hero .lead { font-size: 1.05rem; }
+}
 .hero-scroll { position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); color: var(--smk-blau); font-size: 1.6rem; }
 
 .page-header {
