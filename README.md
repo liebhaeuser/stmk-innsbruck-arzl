@@ -72,7 +72,7 @@ Die Seite folgt automatisch der Systemeinstellung (hell/dunkel); im Footer läss
 
 ## Easter Egg
 
-Auf `jugendbanda.html`: fünfmal schnell aufs Foto tippen (es wechselt dabei wie beim Instrumentenkarussell die Bilder, `js/wechselbild.js`) → Tusch (Web Audio, ohne Audiodatei) und Notenschlüssel-Regen (`js/easteregg.js`, Stil in `css/style.css`). Bei „reduzierter Bewegung“ erscheint statt des Regens nur ein kurzer Hinweis. Bewusst nicht im Changelog.
+Auf `jugendbanda.html`: fünfmal schnell aufs Foto tippen (es wechselt dabei wie beim Instrumentenkarussell die Bilder, `js/wechselbild.js`) → Tusch der Jugendbanda (`audio/tusch.mp3`, zugeschnitten aus der Aufnahme; falls sie nicht abspielt, ein künstlicher Tusch per Web Audio) und Notenschlüssel-Regen (`js/easteregg.js`, Stil in `css/style.css`). Bei „reduzierter Bewegung“ erscheint statt des Regens nur ein kurzer Hinweis. Bewusst nicht im Changelog.
 
 ## Navigationsmenü
 

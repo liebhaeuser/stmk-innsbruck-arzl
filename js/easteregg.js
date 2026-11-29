@@ -1,5 +1,6 @@
 /* Easter Egg (nur Jugendbanda-Seite): Wer fünfmal kurz hintereinander aufs Foto tippt
-   (das dabei wie gewohnt die Bilder wechselt), hört einen Tusch und es regnet Notenschlüssel. */
+   (das dabei wie gewohnt die Bilder wechselt), hört den von der Jugendbanda aufgenommenen
+   Tusch (audio/tusch.mp3) und es regnet Notenschlüssel. */
 (function () {
   var bild = document.querySelector('.wechselbild');
   if (!bild) return;
@@ -11,15 +12,28 @@
   ansage.setAttribute('aria-live', 'polite');
   document.body.appendChild(ansage);
 
+  // Aufgenommener Tusch der Jugendbanda; wird erst beim ersten Antippen geladen
+  var aufnahme = null;
   function zaehlen() {
+    if (!aufnahme && window.Audio) { aufnahme = new Audio('audio/tusch.mp3'); aufnahme.preload = 'auto'; }
     var jetzt = Date.now();
     klicks = (jetzt - zuletzt < 700) ? klicks + 1 : 1; // Pause von mehr als 0,7 s: neu zählen
     zuletzt = jetzt;
-    if (klicks >= 5) { klicks = 0; tusch(); regen(); }
+    if (klicks >= 5) { klicks = 0; abspielen(); regen(); }
   }
   bild.addEventListener('click', zaehlen);
   bild.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') zaehlen(); });
 
+  function abspielen() {
+    if (!aufnahme) { tusch(); return; }
+    try {
+      aufnahme.currentTime = 0;
+      var p = aufnahme.play();
+      if (p && p.catch) p.catch(tusch); // Abspielen blockiert oder Datei fehlt: künstlicher Tusch
+    } catch (e) { tusch(); }
+  }
+
+  // Ersatz: künstlich erzeugter Tusch (Web Audio)
   function tusch() {
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
