@@ -50,7 +50,7 @@ Auftritte und Proben stehen in `data/termine.json`. Neue Termine dort eintragen 
 
     python3 tools/termine.py
 
-ausführen; das Skript schreibt die Listen und die strukturierten Daten (schema.org MusicEvent) in `index.html`.
+ausführen; das Skript schreibt die Listen in `index.html` (je die nächsten drei) und `termine.html` (alle kommenden) sowie die strukturierten Daten (schema.org MusicEvent) in `index.html`.
 
 - Pflichtfelder: `datum` (JJJJ-MM-TT) und `titel`; optional `beginn` und `ende` (HH:MM), `ort`, `link`, `gemeinde` (Standard: Innsbruck).
 - `"oeffentlich": true` markiert öffentliche Veranstaltungen; nur diese erscheinen in den strukturierten Daten.
