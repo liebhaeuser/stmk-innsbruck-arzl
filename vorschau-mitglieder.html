@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+    <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    .mitglied-kapellmeister { display: flex; gap: 1.5rem; align-items: center; }
+    .mitglied-kapellmeister img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 4px solid var(--smk-flaeche); box-shadow: 0 0 0 3px #e0a800, 0 6px 16px rgba(15,24,42,.15); flex: 0 0 auto; }
+    .register-gruppe { padding-top: 3rem; padding-bottom: 1rem; }
+    .register-gruppe-titel span { font-family: "Mulish", system-ui, sans-serif; font-size: .85rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--smk-akzent); margin-left: .5rem; }
+    .register-raster { columns: 3 280px; column-gap: 1.25rem; }
+    .register-karte { break-inside: avoid; margin-bottom: 1.25rem; display: inline-block; width: 100%; }
+    .register-karte { background: var(--smk-flaeche); border-radius: 4px; overflow: hidden; box-shadow: 0 1px 0 var(--smk-linie), 0 6px 18px rgba(15,24,42,.06); }
+    .register-foto { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+    .register-text { padding: 1rem 1.2rem 1.2rem; }
+    .register-zahl { display: inline-block; min-width: 1.6rem; padding: .05rem .4rem; margin-left: .3rem; border-radius: 2px; background: var(--smk-hell); color: var(--smk-titel); font-family: "Mulish", system-ui, sans-serif; font-size: .75rem; font-weight: 700; text-align: center; vertical-align: middle; }
+    .register-namen { columns: 2 10rem; column-gap: 1rem; font-size: .95rem; }
+    .register-namen li { break-inside: avoid; padding: .15rem 0; }
+    .register-namen-gross { columns: 1; font-size: 1.05rem; }
+    .chronik-sprung { margin-top: 1.5rem; }
+    .vorschau-hinweis { position: fixed; z-index: 2000; left: 50%; bottom: 1rem; transform: translateX(-50%); background: var(--smk-blau); color: #fff; padding: .45rem .8rem; border-radius: 2px; font-size: .8rem; box-shadow: 0 8px 24px rgba(15,24,42,.25); width: max-content; max-width: calc(100vw - 1.5rem); }
+  </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vorschau: Mitglieder – Stadtmusikkapelle Innsbruck-Arzl</title>
+    <meta name="description" content="Die Musikantinnen und Musikanten der Stadtmusikkapelle Innsbruck-Arzl nach Registern.">
+    <link rel="icon" href="img/logo.webp">
+    <link href="vendor/fonts/fonts.css" rel="stylesheet">
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  <script src="js/darstellung.js"></script>
+</head>
+<body>
+<div class="vorschau-hinweis">Vorschau Mitglieder · Registerfotos vorläufig von der bisherigen Webseite geladen</div>
+<a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<nav class="navbar navbar-expand-lg navbar-smk fixed-top" id="hauptnavigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" aria-label="Stadtmusikkapelle Innsbruck-Arzl – zur Startseite">
+      <img src="img/logo.webp" alt="Logo der Stadtmusikkapelle Innsbruck-Arzl">
+      <span class="marke">Stadtmusikkapelle<strong>Innsbruck-Arzl</strong></span>
+      <span class="marke-kurz" aria-hidden="true">STMK <strong>Innsbruck-Arzl</strong></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menue" aria-controls="menue" aria-expanded="false" aria-label="Menü öffnen">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menue">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="termine.html">Termine</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mitmachen</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#mach-mit">Mitspielen</a></li>
+            <li><a class="dropdown-item" href="jugendbanda.html">Jugendbanda</a></li>
+            <li><a class="dropdown-item" href="instrumentenkarussell.html">Instrumentenkarussell</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Kapelle</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#wer-wir-sind">Über uns</a></li>
+            <li><a class="dropdown-item active" aria-current="page" href="tbvm.html">Organisation (TBVM)</a></li>
+            <li><a class="dropdown-item" href="marthadoerfler.html">Marthadörfler</a></li>
+            <li><a class="dropdown-item" href="chronik.html">Chronik</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="notenblattl.html">Notenblattl</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#kontakt">Kontakt</a></li>
+        <li class="nav-item"><a class="nav-link btn-nav" href="index.html#mach-mit" data-saison-von="2026-11-01" data-saison-bis="2027-02-22" data-saison-text="Instrumentenkarussell" data-saison-ziel="instrumentenkarussell.html">Mitspielen</a></li>
+        <li class="nav-item nav-social"><a class="nav-link nav-icon" href="https://www.facebook.com/stadtmusikkapelleinnsbruckarzl" target="_blank" rel="noopener" aria-label="Facebook (öffnet in neuem Fenster)"><i class="bi bi-facebook" aria-hidden="true"></i><span class="nav-icon-text">Facebook</span></a></li>
+        <li class="nav-item nav-social nav-social-folge"><a class="nav-link nav-icon" href="https://www.instagram.com/musikkapelle_arzl/" target="_blank" rel="noopener" aria-label="Instagram (öffnet in neuem Fenster)"><i class="bi bi-instagram" aria-hidden="true"></i><span class="nav-icon-text">Instagram</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+  <div class="container">
+    <p class="eyebrow mb-2" style="color:#f0c2c8">Kapelle</p>
+    <h1 class="display-5 mb-3">Unsere Musikantinnen und Musikanten</h1>
+    <p class="lead mb-4" style="max-width:40rem">53 Musikantinnen und Musikanten in 12 Registern, dazu unsere Marketenderinnen – vom Jugendlichen bis zum Ehrenmitglied mit 70 Jahren Vereinsgeschichte.</p>
+    <ul class="chronik-sprung list-unstyled d-flex flex-wrap gap-2 mb-0"><li><a href="#floete">Flöte</a></li><li><a href="#oboe">Oboe</a></li><li><a href="#fagott">Fagott</a></li><li><a href="#klarinette">Klarinette</a></li><li><a href="#saxophon">Saxophon</a></li><li><a href="#fluegelhorn">Flügelhorn</a></li><li><a href="#tenorhorn">Tenorhorn</a></li><li><a href="#trompete">Trompete</a></li><li><a href="#waldhorn">Waldhorn</a></li><li><a href="#posaune">Posaune</a></li><li><a href="#tuba">Tuba</a></li><li><a href="#schlagzeug">Schlagzeug</a></li><li><a href="#marketenderinnen">Marketenderinnen</a></li><li><a href="#ehrenmitglieder">Ehrenmitglieder</a></li></ul>
+  </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+  <section class="pb-0">
+    <div class="container">
+      <div class="mitglied-kapellmeister">
+        <img src="img/tbvm/kopf/musik.jpg" alt="Porträt von Kapellmeister Maximilian Pfülb" width="600" height="600">
+        <div>
+          <p class="eyebrow mb-1">Musikalische Leitung</p>
+          <h2 class="h3 mb-1">Maximilian Pfülb</h2>
+          <p class="mb-0">Kapellmeister seit Herbst 2024 · Jugendkapellmeister</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="register-gruppe">
+    <div class="container">
+      <h2 class="h3 mb-4 register-gruppe-titel">Holz <span>24 Musikant:innen</span></h2>
+      <div class="register-raster">
+        <article class="register-karte" id="floete">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/i546fa15199de7594/version/1779182487/image.jpg" alt="Register Flöte der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Flöte <span class="register-zahl">6</span></h3><ul class="register-namen list-unstyled mb-0"><li>Andreas Löffler</li><li>Kathrin Wannenmacher</li><li>Marianne Gassner</li><li>Carolin Zecha</li><li>Florian Pancheri</li><li>Julia Werner</li></ul></div>
+        </article>
+        <article class="register-karte" id="oboe">
+          
+          <div class="register-text"><h3 class="h5 mb-1">Oboe <span class="register-zahl">1</span></h3><ul class="register-namen list-unstyled mb-0"><li>Marie Koller</li></ul></div>
+        </article>
+        <article class="register-karte" id="fagott">
+          
+          <div class="register-text"><h3 class="h5 mb-1">Fagott <span class="register-zahl">1</span></h3><ul class="register-namen list-unstyled mb-0"><li>Franziska Moosmann</li></ul></div>
+        </article>
+        <article class="register-karte" id="klarinette">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/i06ddf307888cdee1/version/1779182477/image.jpg" alt="Register Klarinette der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Klarinette <span class="register-zahl">10</span></h3><ul class="register-namen list-unstyled mb-0"><li>Martin Egg</li><li>Thomas Beck</li><li>Toni Löffler</li><li>Stephan Moosmann</li><li>Reinhold Tusch</li><li>Daniela Tschenet</li><li>Marina Pancheri</li><li>Alexander Zecha</li><li>Clemens Zecha</li><li>Clemens Trenkwalder</li></ul></div>
+        </article>
+        <article class="register-karte" id="saxophon">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/id9b2db3a6e7697a5/version/1779182444/image.jpg" alt="Register Saxophon der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Saxophon <span class="register-zahl">6</span></h3><ul class="register-namen list-unstyled mb-0"><li>Michael Ladurner</li><li>Günter Löffler</li><li>Raphael Ellmerer</li><li>Laurens Brugger</li><li>Moritz Stern</li><li>Rudolf Gassner</li></ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="register-gruppe">
+    <div class="container">
+      <h2 class="h3 mb-4 register-gruppe-titel">Blech <span>25 Musikant:innen</span></h2>
+      <div class="register-raster">
+        <article class="register-karte" id="fluegelhorn">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/i4dd0d7988cf06491/version/1779182435/image.jpg" alt="Register Flügelhorn der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Flügelhorn <span class="register-zahl">5</span></h3><ul class="register-namen list-unstyled mb-0"><li>Alexander Muigg</li><li>Herbert Slamik</li><li>Manfred Putz</li><li>Josef Putz</li><li>Hans Stern</li></ul></div>
+        </article>
+        <article class="register-karte" id="tenorhorn">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/if7b5d71b4d6b7f27/version/1779182425/image.jpg" alt="Register Tenorhorn der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Tenorhorn <span class="register-zahl">5</span></h3><ul class="register-namen list-unstyled mb-0"><li>Martin Schneider</li><li>Tobias Traxl</li><li>Alois Weger</li><li>Albert Gomig</li><li>Albert Eiffes</li></ul></div>
+        </article>
+        <article class="register-karte" id="trompete">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/ia9176ceee5ed9c49/version/1779182414/image.jpg" alt="Register Trompete der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Trompete <span class="register-zahl">7</span></h3><ul class="register-namen list-unstyled mb-0"><li>Hansi Egg</li><li>Tobias Gruber</li><li>Simon Schmölzer</li><li>Wolfgang Fasser</li><li>Manfred Jud</li><li>Andreas Liebhäuser</li><li>Julian Ritsch</li></ul></div>
+        </article>
+        <article class="register-karte" id="waldhorn">
+          
+          <div class="register-text"><h3 class="h5 mb-1">Waldhorn <span class="register-zahl">3</span></h3><ul class="register-namen list-unstyled mb-0"><li>Hannes Stern</li><li>Joe Laube</li><li>Valentina Stern</li></ul></div>
+        </article>
+        <article class="register-karte" id="posaune">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/ifb99d13b28f327d5/version/1779182392/image.jpg" alt="Register Posaune der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Posaune <span class="register-zahl">2</span></h3><ul class="register-namen list-unstyled mb-0"><li>Peter Mair</li><li>Julius Gassner</li></ul></div>
+        </article>
+        <article class="register-karte" id="tuba">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/i00d659f3015484a0/version/1779182350/image.jpg" alt="Register Tuba der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Tuba <span class="register-zahl">3</span></h3><ul class="register-namen list-unstyled mb-0"><li>Chris Löffler</li><li>Hans Strickner</li><li>Klaus Kager</li></ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="register-gruppe">
+    <div class="container">
+      <h2 class="h3 mb-4 register-gruppe-titel">Schlagwerk <span>4 Musikant:innen</span></h2>
+      <div class="register-raster">
+        <article class="register-karte" id="schlagzeug">
+          <img class="register-foto" src="https://image.jimcdn.com/app/cms/image/transf/dimension=980x10000:format=jpg/path/s545b2d66fe2f8272/image/i5b6d394133ca1e7a/version/1779182362/image.jpg" alt="Register Schlagzeug der Stadtmusikkapelle" loading="lazy" width="980" height="653">
+          <div class="register-text"><h3 class="h5 mb-1">Schlagzeug <span class="register-zahl">4</span></h3><ul class="register-namen list-unstyled mb-0"><li>Michael Quast-Neulinger</li><li>Clemens Niederhauser</li><li>Ruslan Buhaichuk</li><li>Daniel Egg</li></ul></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="marketenderinnen" class="section-alt">
+    <div class="container" style="max-width: 960px">
+      <div class="row g-5">
+        <div class="col-md-6">
+          <h2 class="h3 mb-3">Marketenderinnen</h2>
+          <ul class="register-namen register-namen-gross list-unstyled mb-0"><li>Alexandra Hitzl</li><li>Laura-Sofia Trenkwalder</li></ul>
+        </div>
+        <div class="col-md-6" id="ehrenmitglieder">
+          <h2 class="h3 mb-3">Ehrenmitglieder</h2>
+          <ul class="register-namen list-unstyled mb-2"><li>Wendelin Weingartner</li><li>Hans Stern</li><li>Hans Egg</li><li>Peter Mair</li><li>Reinhold Tusch (Ehrenobmann)</li><li>Günter Löffler</li><li>Albert Gomig</li><li>Jörg Trenkwalder</li><li>Herbert Slamik</li><li>Wolfgang Fasser</li></ul>
+          <p class="small mb-0"><a href="chronik.html#ehrenmitglieder">Alle Ehrenmitglieder seit 1975 in der Chronik</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="max-width: 960px">
+      <div class="karussell-hinweis d-md-flex align-items-center justify-content-between gap-4">
+        <div><h2 class="h5 mb-1">Du möchtest mitspielen?</h2><p class="mb-md-0">Ob Wiedereinstieg oder Neuanfang: Wir freuen uns über jede Verstärkung. Geprobt wird dienstags von 20 bis 22 Uhr.</p></div>
+        <a class="btn btn-smk text-nowrap" href="index.html#mach-mit">Mitspielen</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-smk">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <div class="col-md-4">
+        <div class="footer-brand mb-3">
+          <img src="img/logo.webp" alt="" class="footer-logo" width="161" height="220">
+          <h2 class="footer-marke">Stadtmusikkapelle<strong>Innsbruck-Arzl</strong></h2>
+        </div>
+        <p class="small mb-0">Blasmusik in Arzl seit 1803</p>
+      </div>
+      <div class="col-md-4 small">
+        <p class="mb-1"><strong>Spendenkonto</strong></p>
+        <p class="mb-2">Raiffeisenkasse Rum-Innsbruck/Arzl<br>IBAN AT59 3631 0000 0022 5888<br>BIC RZTIAT22310</p>
+        <div class="spende-qr d-none d-md-flex">
+          <img src="img/qr-spende.svg" alt="QR-Code für eine Spende an die Stadtmusikkapelle Innsbruck-Arzl" width="110" height="110" loading="lazy">
+          <span>Mit der Banking-App scannen („Zahlen mit Code“)</span>
+        </div>
+        <button type="button" class="btn-kopieren d-md-none" data-kopieren="AT593631000000225888"><i class="bi bi-copy" aria-hidden="true"></i> IBAN kopieren</button>
+      </div>
+      <div class="col-md-4 small">
+        <p class="mb-2"><strong>Folge uns</strong></p>
+        <p class="footer-social">
+          <a href="https://www.facebook.com/stadtmusikkapelleinnsbruckarzl" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i> Facebook<span class="visually-hidden"> (öffnet in neuem Fenster)</span></a>
+          <a href="https://www.instagram.com/musikkapelle_arzl/" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram<span class="visually-hidden"> (öffnet in neuem Fenster)</span></a>
+        </p>
+        <ul class="list-unstyled mb-0">
+          <li><a class="d-inline-block py-1" href="impressum.html">Impressum</a></li>
+          <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
+          <li><a class="d-inline-block py-1" href="changelog.html">Änderungen</a></li>
+        </ul>
+        <p class="mb-2 mt-3"><strong id="darstellung-titel">Darstellung</strong></p>
+        <div class="darstellung" role="group" aria-labelledby="darstellung-titel" hidden>
+          <button type="button" data-darstellung="hell" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i>Hell</button>
+          <button type="button" data-darstellung="dunkel" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i>Dunkel</button>
+          <button type="button" data-darstellung="auto" aria-pressed="false"><i class="bi bi-circle-half" aria-hidden="true"></i>Automatisch</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
