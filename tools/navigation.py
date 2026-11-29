@@ -21,8 +21,8 @@ MENUE = [
     ('Termine', 'termine.html'),
     ('Mitmachen', [('Mitspielen', '#mach-mit'), ('Jugendbanda', 'jugendbanda.html'),
                    ('Instrumentenkarussell', 'instrumentenkarussell.html')]),
-    ('Kapelle', [('Über uns', '#wer-wir-sind'), ('Marthadörfler', 'marthadoerfler.html'),
-                 ('Organisation (TBVM)', 'tbvm.html'), ('Chronik', 'chronik.html')]),
+    ('Kapelle', [('Über uns', '#wer-wir-sind'), ('Organisation (TBVM)', 'tbvm.html'),
+                 ('Marthadörfler', 'marthadoerfler.html'), ('Chronik', 'chronik.html')]),
     ('Notenblattl', 'notenblattl.html'),
     ('Kontakt', '#kontakt'),
 ]
