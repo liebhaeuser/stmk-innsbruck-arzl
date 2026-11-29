@@ -72,7 +72,7 @@ Die Seite folgt automatisch der Systemeinstellung (hell/dunkel); im Footer läss
 
 ## Easter Egg
 
-Auf `jugendbanda.html`: fünfmal schnell aufs Logo tippen → Tusch (Web Audio, ohne Audiodatei) und Notenschlüssel-Regen (`js/easteregg.js`, Stil in `css/style.css`). Ein einzelner Klick führt wie gewohnt zur Startseite. Bei „reduzierter Bewegung“ erscheint statt des Regens nur ein kurzer Hinweis. Bewusst nicht im Changelog.
+Auf `jugendbanda.html`: fünfmal schnell aufs Foto tippen (es wechselt dabei wie beim Instrumentenkarussell die Bilder, `js/wechselbild.js`) → Tusch (Web Audio, ohne Audiodatei) und Notenschlüssel-Regen (`js/easteregg.js`, Stil in `css/style.css`). Bei „reduzierter Bewegung“ erscheint statt des Regens nur ein kurzer Hinweis. Bewusst nicht im Changelog.
 
 ## Navigationsmenü
 

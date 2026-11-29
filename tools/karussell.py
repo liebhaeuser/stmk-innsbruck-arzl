@@ -162,5 +162,5 @@ pre=tpl[:tpl.index('<main id="inhalt"')]; post=tpl[tpl.index('</main>')+len('</m
 pre=pre.replace('<title>Impressum – ','<title>Instrumentenkarussell – ')
 pre=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Instrumentenkarussell der Stadtmusikkapelle Innsbruck-Arzl: zehn Einheiten, in denen Kinder die Instrumente einer Blaskapelle ausprobieren. Infos und Anmeldung.">',pre)
 pre=pre.replace('  <meta name="robots" content="noindex">\n','').replace('fixed-top solid"','fixed-top"')
-post=post.replace('<script src="js/main.js"></script>','<script src="js/main.js"></script>\n<script src="js/karussell.js"></script>')
+post=post.replace('<script src="js/main.js"></script>','<script src="js/main.js"></script>\n<script src="js/karussell.js"></script>\n<script src="js/wechselbild.js"></script>')
 open(root+'/instrumentenkarussell.html','w',encoding='utf-8').write(pre+body+post)

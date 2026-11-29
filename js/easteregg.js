@@ -1,11 +1,9 @@
-/* Easter Egg (nur Jugendbanda-Seite): Wer fünfmal kurz hintereinander aufs Logo tippt,
-   hört einen Tusch und es regnet Notenschlüssel. Ein einzelner Klick führt wie gewohnt
-   zur Startseite (mit kurzer Verzögerung, um Mehrfachklicks zu erkennen). */
+/* Easter Egg (nur Jugendbanda-Seite): Wer fünfmal kurz hintereinander aufs Foto tippt
+   (das dabei wie gewohnt die Bilder wechselt), hört einen Tusch und es regnet Notenschlüssel. */
 (function () {
-  var logo = document.querySelector('.navbar-brand');
-  if (!logo) return;
-  var ziel = logo.getAttribute('href');
-  var klicks = 0, uhr = null;
+  var bild = document.querySelector('.wechselbild');
+  if (!bild) return;
+  var klicks = 0, zuletzt = 0;
   var wenigBewegung = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var ansage = document.createElement('div');
@@ -13,17 +11,14 @@
   ansage.setAttribute('aria-live', 'polite');
   document.body.appendChild(ansage);
 
-  logo.addEventListener('click', function (e) {
-    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return; // neuer Tab o. Ä.: normal
-    e.preventDefault();
-    klicks++;
-    clearTimeout(uhr);
-    if (klicks >= 5) { klicks = 0; tusch(); regen(); return; }
-    uhr = setTimeout(function () {
-      if (klicks === 1) window.location.href = ziel;
-      klicks = 0;
-    }, 450);
-  });
+  function zaehlen() {
+    var jetzt = Date.now();
+    klicks = (jetzt - zuletzt < 700) ? klicks + 1 : 1; // Pause von mehr als 0,7 s: neu zählen
+    zuletzt = jetzt;
+    if (klicks >= 5) { klicks = 0; tusch(); regen(); }
+  }
+  bild.addEventListener('click', zaehlen);
+  bild.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') zaehlen(); });
 
   function tusch() {
     var AC = window.AudioContext || window.webkitAudioContext;
