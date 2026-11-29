@@ -225,13 +225,19 @@ section { padding: 5rem 0; }
 }
 
 /* ---------- Titelbereich Startseite: Foto blau getönt, Text im Himmel ---------- */
-/* Titelbild mit Scroll-Effekt: Das Foto bleibt stehen (sticky), die Ebene mit Abdunklung und Text
-   scrollt zuerst nach oben weg, dann ist das Foto kurz ganz zu sehen, danach geht die Seite weiter. */
-/* Höhe 200svh: Text ist nach ca. 70 % einer Bildschirmhöhe weggescrollt, das Foto bleibt bis 100 % stehen */
-.hero-d { position: relative; height: 200vh; height: 200svh; background: var(--smk-blau); overflow: clip; }
-.hero-d-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+/* Titelbild. Ab 992 px mit Scroll-Effekt: Das Foto bleibt stehen (sticky), die Ebene mit Abdunklung
+   und Text scrollt zuerst nach oben weg, dann ist das Foto kurz ganz zu sehen, danach geht die Seite weiter.
+   Am Handy und Tablet ein normales Titelbild (kein langer Scrollweg, Foto im Hochformat ohnehin beschnitten). */
+.hero-d { position: relative; min-height: 100vh; min-height: 100svh; background: var(--smk-blau); overflow: clip; }
+.hero-d-buehne { position: absolute; inset: 0; overflow: hidden; }
+.hero-d-ebene { position: relative; z-index: 1; min-height: 100vh; min-height: 100svh; padding: 9.5rem 0 4rem; }
+@media (min-width: 992px) {
+  /* Höhe 200svh: Text ist nach ca. 70 % einer Bildschirmhöhe weggescrollt, das Foto bleibt bis 100 % stehen */
+  .hero-d { height: 200vh; height: 200svh; }
+  .hero-d-buehne { position: sticky; inset: auto; top: 0; height: 100vh; height: 100svh; }
+  .hero-d-ebene { position: absolute; top: 0; left: 0; right: 0; height: 100vh; height: 100svh; }
+}
 .hero-d-bild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; filter: grayscale(.1); }
-.hero-d-ebene { position: absolute; top: 0; left: 0; right: 0; height: 100vh; height: 100svh; padding: 9.5rem 0 4rem; z-index: 1; }
 /* Abdunklung nur hinter dem Text (Ellipse) und oben; sie wandert mit dem Text nach oben weg */
 .hero-d-ebene::before { content: ""; position: absolute; inset: 0; z-index: -1; background:
   radial-gradient(ellipse 70% 60% at 50% 40%, rgba(31, 47, 79, .68) 0%, rgba(31, 47, 79, .45) 50%, rgba(31, 47, 79, 0) 100%),
