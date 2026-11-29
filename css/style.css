@@ -356,7 +356,7 @@ section { padding: 5rem 0; }
 @media (min-width: 992px) { .tbvm-grafik .tbvm-struktur-kompakt { grid-template-columns: repeat(3, 1fr); } }
 [data-bs-theme="dark"] .rad-segment[data-team="organisation"] path { fill: #e6e8ec; }
 [data-bs-theme="dark"] .rad-segment[data-team="organisation"] text { fill: #1f1f1f; }
-.tbvm-leitung { font-size: .85rem; color: var(--smk-gedaempft); margin: -.35rem 0 .4rem; }
+.tbvm-leitung { font-size: .9rem; font-weight: 700; color: var(--smk-text); margin: -.35rem 0 .4rem; }
 .tbvm-spalte { transition: box-shadow .2s ease, transform .2s ease; }
 .tbvm-spalte.aktiv { box-shadow: 0 0 0 2px var(--team), 0 8px 20px rgba(15,24,42,.12); transform: translateY(-2px); }
 @media (prefers-reduced-motion: reduce) { .rad-segment path, .tbvm-spalte { transition: none; } }
