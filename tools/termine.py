@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Termine aus data/termine.json in index.html übernehmen.
+"""Termine aus data/termine.json in index.html und termine.html übernehmen.
 
     python3 tools/termine.py          # index.html aktualisieren
     python3 tools/termine.py --check  # nur prüfen (pre-commit)
@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DATEN = ROOT / "data" / "termine.json"
 SEITE = ROOT / "index.html"
+SEITEN = [ROOT / "index.html", ROOT / "termine.html"]  # Seiten mit Terminlisten
 TZ = ZoneInfo("Europe/Vienna")
 VEREIN = {"@id": "https://www.musik-innsbruck-arzl.at/#verein"}
 MONATE = ["Jän", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"]
@@ -123,25 +124,30 @@ def main():
     auftritte = pruefen(daten.get("auftritte", []), "auftritte")
     proben = pruefen(daten.get("proben", []), "proben")
 
-    alt = SEITE.read_text(encoding="utf-8")
-    neu = bereich(alt, "auftritte", liste(auftritte, False, "Derzeit sind keine Auftritte eingetragen."))
-    neu = bereich(neu, "proben", liste(proben, True, "Derzeit sind keine Proben eingetragen."))
-
-    m = re.search(r'(<script type="application/ld\+json">\n)(.*?)(\n</script>)', neu, re.S)
-    ld = json.loads(m.group(2))
-    graph = [g for g in ld["@graph"] if g.get("@type") != "MusicEvent"]
-    graph += [event(t) for t in auftritte if t.get("oeffentlich")]
-    ld["@graph"] = graph
-    neu = neu[:m.start(2)] + json.dumps(ld, ensure_ascii=False, indent=2) + neu[m.end(2):]
-
-    if "--check" in sys.argv:
+    leer_a = "Derzeit sind keine Auftritte eingetragen."
+    leer_p = "Derzeit sind keine Proben eingetragen."
+    geaendert = []
+    for seite in SEITEN:
+        alt = seite.read_text(encoding="utf-8")
+        neu = bereich(alt, "auftritte", liste(auftritte, False, leer_a))
+        neu = bereich(neu, "proben", liste(proben, True, leer_p))
+        if seite == SEITE:
+            m = re.search(r'(<script type="application/ld\+json">\n)(.*?)(\n</script>)', neu, re.S)
+            ld = json.loads(m.group(2))
+            graph = [g for g in ld["@graph"] if g.get("@type") != "MusicEvent"]
+            graph += [event(t) for t in auftritte if t.get("oeffentlich")]
+            ld["@graph"] = graph
+            neu = neu[:m.start(2)] + json.dumps(ld, ensure_ascii=False, indent=2) + neu[m.end(2):]
         if neu != alt:
-            sys.exit("index.html passt nicht zu data/termine.json – bitte python3 tools/termine.py ausführen")
+            geaendert.append(seite.name)
+            if "--check" not in sys.argv:
+                seite.write_text(neu, encoding="utf-8")
+    if "--check" in sys.argv:
+        if geaendert:
+            sys.exit(f"{', '.join(geaendert)} passt nicht zu data/termine.json – bitte python3 tools/termine.py ausführen")
         print(f"Termine geprüft: {len(auftritte)} Auftritte, {len(proben)} Proben")
         return
-    if neu != alt:
-        SEITE.write_text(neu, encoding="utf-8")
-    print(f"index.html: {len(auftritte)} Auftritte, {len(proben)} Proben")
+    print(f"{', '.join(s.name for s in SEITEN)}: {len(auftritte)} Auftritte, {len(proben)} Proben")
 
 
 if __name__ == "__main__":

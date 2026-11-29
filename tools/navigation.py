@@ -13,13 +13,13 @@ import re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SEITEN = ['index.html', 'chronik.html', 'instrumentenkarussell.html', 'tbvm.html',
           'marthadoerfler.html', 'notenblattl.html', 'impressum.html', 'datenschutz.html',
-          'changelog.html']
+          'changelog.html', 'termine.html', 'jugendbanda.html']
 SOLID = {'impressum.html', 'datenschutz.html', 'changelog.html'}  # Seiten ohne Kopf-Foto
 
 # Hauptmenü: Einträge sind (Text, Ziel) oder (Text, [Untermenü]) für ein Dropdown
 MENUE = [
-    ('Termine', '#termine'),
-    ('Mitmachen', [('Mitspielen', '#mach-mit'), ('Jugendbanda', '#mach-mit'),
+    ('Termine', 'termine.html'),
+    ('Mitmachen', [('Mitspielen', '#mach-mit'), ('Jugendbanda', 'jugendbanda.html'),
                    ('Instrumentenkarussell', 'instrumentenkarussell.html')]),
     ('Kapelle', [('Über uns', '#wer-wir-sind'), ('Marthadörfler', 'marthadoerfler.html'),
                  ('Organisation (TBVM)', 'tbvm.html'), ('Chronik', 'chronik.html')]),

@@ -247,6 +247,14 @@ section { padding: 5rem 0; }
   .navbar-smk .dropdown-menu { box-shadow: none; padding: 0 0 .4rem 1rem; }
 }
 
+/* Jugendbanda */
+.jugend-bild { border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
+.jugend-liste li { display: flex; gap: 1rem; align-items: flex-start; padding: .8rem 0; border-bottom: 1px solid var(--smk-linie); }
+.jugend-liste li:last-child { border-bottom: 0; }
+.jugend-liste .bi { flex: 0 0 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--smk-hell); color: var(--smk-titel); display: grid; place-items: center; font-size: 1.1rem; }
+.jugend-schritte li { display: flex; gap: 1rem; align-items: flex-start; padding: .7rem 0; }
+.jugend-nr { flex: 0 0 2.2rem; height: 2.2rem; border-radius: 2px; background: var(--smk-blau-flaeche); color: #fff; display: grid; place-items: center; font-weight: 700; }
+
 /* Chronik */
 .chronik-sprung a { display: inline-block; padding: .35rem .9rem; border: 1px solid rgba(255,255,255,.45); border-radius: 2px; color: #fff; text-decoration: none; font-size: .9rem; }
 .chronik-sprung a:hover, .chronik-sprung a:focus-visible { background: #fff; color: var(--smk-blau); }
