@@ -255,6 +255,17 @@ section { padding: 5rem 0; }
 .jugend-schritte li { display: flex; gap: 1rem; align-items: flex-start; padding: .7rem 0; }
 .jugend-nr { flex: 0 0 2.2rem; height: 2.2rem; border-radius: 2px; background: var(--smk-blau-flaeche); color: #fff; display: grid; place-items: center; font-weight: 700; }
 
+/* Easter Egg Jugendbanda: Notenschlüssel-Regen (js/easteregg.js) */
+.noten-regen { position: fixed; inset: 0; pointer-events: none; z-index: 3000; overflow: hidden; }
+.noten-regen span { position: absolute; top: -4rem; line-height: 1; color: var(--smk-titel);
+  font-family: "Segoe UI Symbol", "Apple Symbols", "Noto Music", "Noto Sans Symbols 2", serif;
+  animation: noten-fallen linear forwards; text-shadow: 0 0 2px #fff, 0 0 2px #fff, 0 3px 8px rgba(0,0,0,.3); }
+.noten-regen span.noten-regen-rot { color: var(--smk-rot); }
+.noten-regen span.noten-regen-gold { color: #c99700; }
+@keyframes noten-fallen { to { transform: translateY(calc(100vh + 6rem)) rotate(var(--dreh, 0deg)); } }
+.noten-regen-hinweis { position: absolute; top: 40%; left: 50%; transform: translate(-50%, -50%); margin: 0; padding: .8rem 1.4rem;
+  background: var(--smk-blau); color: #fff; font-size: 1.6rem; font-weight: 700; border-radius: 2px; box-shadow: 0 10px 30px rgba(15,24,42,.3); }
+
 /* Chronik */
 .chronik-sprung a { display: inline-block; padding: .35rem .9rem; border: 1px solid rgba(255,255,255,.45); border-radius: 2px; color: #fff; text-decoration: none; font-size: .9rem; }
 .chronik-sprung a:hover, .chronik-sprung a:focus-visible { background: #fff; color: var(--smk-blau); }

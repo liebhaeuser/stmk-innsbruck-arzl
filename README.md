@@ -70,6 +70,10 @@ Die Seite folgt automatisch der Systemeinstellung (hell/dunkel); im Footer läss
 - Logo und QR-Codes behalten im Dark Mode ihren weißen Hintergrund.
 - Neue Seiten brauchen `<script src="js/darstellung.js"></script>` im `<head>` und den Darstellungs-Schalter im Footer.
 
+## Easter Egg
+
+Auf `jugendbanda.html`: fünfmal schnell aufs Logo tippen → Tusch (Web Audio, ohne Audiodatei) und Notenschlüssel-Regen (`js/easteregg.js`, Stil in `css/style.css`). Ein einzelner Klick führt wie gewohnt zur Startseite. Bei „reduzierter Bewegung“ erscheint statt des Regens nur ein kurzer Hinweis. Bewusst nicht im Changelog.
+
 ## Navigationsmenü
 
 Das Menü wird zentral in `tools/navigation.py` gepflegt und von dort in alle Seiten geschrieben (aktuelle Seite wird automatisch markiert):
