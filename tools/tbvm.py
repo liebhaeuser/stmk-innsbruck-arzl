@@ -22,7 +22,7 @@ T=[
  ('marketing','Marketing','#6aa84f','Manfred Putz','Bereichsleiter',
   'Im Bereich Marketing wird unser Verein ansprechend und professionell nach außen präsentiert. Ziel ist es, Veranstaltungen, Aktivitäten, Öffentlichkeitsarbeit und die Gemeinschaft hinter der Musikkapelle vorzustellen.',
   [('Marketing','Manfred Putz','Öffentlichkeitsarbeit, Marketing und Teambildung, Fundraising und Sponsoren'),
-   ('Schriftführerin','Alexandra Hitzl','Sitzungsprotokolle, Schriftverkehr des Vereins'),
+   ('Schriftführerin','Marie Koller','Sitzungsprotokolle, Schriftverkehr des Vereins'),
    ('Redaktion Notenblattl','Josef Putz, Wolfgang Fasser','„Arzler Notenblattl“ mit zwei Ausgaben im Frühjahr und Herbst, Redaktionsteam'),
    ('Webmaster','Herbert Slamik','Betreuung und Aktualisierung der Homepage'),
    ('Webmaster-Stellvertreter','Andreas Liebhäuser','Unterstützung des Webmasters, technische Gestaltung'),
