@@ -469,7 +469,11 @@ html, body { overflow-x: clip; }
   --bs-secondary-color: rgba(227, 230, 235, .72);
 }
 [data-bs-theme="dark"] .navbar-smk { box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 6px 20px rgba(0,0,0,.35); }
-[data-bs-theme="dark"] .navbar-smk .navbar-brand img { background: #fff; border-radius: 2px; padding: 2px; }
+/* Logo: im Dark Mode die Negativ-Version ohne weißen Hintergrund */
+.logo-dunkel { display: none; }
+[data-bs-theme="dark"] .logo-hell { display: none; }
+[data-bs-theme="dark"] .logo-dunkel { display: block; }
+[data-bs-theme="dark"] .footer-logo { background: transparent; padding: 0; }
 [data-bs-theme="dark"] .btn-smk-outline { --bs-btn-hover-bg: var(--smk-titel); --bs-btn-hover-border-color: var(--smk-titel); --bs-btn-hover-color: var(--smk-grund); --bs-btn-active-bg: var(--smk-titel); --bs-btn-active-color: var(--smk-grund); }
 [data-bs-theme="dark"] .footer-smk { background: #0c1018; border-top: 1px solid rgba(255,255,255,.08); }
 [data-bs-theme="dark"] .page-header, [data-bs-theme="dark"] .hero-klein { background: #1a2740; }
