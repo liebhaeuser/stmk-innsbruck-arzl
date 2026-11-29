@@ -395,9 +395,11 @@ section { padding: 5rem 0; }
 .karussell-zahlung { border: 2px solid var(--smk-hell); border-radius: 6px; padding: 1.25rem 1.5rem; }
 
 /* Wechselbild: braves Foto, beim Hover lustige Variante */
-/* Platzhalter für ein noch fehlendes Foto */
-.bild-platzhalter { aspect-ratio: 3 / 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6rem; padding: 1.5rem; text-align: center; border: 2px dashed color-mix(in srgb, var(--smk-titel) 30%, transparent); border-radius: 4px; background: color-mix(in srgb, var(--smk-titel) 6%, transparent); color: color-mix(in srgb, var(--smk-titel) 75%, transparent); font-weight: 600; }
-.bild-platzhalter .bi { font-size: 2.5rem; line-height: 1; }
+/* Logo mit Schriftzug als Bildersatz */
+.logo-tafel { aspect-ratio: 3 / 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3%; padding: 4% 6%; background: var(--smk-flaeche); border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
+.logo-tafel img { width: auto; max-width: 100%; }
+.logo-tafel-zeichen { height: 58%; }
+.logo-tafel-schrift { height: 32%; }
 .wechselbild { position: relative; border-radius: 4px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); cursor: pointer; }
 .wechselbild img { display: block; width: 100%; height: auto; }
 .wechselbild .wechselbild-lustig { position: absolute; inset: 0; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
