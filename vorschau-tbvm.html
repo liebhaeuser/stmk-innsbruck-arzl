@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+    <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <style>
+    .tbvm-grafik { display: grid; gap: 2rem; align-items: start; }
+    @media (min-width: 992px) { .tbvm-grafik { grid-template-columns: minmax(300px, 400px) 1fr; } }
+    .tbvm-grafik-rad { max-width: 420px; margin: 0 auto; width: 100%; }
+    .tbvm-rad { display: block; width: 100%; height: auto; overflow: visible; }
+    .tbvm-rad text { font-family: "Mulish", system-ui, sans-serif; font-size: 15px; font-weight: 700; pointer-events: none; }
+    .rad-segment, .rad-segment:hover { text-decoration: none; }
+    .tbvm-rad text { text-decoration: none; }
+    .rad-segment path { transition: transform .2s ease, filter .2s ease; transform-origin: 180px 180px; }
+    .rad-segment:hover path, .rad-segment:focus-visible path, .rad-segment.aktiv path { transform: scale(1.04); filter: drop-shadow(0 4px 8px rgba(0,0,0,.25)); }
+    .rad-segment:focus { outline: none; }
+    .rad-segment:focus-visible path { stroke: var(--smk-akzent); stroke-width: 3; }
+    .rad-mitte { fill: var(--smk-flaeche); stroke: var(--smk-linie); stroke-width: 1; }
+    .rad-mitte-titel { font-family: "Source Serif 4", Georgia, serif !important; font-size: 19px !important; fill: var(--smk-titel); }
+    .rad-mitte-text { font-size: 12px !important; font-weight: 500 !important; fill: var(--smk-gedaempft); }
+    .tbvm-grafik .tbvm-struktur-kompakt { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+    @media (max-width: 575.98px) { .tbvm-grafik .tbvm-struktur-kompakt { grid-template-columns: 1fr 1fr; } }
+    @media (min-width: 992px) { .tbvm-grafik .tbvm-struktur-kompakt { grid-template-columns: repeat(3, 1fr); } }
+    [data-bs-theme="dark"] .rad-segment[data-team="organisation"] path { fill: #e6e8ec; }
+    [data-bs-theme="dark"] .rad-segment[data-team="organisation"] text { fill: #1f1f1f; }
+    .tbvm-leitung { font-size: .85rem; color: var(--smk-gedaempft); margin: -.35rem 0 .4rem; }
+    .tbvm-spalte { transition: box-shadow .2s ease, transform .2s ease; }
+    .tbvm-spalte.aktiv { box-shadow: 0 0 0 2px var(--team), 0 8px 20px rgba(15,24,42,.12); transform: translateY(-2px); }
+    @media (prefers-reduced-motion: reduce) { .rad-segment path, .tbvm-spalte { transition: none; } }
+    .vorschau-hinweis { position: fixed; z-index: 2000; left: 50%; bottom: 1rem; transform: translateX(-50%); background: var(--smk-blau); color: #fff; padding: .45rem .8rem; border-radius: 2px; font-size: .85rem; box-shadow: 0 8px 24px rgba(15,24,42,.25); }
+    .vorschau-hinweis a { color: #fff; }
+  </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vorschau Grafik – TBVM – Team-basiertes Vereinsmanagement der Stadtmusikkapelle Innsbruck-Arzl</title>
+    <meta name="description" content="Ohne Obmann, mit sechs gleichberechtigten Teams: So organisiert sich die Stadtmusikkapelle Innsbruck-Arzl im team-basierten Vereinsmanagement.">
+    <link rel="icon" href="img/logo.webp">
+    <link href="vendor/fonts/fonts.css" rel="stylesheet">
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+    <link href="vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  <script src="js/darstellung.js"></script>
+</head>
+<body>
+<div class="vorschau-hinweis">Vorschau: Grafik „Wer macht was?“ · <a href="tbvm.html">Aktuelle Seite</a></div>
+<a class="visually-hidden-focusable skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<nav class="navbar navbar-expand-lg navbar-smk fixed-top" id="hauptnavigation">
+  <div class="container">
+    <a class="navbar-brand" href="index.html" aria-label="Stadtmusikkapelle Innsbruck-Arzl – zur Startseite">
+      <img src="img/logo.webp" alt="Logo der Stadtmusikkapelle Innsbruck-Arzl">
+      <span class="marke">Stadtmusikkapelle<strong>Innsbruck-Arzl</strong></span>
+      <span class="marke-kurz" aria-hidden="true">STMK <strong>Innsbruck-Arzl</strong></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menue" aria-controls="menue" aria-expanded="false" aria-label="Menü öffnen">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menue">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="termine.html">Termine</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Mitmachen</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#mach-mit">Mitspielen</a></li>
+            <li><a class="dropdown-item" href="jugendbanda.html">Jugendbanda</a></li>
+            <li><a class="dropdown-item" href="instrumentenkarussell.html">Instrumentenkarussell</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Kapelle</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="index.html#wer-wir-sind">Über uns</a></li>
+            <li><a class="dropdown-item active" aria-current="page" href="tbvm.html">Organisation (TBVM)</a></li>
+            <li><a class="dropdown-item" href="marthadoerfler.html">Marthadörfler</a></li>
+            <li><a class="dropdown-item" href="chronik.html">Chronik</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="notenblattl.html">Notenblattl</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#kontakt">Kontakt</a></li>
+        <li class="nav-item"><a class="nav-link btn-nav" href="index.html#mach-mit" data-saison-von="2026-11-01" data-saison-bis="2027-02-22" data-saison-text="Instrumentenkarussell" data-saison-ziel="instrumentenkarussell.html">Mitspielen</a></li>
+        <li class="nav-item nav-social"><a class="nav-link nav-icon" href="https://www.facebook.com/stadtmusikkapelleinnsbruckarzl" target="_blank" rel="noopener" aria-label="Facebook (öffnet in neuem Fenster)"><i class="bi bi-facebook" aria-hidden="true"></i><span class="nav-icon-text">Facebook</span></a></li>
+        <li class="nav-item nav-social nav-social-folge"><a class="nav-link nav-icon" href="https://www.instagram.com/musikkapelle_arzl/" target="_blank" rel="noopener" aria-label="Instagram (öffnet in neuem Fenster)"><i class="bi bi-instagram" aria-hidden="true"></i><span class="nav-icon-text">Instagram</span></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="page-header">
+    <div class="container">
+        <p class="eyebrow mb-2" style="color:#f0c2c8">Neue Wege</p>
+        <h1 class="display-5 mb-3">Team-basiertes Vereinsmanagement</h1>
+        <p class="lead mb-0" style="max-width:40rem">Sechs gleichberechtigte Teams statt eines Obmanns: So organisiert sich die Stadtmusikkapelle Innsbruck-Arzl.</p>
+    </div>
+</header>
+
+<main id="inhalt" tabindex="-1">
+  <section>
+    <div class="container">
+      <div class="row g-5 align-items-center">
+        <div class="col-lg-6">
+          <p class="eyebrow mb-2">Was ist TBVM?</p>
+          <h2 class="display-6 mb-4">Ohne Obmann, mit sechs Teams</h2>
+          <p>In unserer neuen Vereinsstruktur gibt es keinen klassischen Obmann mehr. Die Verantwortung wird auf mehrere gleichberechtigte Aufgabenbereiche verteilt, die von engagierten Teams betreut werden.</p>
+          <p>Jedes Team wird von einer Bereichsleiterin oder einem Bereichsleiter koordiniert. Gemeinsam bilden diese sechs Bereichsleiter:innen den Vorstand des Vereins und sind gleichermaßen seine gesetzlichen Vertreter:innen.</p>
+          <p class="mb-0">Entscheidungen treffen wir gemeinsam. Sie richten sich nach den jeweiligen Kompetenzen statt nach festen Hierarchien. So entsteht eine moderne Vereinsstruktur, in der sich viele einbringen können und die unseren Verein langfristig trägt.</p>
+        </div>
+        <div class="col-lg-6">
+          <figure class="mb-0"><a href="img/tbvm/vorstand.jpg"><img class="img-fluid tbvm-vorstand" src="img/tbvm/vorstand.jpg" alt="Die sechs Bereichsleiter:innen des Vorstands in Tracht" width="2000" height="1334"></a>
+          <figcaption class="small text-body-secondary mt-2">Der Vorstand: die sechs Bereichsleiter:innen</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="struktur">
+    <div class="container">
+      <p class="eyebrow mb-2">Aufgabenstruktur</p>
+      <h2 class="display-6 mb-4">Wer macht was?</h2>
+      <div class="tbvm-grafik">
+        <div class="tbvm-grafik-rad">
+          <svg class="tbvm-rad" viewBox="0 0 360 360" role="group" aria-label="Die sechs gleichberechtigten Teams rund um den gemeinsamen Vorstand">
+            <a href="#organisation" class="rad-segment" data-team="organisation" aria-label="Team Organisation, Bereichsleitung Christian Löffler">
+              <path d="M100.1,32.2 A168,168 0 0 1 259.9,32.2 L217.1,111.4 A78,78 0 0 0 142.9,111.4 Z" fill="#1f1f1f"/>
+              <text x="180.0" y="62.0" text-anchor="middle" fill="#fff">Organisation</text>
+            </a>
+            <a href="#musik" class="rad-segment" data-team="musik" aria-label="Team Musik, Bereichsleitung Maximilian Pfülb">
+              <path d="M268.0,36.9 A168,168 0 0 1 347.9,175.3 L258.0,177.8 A78,78 0 0 0 220.9,113.6 Z" fill="#e0a800"/>
+              <text x="286.5" y="123.5" text-anchor="middle" fill="#1f1f1f">Musik</text>
+            </a>
+            <a href="#marketing" class="rad-segment" data-team="marketing" aria-label="Team Marketing, Bereichsleitung Manfred Putz">
+              <path d="M347.9,184.7 A168,168 0 0 1 268.0,323.1 L220.9,246.4 A78,78 0 0 0 258.0,182.2 Z" fill="#6aa84f"/>
+              <text x="286.5" y="246.5" text-anchor="middle" fill="#fff">Marketing</text>
+            </a>
+            <a href="#verwaltung" class="rad-segment" data-team="verwaltung" aria-label="Team Verwaltung, Bereichsleitung Alexander Zecha">
+              <path d="M259.9,327.8 A168,168 0 0 1 100.1,327.8 L142.9,248.6 A78,78 0 0 0 217.1,248.6 Z" fill="#0096d6"/>
+              <text x="180.0" y="308.0" text-anchor="middle" fill="#fff">Verwaltung</text>
+            </a>
+            <a href="#finanzen" class="rad-segment" data-team="finanzen" aria-label="Team Finanzen, Bereichsleitung Kathrin Wannenmacher">
+              <path d="M92.0,323.1 A168,168 0 0 1 12.1,184.7 L102.0,182.2 A78,78 0 0 0 139.1,246.4 Z" fill="#d62f2f"/>
+              <text x="73.5" y="246.5" text-anchor="middle" fill="#fff">Finanzen</text>
+            </a>
+            <a href="#jugend" class="rad-segment" data-team="jugend" aria-label="Team Jugend, Bereichsleitung Marianne Gassner">
+              <path d="M12.1,175.3 A168,168 0 0 1 92.0,36.9 L139.1,113.6 A78,78 0 0 0 102.0,177.8 Z" fill="#7b3fa0"/>
+              <text x="73.5" y="123.5" text-anchor="middle" fill="#fff">Jugend</text>
+            </a>
+            <circle cx="180" cy="180" r="70" class="rad-mitte"/>
+            <text x="180" y="170" text-anchor="middle" class="rad-mitte-titel">Vorstand</text>
+            <text x="180" y="190" text-anchor="middle" class="rad-mitte-text">6 Bereichs-</text>
+            <text x="180" y="205" text-anchor="middle" class="rad-mitte-text">leitungen</text>
+          </svg>
+          <p class="small text-center mt-2 mb-0">Alle Teams sind gleichberechtigt. Antippen führt zum jeweiligen Team.</p>
+        </div>
+        <div class="tbvm-struktur tbvm-struktur-kompakt">
+          <div class="tbvm-spalte" style="--team:#1f1f1f" data-team="organisation"><a class="tbvm-kopf" href="#organisation">Organisation</a><p class="tbvm-leitung">Christian Löffler</p><ul><li>Administrator</li><li>Organisationsteam</li></ul></div>
+          <div class="tbvm-spalte" style="--team:#e0a800" data-team="musik"><a class="tbvm-kopf" href="#musik">Musik</a><p class="tbvm-leitung">Maximilian Pfülb</p><ul><li>Kapellmeister</li><li>Kapellmeister-Stellvertreter</li><li>Stabführer</li><li>Registerführer</li></ul></div>
+          <div class="tbvm-spalte" style="--team:#6aa84f" data-team="marketing"><a class="tbvm-kopf" href="#marketing">Marketing</a><p class="tbvm-leitung">Manfred Putz</p><ul><li>Marketing</li><li>Schriftführerin</li><li>Redaktion Notenblattl</li><li>Webmaster</li><li>Webmaster-Stellvertreter</li><li>Social Media</li><li>Chronist</li></ul></div>
+          <div class="tbvm-spalte" style="--team:#0096d6" data-team="verwaltung"><a class="tbvm-kopf" href="#verwaltung">Verwaltung</a><p class="tbvm-leitung">Alexander Zecha</p><ul><li>Zeugwart</li><li>Instrumentenwart</li><li>Notenwart</li><li>Probelokal</li><li>Getränkewart</li><li>Kapellmeister-App</li></ul></div>
+          <div class="tbvm-spalte" style="--team:#d62f2f" data-team="finanzen"><a class="tbvm-kopf" href="#finanzen">Finanzen</a><p class="tbvm-leitung">Kathrin Wannenmacher</p><ul><li>Kassierin</li><li>Kassier-Stellvertreter</li><li>Finanzberater</li></ul></div>
+          <div class="tbvm-spalte" style="--team:#7b3fa0" data-team="jugend"><a class="tbvm-kopf" href="#jugend">Jugend</a><p class="tbvm-leitung">Marianne Gassner</p><ul><li>Jugendorganisatorin</li><li>Jugendberater</li><li>Jugendkapellmeister</li><li>Jugendkapellmeister-Stellvertreter</li><li>Jugendbetreuerin</li></ul></div>
+        </div>
+      </div>
+</div>
+    </div>
+  </section>
+
+  <section id="organisation" style="--team:#1f1f1f">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/organisation.jpg" alt="Porträt von Christian Löffler" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Organisation</h2>
+          <p class="mb-4">Bereichsleiter: <strong>Christian Löffler</strong></p>
+          <p class="mb-4" style="max-width:44rem">In diesem Bereich dreht sich alles um die Planung und Organisation unserer Vereinsaktivitäten. Ein engagiertes Organisationsteam betreut Veranstaltungen wie Frühjahrs- und Kirchenkonzert und weitere besondere Auftritte und sorgt dafür, dass im Hintergrund alles reibungslos läuft.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Administrator</dt><dd><strong>Christian Löffler</strong><br>Vertretung des Vereins nach außen, Vorsitz bei den Sitzungen der Teamleitungen, Konfliktmanagement, Vereinsgemeinschaft, Jubiläumsfest 2028</dd></div>
+            <div class="tbvm-rolle"><dt>Organisationsteam</dt><dd><strong>Johann Egg, Tobias Gruber, Tobias Traxl, Alexander Muigg, Clemens Zecha, Hannes Stern (Bläsergruppen/Polybrass)</strong><br>Veranstaltungen und Ausflüge organisieren, Kontakt zur Gemeinde und zu anderen Vereinen, Festausschuss 2028, Jahresplanung gemeinsam mit dem Bereich Musik</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="musik" class="section-alt" style="--team:#e0a800">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/musik.jpg" alt="Porträt von Maximilian Pfülb" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Musik</h2>
+          <p class="mb-4">Bereichsleiter: <strong>Maximilian Pfülb</strong></p>
+          <p class="mb-4" style="max-width:44rem">Der Bereich Musik ist das Kernstück unseres Vereins. Dazu zählen die Unterstützung des Kapellmeisters bei der Umsetzung unserer musikalischen Ziele und die Zusammenstellung kleiner Gruppen für verschiedene Anlässe.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Kapellmeister</dt><dd><strong>Maximilian Pfülb</strong><br>musikalische Leitung, Probenplan, Programmauswahl</dd></div>
+            <div class="tbvm-rolle"><dt>Kapellmeister-Stellvertreter</dt><dd><strong>Stephan Moosmann</strong><br>Vertretung des Kapellmeisters</dd></div>
+            <div class="tbvm-rolle"><dt>Stabführer</dt><dd><strong>Hannes Stern</strong><br>leitet die Auftritte mit Musik in Bewegung</dd></div>
+            <div class="tbvm-rolle"><dt>Registerführer</dt><dd><strong>je ein Musikant aus jedem Register</strong><br>Organisation des Registers, Ansprechperson für den Kapellmeister bei Fragen und Anregungen</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="marketing" style="--team:#6aa84f">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/marketing.jpg" alt="Porträt von Manfred Putz" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Marketing</h2>
+          <p class="mb-4">Bereichsleiter: <strong>Manfred Putz</strong></p>
+          <p class="mb-4" style="max-width:44rem">Im Bereich Marketing wird unser Verein ansprechend und professionell nach außen präsentiert. Ziel ist es, Veranstaltungen, Aktivitäten, Öffentlichkeitsarbeit und die Gemeinschaft hinter der Musikkapelle vorzustellen.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Marketing</dt><dd><strong>Manfred Putz</strong><br>Öffentlichkeitsarbeit, Marketing und Teambildung, Fundraising und Sponsoren</dd></div>
+            <div class="tbvm-rolle"><dt>Schriftführerin</dt><dd><strong>Alexandra Hitzl</strong><br>Sitzungsprotokolle, Schriftverkehr des Vereins</dd></div>
+            <div class="tbvm-rolle"><dt>Redaktion Notenblattl</dt><dd><strong>Josef Putz, Wolfgang Fasser</strong><br>„Arzler Notenblattl“ mit zwei Ausgaben im Frühjahr und Herbst, Redaktionsteam</dd></div>
+            <div class="tbvm-rolle"><dt>Webmaster</dt><dd><strong>Herbert Slamik</strong><br>Betreuung und Aktualisierung der Homepage</dd></div>
+            <div class="tbvm-rolle"><dt>Webmaster-Stellvertreter</dt><dd><strong>Andreas Liebhäuser</strong><br>Unterstützung des Webmasters, technische Gestaltung</dd></div>
+            <div class="tbvm-rolle"><dt>Social Media</dt><dd><strong>Marina Pancheri</strong><br>Beiträge und Auftritt des Vereins in den sozialen Netzwerken</dd></div>
+            <div class="tbvm-rolle"><dt>Chronist</dt><dd><strong>Manfred Putz</strong><br>hält alle wichtigen Ereignisse in Wort und Bild fest, führt das Archiv</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="verwaltung" class="section-alt" style="--team:#0096d6">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/verwaltung.jpg" alt="Porträt von Alexander Zecha" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Verwaltung</h2>
+          <p class="mb-4">Bereichsleiter: <strong>Alexander Zecha</strong></p>
+          <p class="mb-4" style="max-width:44rem">Der Bereich Verwaltung sorgt für Übersicht, Ordnung und einen reibungslosen Ablauf im Verein. Hier laufen viele Aufgaben im Hintergrund zusammen: Instrumente, Trachten und Uniformen, Noten und die Mitgliederverwaltung.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Zeugwart</dt><dd><strong>Alexander Muigg</strong><br>Trachten samt Zubehör, Inventar, Leihvereinbarungen, Reparaturen</dd></div>
+            <div class="tbvm-rolle"><dt>Instrumentenwart</dt><dd><strong>Klaus Kager</strong><br>Instrumente samt Zubehör, Inventar, Leihvereinbarungen, Pflege und Reparaturen</dd></div>
+            <div class="tbvm-rolle"><dt>Notenwart</dt><dd><strong>Alexander Zecha</strong><br>Notenmaterial in digitaler und analoger Form, Vorbereitung der aktuellen Noten</dd></div>
+            <div class="tbvm-rolle"><dt>Probelokal</dt><dd><strong>Josef Putz</strong><br>Betreuung des Probelokals, Schlüsselverwaltung</dd></div>
+            <div class="tbvm-rolle"><dt>Getränkewart</dt><dd><strong>Klaus Kager</strong><br>Getränke und Leergut</dd></div>
+            <div class="tbvm-rolle"><dt>Kapellmeister-App</dt><dd><strong>Clemens Zecha</strong><br>Termine, Mitgliederverwaltung, Anwesenheiten</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="finanzen" style="--team:#d62f2f">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/finanzen.jpg" alt="Porträt von Kathrin Wannenmacher" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Finanzen</h2>
+          <p class="mb-4">Bereichsleiterin: <strong>Kathrin Wannenmacher</strong></p>
+          <p class="mb-4" style="max-width:44rem">Der Bereich Finanzen bildet das finanzielle Rückgrat unseres Vereins. Hier geht es um eine verantwortungsvolle Kassaführung und einen transparenten Umgang mit allen Einnahmen und Ausgaben. So ist der Verein finanziell gut aufgestellt und hat eine gute Basis für alle Aktivitäten.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Kassierin</dt><dd><strong>Kathrin Wannenmacher</strong><br>Vereinskonten und Buchführung, jährlicher Kassabericht, Budget- und Finanzplanung, Spenden und Förderungen, Kassa bei Konzerten und Festen</dd></div>
+            <div class="tbvm-rolle"><dt>Kassier-Stellvertreter</dt><dd><strong>Raphael Ellmerer</strong><br>Vertretung der Kassierin</dd></div>
+            <div class="tbvm-rolle"><dt>Finanzberater</dt><dd><strong>Wolfgang Fasser, Anton Löffler</strong><br>Beratung in finanziellen Angelegenheiten, Budgetplanung, Förderungen und Subventionen</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jugend" class="section-alt" style="--team:#7b3fa0">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-md-4 col-lg-3">
+          <img class="img-fluid tbvm-portrait" src="img/tbvm/kopf/jugend.jpg" alt="Porträt von Marianne Gassner" width="600" height="600" loading="lazy">
+        </div>
+        <div class="col-md-8 col-lg-9">
+          <p class="eyebrow tbvm-eyebrow mb-2">Team</p>
+          <h2 class="display-6 mb-1">Jugend</h2>
+          <p class="mb-4">Bereichsleiterin: <strong>Marianne Gassner</strong></p>
+          <p class="mb-4" style="max-width:44rem">Die Jugendarbeit ist ein wesentlicher Bestandteil unserer Kapelle und der Grundstein für den Weiterbestand des Vereins. Der Jugendbereich verbindet Jungmusikant:innen, Musikschule und Eltern und sorgt für die Einbindung in das Vereinsleben.</p>
+          <dl class="tbvm-rollen mb-0">
+            <div class="tbvm-rolle"><dt>Jugendorganisatorin</dt><dd><strong>Marianne Gassner</strong><br>Jugendausrückungen, neue junge Mitglieder, Kontakt zu den Eltern</dd></div>
+            <div class="tbvm-rolle"><dt>Jugendberater</dt><dd><strong>Stephan Moosmann</strong><br>Beratung, Ansprechperson bei musikschulischen Fragen</dd></div>
+            <div class="tbvm-rolle"><dt>Jugendkapellmeister</dt><dd><strong>Maximilian Pfülb</strong><br>musikalische Leitung, Probenplan, Programmauswahl</dd></div>
+            <div class="tbvm-rolle"><dt>Jugendkapellmeister-Stellvertreter</dt><dd><strong>Simon Schmölzer</strong><br>Vertretung des Jugendkapellmeisters</dd></div>
+            <div class="tbvm-rolle"><dt>Jugendbetreuerin</dt><dd><strong>Carolin Zecha</strong><br>Unterstützung der Jugendorganisation, Kameradschaft durch Ausflüge, Konzerte und mehr</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="weitere" class="section-alt">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <h2 class="h3 mb-3">Aufgaben einer Teamleitung</h2>
+          <ul class="mb-0">
+            <li>koordiniert das Team</li>
+            <li>organisiert die Sitzungen</li>
+            <li>bildet bei Bedarf weitere Teams</li>
+            <li>meldet Rechnungen zur Erstattung an die Kassierin</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <h2 class="h3 mb-3">Funktionen außerhalb der Teams</h2>
+          <dl class="tbvm-rollen tbvm-rollen-schmal mb-0">
+            <div class="tbvm-rolle"><dt>Wahlleitung</dt><dd><strong>Michael Ladurner</strong><br>leitet laut Statuten die Wahl des Ausschusses</dd></div>
+            <div class="tbvm-rolle"><dt>Kassaprüfer</dt><dd><strong>Hermann Wildauer, Michael Ladurner</strong><br>prüfen den Rechnungsabschluss und die statutengemäße Verwendung der Mittel und berichten bei der Hauptversammlung</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-smk">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <div class="col-md-4">
+        <div class="footer-brand mb-3">
+          <img src="img/logo.webp" alt="" class="footer-logo" width="161" height="220">
+          <h2 class="footer-marke">Stadtmusikkapelle<strong>Innsbruck-Arzl</strong></h2>
+        </div>
+        <p class="small mb-0">Blasmusik in Arzl seit 1803</p>
+      </div>
+      <div class="col-md-4 small">
+        <p class="mb-1"><strong>Spendenkonto</strong></p>
+        <p class="mb-2">Raiffeisenkasse Rum-Innsbruck/Arzl<br>IBAN AT59 3631 0000 0022 5888<br>BIC RZTIAT22310</p>
+        <div class="spende-qr d-none d-md-flex">
+          <img src="img/qr-spende.svg" alt="QR-Code für eine Spende an die Stadtmusikkapelle Innsbruck-Arzl" width="110" height="110" loading="lazy">
+          <span>Mit der Banking-App scannen („Zahlen mit Code“)</span>
+        </div>
+        <button type="button" class="btn-kopieren d-md-none" data-kopieren="AT593631000000225888"><i class="bi bi-copy" aria-hidden="true"></i> IBAN kopieren</button>
+      </div>
+      <div class="col-md-4 small">
+        <p class="mb-2"><strong>Folge uns</strong></p>
+        <p class="footer-social">
+          <a href="https://www.facebook.com/stadtmusikkapelleinnsbruckarzl" target="_blank" rel="noopener"><i class="bi bi-facebook" aria-hidden="true"></i> Facebook<span class="visually-hidden"> (öffnet in neuem Fenster)</span></a>
+          <a href="https://www.instagram.com/musikkapelle_arzl/" target="_blank" rel="noopener"><i class="bi bi-instagram" aria-hidden="true"></i> Instagram<span class="visually-hidden"> (öffnet in neuem Fenster)</span></a>
+        </p>
+        <ul class="list-unstyled mb-0">
+          <li><a class="d-inline-block py-1" href="impressum.html">Impressum</a></li>
+          <li><a class="d-inline-block py-1" href="datenschutz.html">Datenschutz</a></li>
+          <li><a class="d-inline-block py-1" href="changelog.html">Änderungen</a></li>
+        </ul>
+        <p class="mb-2 mt-3"><strong id="darstellung-titel">Darstellung</strong></p>
+        <div class="darstellung" role="group" aria-labelledby="darstellung-titel" hidden>
+          <button type="button" data-darstellung="hell" aria-pressed="false"><i class="bi bi-sun" aria-hidden="true"></i>Hell</button>
+          <button type="button" data-darstellung="dunkel" aria-pressed="false"><i class="bi bi-moon-stars" aria-hidden="true"></i>Dunkel</button>
+          <button type="button" data-darstellung="auto" aria-pressed="false"><i class="bi bi-circle-half" aria-hidden="true"></i>Automatisch</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script>
+// Vorschau: Segment und Karte gegenseitig hervorheben
+(function () {
+  function markieren(team, an) {
+    document.querySelectorAll('[data-team="' + team + '"]').forEach(function (el) { el.classList.toggle('aktiv', an); });
+  }
+  document.querySelectorAll('.tbvm-grafik [data-team]').forEach(function (el) {
+    var t = el.getAttribute('data-team');
+    el.addEventListener('mouseenter', function () { markieren(t, true); });
+    el.addEventListener('mouseleave', function () { markieren(t, false); });
+    el.addEventListener('focusin', function () { markieren(t, true); });
+    el.addEventListener('focusout', function () { markieren(t, false); });
+  });
+})();
+</script>
+</body>
+</html>

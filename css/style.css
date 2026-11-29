@@ -443,6 +443,8 @@ html, body { overflow-x: clip; }
 [data-bs-theme="dark"] img.karussell-qr { background-color: #fff; padding: 6px; }
 [data-bs-theme="dark"] .card-smk { background-color: var(--smk-flaeche); }
 [data-bs-theme="dark"] .tbvm-portrait { border-color: #fff; }
+/* TBVM: Team Organisation ist schwarz – im Dark Mode stattdessen fast weiß */
+[data-bs-theme="dark"] [style*="--team:#1f1f1f"] { --team: #e6e8ec !important; } /* !important schlägt das Inline-style */
 [data-bs-theme="dark"] .aenderung-behoben, [data-bs-theme="dark"] .aenderungen-liste code { color: #ffb0b8; }
 [data-bs-theme="dark"] .chronik-bild img, [data-bs-theme="dark"] .nb-cover img { filter: brightness(.92); }
 
