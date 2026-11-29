@@ -1,3 +1,10 @@
+"""Erzeugte ursprünglich tbvm.html. Seit November 2026 wird tbvm.html direkt gepflegt
+(Namensänderungen, Grafik „Wer macht was?“). Ein erneuter Lauf würde das überschreiben, daher nur mit --force.
+"""
+import sys
+if '--force' not in sys.argv:
+    sys.exit('tbvm.html wird direkt gepflegt – tools/tbvm.py nicht mehr ausführen (oder --force).')
+sys.argv.remove('--force')
 import re, html, sys
 root=sys.argv[1]
 E=lambda t: html.escape(t, quote=False)
