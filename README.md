@@ -98,4 +98,5 @@ Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`
 - Vorschauseiten nicht mit hochladen bzw. löschen: `vorschau-hero.html`, `vorschau-mitglieder.html`, `chronik-vorschau.html` (haben `noindex`) und `index-new.html` (ohne `noindex`).
 - Fehlerseite `404.html`, `robots.txt` und `sitemap.xml` anlegen – was davon nötig ist und wie die Fehlerseite eingebunden wird, hängt vom Hosting ab.
 - Menü „Kapelle › Über uns“ führt als einziger Kapelle-Punkt auf einen Abschnitt der Startseite: entscheiden, ob die Mitglieder-Seite (Vorschau `vorschau-mitglieder.html`) live geht und dort einen eigenen Menüpunkt bekommt.
+- Impressum: Platzhalter „[ToDo: Vereinszweck laut Statuten ergänzen]“ durch den Vereinszweck aus den Statuten ersetzen (auch auf Jimdo, siehe Repo stmk-innsbruck-arzl-jimdo).
 - Marthadörfler hat als einzige Unterseite ein Foto als Kopfbereich statt des blauen Seitenkopfs – bewusst so gelassen, bei Bedarf angleichen.
