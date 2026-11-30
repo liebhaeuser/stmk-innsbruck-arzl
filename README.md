@@ -92,4 +92,5 @@ Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`
 ## Vor dem Go-live zurückstellen
 
 - `changelog.html` und den Footer-Link „Änderungen“ entfernen (Seite auch aus `SEITEN` in `tools/navigation.py` streichen), falls das Changelog nicht öffentlich bleiben soll.
-- E-Mail-Links (`mailto:`) und das Ziel des Anmeldeformulars (`js/karussell.js`, `var ziel`) zeigen vorläufig auf die Testadresse liebhaeuser@mailbox.org. Sichtbar stehen die echten Vereinsadressen. Vor dem Livegang wieder auf obmann@ bzw. jugend@musik-innsbruck-arzl.at stellen.
+- E-Mail-Links (`mailto:`) und die Ziele der Formulare (`js/karussell.js` und `js/mitspielen.js`, jeweils `var ziel`) zeigen vorläufig auf die Testadresse liebhaeuser@mailbox.org. Sichtbar stehen die echten Vereinsadressen. Vor dem Livegang wieder auf obmann@ bzw. jugend@musik-innsbruck-arzl.at stellen.
+- Mitspielen-Formular (`js/mitspielen.js`): Zieladresse für Anfragen zum Mitspielen steht noch nicht fest – vor dem Livegang eintragen.
