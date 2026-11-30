@@ -395,11 +395,44 @@ section { padding: 5rem 0; }
 .karussell-zahlung { border: 2px solid var(--smk-hell); border-radius: 6px; padding: 1.25rem 1.5rem; }
 
 /* Wechselbild: braves Foto, beim Hover lustige Variante */
-/* Logo mit Schriftzug als Bildersatz */
-.logo-tafel { aspect-ratio: 3 / 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3%; padding: 4% 6%; background: var(--smk-flaeche); border-radius: 4px; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
-.logo-tafel img { width: auto; max-width: 100%; }
-.logo-tafel-zeichen { height: 58%; }
-.logo-tafel-schrift { height: 32%; }
+/* Instrumentenkarussell – gezeichnetes Karussell */
+.karussell-bild { border-radius: 6px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); }
+.karussell-bild svg { display: block; width: 100%; height: auto; }
+.karussell-bild .kb-grund { fill: #e3e9f2; }
+.karussell-bild .kb-kreis { fill: #fff; opacity: .55; }
+.karussell-bild .kb-note { fill: #1f2f4f; opacity: .35; transform: translate(var(--x), var(--y)); animation: kb-schweben 6s ease-in-out infinite; animation-delay: var(--v); }
+.karussell-bild .kb-schatten { fill: #1f2f4f; opacity: .12; }
+.karussell-bild .kb-sockel { fill: #1f2f4f; }
+.karussell-bild .kb-platte { fill: #34476e; }
+.karussell-bild .kb-platte-rand { fill: none; stroke: #d4a73a; stroke-width: 3; }
+.karussell-bild .kb-saeule { fill: #d4a73a; }
+.karussell-bild .kb-saeule-streif { fill: #b22234; }
+.karussell-bild .kb-stange { stroke: #c9962e; stroke-width: 4; stroke-linecap: round; }
+.karussell-bild .kb-messing { fill: #e2b54a; }
+.karussell-bild .kb-messing-dunkel { fill: #b8862b; }
+.karussell-bild .kb-rohr { fill: none; stroke: #e2b54a; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.karussell-bild .kb-rohr-dick { fill: none; stroke: #e2b54a; stroke-width: 9; stroke-linecap: round; }
+.karussell-bild .kb-silber { fill: #d5dae2; }
+.karussell-bild .kb-silber-dunkel { fill: #8a93a3; }
+.karussell-bild .kb-holz-dunkel { fill: #2b2b33; }
+.karussell-bild .kb-trommel { fill: #b22234; }
+.karussell-bild .kb-schnur { fill: none; stroke: #e2b54a; stroke-width: 2; }
+.karussell-bild .kb-reif, .karussell-bild .kb-fell { fill: #f7f4ee; stroke: #1f2f4f; stroke-width: 1.5; }
+.karussell-bild .kb-stock { stroke: #a8743a; stroke-width: 4; stroke-linecap: round; }
+.karussell-bild .kb-stock-kopf { fill: #f7f4ee; }
+.karussell-bild .kb-wimpel, .karussell-bild .kb-dach-rot { fill: #b22234; }
+.karussell-bild .kb-dach-creme { fill: #f7f4ee; }
+.karussell-bild .kb-zacken { fill: #1f2f4f; }
+.karussell-bild .kb-rand { fill: #d4a73a; }
+.karussell-bild .kb-lampe { fill: #fff6d6; }
+[data-bs-theme="dark"] .karussell-bild .kb-grund { fill: #1a2438; }
+[data-bs-theme="dark"] .karussell-bild .kb-kreis { fill: #2a3756; opacity: .7; }
+[data-bs-theme="dark"] .karussell-bild .kb-note { fill: #e3e9f2; opacity: .3; }
+[data-bs-theme="dark"] .karussell-bild .kb-sockel { fill: #0f1729; }
+[data-bs-theme="dark"] .karussell-bild .kb-zacken { fill: #3c5384; }
+[data-bs-theme="dark"] .karussell-bild .kb-schatten { fill: #000; opacity: .35; }
+@keyframes kb-schweben { 0%, 100% { transform: translate(var(--x), var(--y)); } 50% { transform: translate(var(--x), calc(var(--y) - 10px)); } }
+@media (prefers-reduced-motion: reduce) { .karussell-bild .kb-note { animation: none; } }
 .wechselbild { position: relative; border-radius: 4px; overflow: hidden; box-shadow: 0 10px 30px rgba(15, 24, 42, .15); cursor: pointer; }
 .wechselbild img { display: block; width: 100%; height: auto; }
 .wechselbild .wechselbild-lustig { position: absolute; inset: 0; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
