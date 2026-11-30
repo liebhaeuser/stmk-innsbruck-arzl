@@ -13,13 +13,13 @@ import re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SEITEN = ['index.html', 'chronik.html', 'instrumentenkarussell.html', 'tbvm.html',
           'marthadoerfler.html', 'notenblattl.html', 'impressum.html', 'datenschutz.html',
-          'changelog.html', 'termine.html', 'jugendbanda.html']
+          'changelog.html', 'termine.html', 'jugendbanda.html', 'mitspielen.html']
 SOLID = {'impressum.html', 'datenschutz.html', 'changelog.html'}  # Seiten ohne Kopf-Foto
 
 # Hauptmenü: Einträge sind (Text, Ziel) oder (Text, [Untermenü]) für ein Dropdown
 MENUE = [
     ('Termine', 'termine.html'),
-    ('Mitmachen', [('Mitspielen', '#mach-mit'), ('Jugendbanda', 'jugendbanda.html'),
+    ('Mitmachen', [('Mitspielen', 'mitspielen.html'), ('Jugendbanda', 'jugendbanda.html'),
                    ('Instrumentenkarussell', 'instrumentenkarussell.html')]),
     ('Kapelle', [('Über uns', '#wer-wir-sind'), ('Organisation (TBVM)', 'tbvm.html'),
                  ('Marthadörfler', 'marthadoerfler.html'), ('Chronik', 'chronik.html')]),
@@ -28,7 +28,7 @@ MENUE = [
 ]
 # Roter Button: Standard und saisonale Variante. js/main.js tauscht Text und Ziel im
 # Zeitraum von–bis (jeweils einschließlich) aus; ohne JavaScript bleibt der Standard.
-CTA = ('Mitspielen', '#mach-mit')
+CTA = ('Mitspielen', 'mitspielen.html')
 SAISON = {'von': '2026-11-01', 'bis': '2027-02-22',
           'text': 'Instrumentenkarussell', 'ziel': 'instrumentenkarussell.html'}
 SOCIAL = [('Facebook', 'https://www.facebook.com/stadtmusikkapelleinnsbruckarzl', 'bi-facebook'),

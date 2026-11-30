@@ -11,7 +11,7 @@
     if (!form.checkValidity()) {
       form.classList.add('was-validated');
       fehler.hidden = false;
-      var erstes = form.querySelector(':invalid');
+      var erstes = form.querySelector('input:invalid, select:invalid, textarea:invalid');
       if (erstes) erstes.focus();
       return;
     }
