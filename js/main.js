@@ -68,4 +68,11 @@ document.querySelectorAll('[data-kopieren]').forEach(function (knopf) {
     knopf.textContent = knopf.getAttribute('data-saison-text');
     knopf.setAttribute('href', ziel);
   }
+  // Auf der Seite, auf die der Button selbst zeigt (Mitspielen), springt er zum Formular statt auf sich selbst
+  var seite = location.pathname.split('/').pop() || 'index.html';
+  var formular = document.getElementById('melden');
+  if (knopf.getAttribute('href') === seite && formular) {
+    knopf.textContent = 'Jetzt melden';
+    knopf.setAttribute('href', '#melden');
+  }
 })();

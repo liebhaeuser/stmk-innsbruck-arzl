@@ -94,3 +94,8 @@ Neue Seiten in `SEITEN` eintragen. Ein lokaler Git-Hook (`.git/hooks/pre-commit`
 - `changelog.html` und den Footer-Link „Änderungen“ entfernen (Seite auch aus `SEITEN` in `tools/navigation.py` streichen), falls das Changelog nicht öffentlich bleiben soll.
 - E-Mail-Links (`mailto:`) und die Ziele der Formulare (`js/karussell.js` und `js/mitspielen.js`, jeweils `var ziel`) zeigen vorläufig auf die Testadresse liebhaeuser@mailbox.org. Sichtbar stehen die echten Vereinsadressen. Vor dem Livegang wieder auf obmann@ bzw. jugend@musik-innsbruck-arzl.at stellen.
 - Mitspielen-Formular (`js/mitspielen.js`): Zieladresse für Anfragen zum Mitspielen steht noch nicht fest – vor dem Livegang eintragen.
+- Notenblattl: Die PDFs aller Ausgaben liegen noch auf dem Jimdo-Server (`/app/download/…`). Wenn die neue Seite Jimdo ablöst, brechen diese Links – PDFs vorher herunterladen, z. B. nach `downloads/notenblattl/` legen und die Links in `notenblattl.html` umstellen.
+- Vorschauseiten nicht mit hochladen bzw. löschen: `vorschau-hero.html`, `vorschau-mitglieder.html`, `chronik-vorschau.html` (haben `noindex`) und `index-new.html` (ohne `noindex`).
+- Fehlerseite `404.html`, `robots.txt` und `sitemap.xml` anlegen – was davon nötig ist und wie die Fehlerseite eingebunden wird, hängt vom Hosting ab.
+- Menü „Kapelle › Über uns“ führt als einziger Kapelle-Punkt auf einen Abschnitt der Startseite: entscheiden, ob die Mitglieder-Seite (Vorschau `vorschau-mitglieder.html`) live geht und dort einen eigenen Menüpunkt bekommt.
+- Marthadörfler hat als einzige Unterseite ein Foto als Kopfbereich statt des blauen Seitenkopfs – bewusst so gelassen, bei Bedarf angleichen.
